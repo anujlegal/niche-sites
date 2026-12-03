@@ -2,3 +2,5 @@ node_modules/
 dist/
 proxies.txt
 *.log
+holidays/dist/
+holidays/__pycache__/
