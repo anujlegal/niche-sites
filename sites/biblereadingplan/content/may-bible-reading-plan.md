@@ -1,15 +1,25 @@
 ---
-image: "/images/may-bible-reading-plan.webp"
-imageAlt: "May Bible reading plan: open Bible for daily reading"
+image: /images/may-bible-reading-plan.webp
+imageAlt: 'May Bible reading plan: open Bible for daily reading'
 imageW: 1200
 imageH: 670
-title: "May Bible Reading Plan: Days 121 to 151"
-listTitle: "May: days 121–151"
-description: "Your May readings for the read-the-Bible-in-a-year plan: 2 Chronicles 24–27 to Psalms 11–13, about 3 chapters a day, with a printable checklist."
+title: 'May Bible Reading Plan: Days 121 to 151'
+listTitle: 'May: days 121–151'
+description: 'Your May readings for the read-the-Bible-in-a-year plan: 2 Chronicles 24–27 to Psalms 11–13, about 3 chapters a day, with a printable checklist.'
 category: Reading plan
 order: 5
 date: 2026-12-01
-answer: "In May the plan covers 2 Chronicles 24–27 to Psalms 11–13, days 121 to 151 of the year, at three or four chapters a day. Tick each day off as you go."
+answer: In May the plan covers 2 Chronicles 24–27 to Psalms 11–13, days 121 to 151 of the year, at three or four chapters a day. Tick each day off as you go.
+faq:
+- q: What do I read in May?
+  a: May runs from Day 121 (2 Chronicles 24–27) to Day 151 (Psalms 11–13) of the one-year plan. Each day lists the chapters to read.
+- q: How long does each day take?
+  a: Most days are three or four chapters, about 15 to 20 minutes of reading.
+- q: What if I fall behind?
+  a: Skip ahead to today's reading and catch up on missed days at the weekend, a little at a time. Trying to read several days at once is the usual reason people give up.
+- q: Can I print the May plan?
+  a: Yes. Use your browser's print option (Ctrl+P or Cmd+P) and the checklist prints as a table you can tick by hand.
+updated: '2026-12-03'
 ---
 
 <table class="left plan"><tr><th></th><th>Date</th><th>Day</th><th>Read</th></tr>

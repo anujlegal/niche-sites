@@ -1,13 +1,47 @@
 ---
-title: "5 Letter Words Starting With M: 173 Common Words"
-listTitle: "Starting with M"
-description: "A list of 173 common five-letter words that start with M, most common first. Useful for Wordle and other word games."
-category: "Word lists"
+title: '5 Letter Words Starting With M: 173 Common Words'
+listTitle: Starting with M
+description: A list of 173 common five-letter words that start with M, most common first. Useful for Wordle and other word games.
+category: Word lists
 order: 209
-answer: "Common five-letter words starting with M include MARCH, MUSIC, MAJOR, MOVED, MEDIA, MIGHT, MATCH, MEANS. The full list below has 173 words, sorted with the most common first."
+answer: Common five-letter words starting with M include MARCH, MUSIC, MAJOR, MOVED, MEDIA, MIGHT, MATCH, MEANS. The full list below has 173 words, sorted with the most common first.
 date: 2026-12-01
+faq:
+- q: How many 5-letter words start with M?
+  a: This page lists 173 common five-letter words starting with M. Full Scrabble dictionaries include more, but most are rare words that Wordle does not use as answers.
+- q: What are the most common 5-letter words starting with M?
+  a: The most common are MARCH, MUSIC, MAJOR, MOVED, MEDIA, MIGHT.
+- q: What 5-letter words start with M and end with E?
+  a: 'From this list: MERGE, MOVIE, MAYBE, MOUSE, MAPLE, MOOSE, MAIZE, MOIRE, MATTE, MIDGE.'
+- q: What 5-letter words start with M and end with Y?
+  a: 'From this list: MONEY, MARRY, MERCY, MOODY, MERRY, MUDDY, MESSY, MANLY, MILKY, MUMMY.'
+- q: Which M words are good Wordle guesses?
+  a: 'Words with five different letters test the most letters at once. From this list: MARCH, MUSIC, MAJOR, MOVED, MEDIA, MIGHT, MATCH, MEANS.'
+image: /images/5-letter-words.webp
+imageAlt: Letter tiles spelling five-letter words, word list for words starting with M
+imageW: 1200
+imageH: 675
+updated: '2026-12-03'
 ---
 
 <p class="mono" style="word-spacing:12px;line-height:2.1;font-size:17px">MARCH MUSIC MAJOR MOVED MEDIA MIGHT MATCH MEANS MAKES MERGE MODEL MONEY MONTH MINOR MEDAL MOVIE MAYBE MILES MOUNT MAYOR MEETS MALES MEANT MIXED METAL MARIA MAGIC MOUTH MOTOR MOVES MARKS MERIT METRO MILLS MORAL MARRY MINES MANOR MANGA METER MASON MOUSE MAKER MONKS MOTTO MARSH MODES MINUS MINDS MERCY MOIST MAPLE MURAL MOUND MEALS MIDST MOTIF MYTHS MASKS MOODY MIXES MINER MERRY MALLS MINED MATES MULTI MOTHS MUDDY MIXER MOOSE MESSY MOTEL MIMIC MAXIM MAIZE MECCA MACRO MANLY MOONS MANGO MANIA MADAM MODEM MILKY MOORS MUMMY MASTS MAGMA MENUS MAINS MOLAR MOVER MEATS MORAY MOODS MODAL MISTY MULES MEMES MOGUL MARES MUTED MELTS MATED MITES MEDIC MAIDS MOIRE MUSES MATTE MANIC MELON MOLES MUFTI MAMBO MURKY MACHO MOURN MUNCH MUCUS MOCKS MINTS MIDGE MORES MOMMY MORON MAMMA MANNA MADLY MEMOS MAUVE MAILS MIRED MANSE MOWER MISTS MOATS MACAW MAZES MOSSY MISER MEATY MUMPS MOCHA METED MAVEN MINIS MULCH MOPED MILER MIRTH MAMAS MINTY MANES MINCE MYRRH MESAS MELDS MILCH MUSED MINIM MOANS MANGE MUSHY MEALY MALTS MOWED MIMES MIKES MARTS MUSTY MUTES</p>
+
+## M words by pattern
+
+### Ending in E
+
+MERGE, MOVIE, MAYBE, MOUSE, MAPLE, MOOSE, MAIZE, MOIRE, MATTE, MIDGE, MAUVE, MANSE, MINCE, MANGE
+
+### Ending in Y
+
+MONEY, MARRY, MERCY, MOODY, MERRY, MUDDY, MESSY, MANLY, MILKY, MUMMY, MORAY, MISTY, MURKY, MOMMY, MADLY, MOSSY, MEATY, MINTY, MUSHY, MEALY, MUSTY
+
+### With five different letters
+
+MARCH, MUSIC, MAJOR, MOVED, MEDIA, MIGHT, MATCH, MEANS, MAKES, MODEL, MONEY, MONTH, MINOR, MEDAL, MOVIE, MAYBE, MILES, MOUNT, MAYOR, MALES, MEANT, MIXED, METAL, MAGIC, MOUTH, MOVES, MARKS, MERIT, METRO, MORAL, MINES, MANOR, MASON, MOUSE, MAKER, MONKS, MARSH, MODES, MINUS, MINDS, MERCY, MOIST, MAPLE, MURAL, MOUND, MEALS, MIDST, MOTIF, MYTHS, MIXES, MINER, MINED, MATES, MULTI, MOTHS, MIXER, MOTEL, MAIZE, MACRO, MANLY, MANGO, MILKY, MENUS, MAINS, MOLAR, MOVER, MEATS, MORAY, MODAL, MISTY, MULES, MOGUL, MARES, MUTED, MELTS, MATED, MITES, MEDIC, MAIDS, MOIRE, MANIC, MELON, MOLES, MUFTI, MURKY, MACHO, MOURN, MUNCH, MOCKS, MINTS, MIDGE, MORES, MADLY, MAUVE, MAILS, MIRED, MANSE, MOWER, MOATS, MAZES, MISER, MEATY, MOCHA, MAVEN, MULCH, MOPED, MILER, MIRTH, MINTY, MANES, MINCE, MELDS, MILCH, MUSED, MOANS, MANGE, MUSHY, MEALY, MALTS, MOWED, MIKES, MARTS, MUSTY, MUTES
+
+### With three or more vowels
+
+MEDIA, MOVIE, MARIA, MOUSE, MOOSE, MAIZE, MANIA, MOIRE, MAUVE
 
  Narrow it down with your clues in the [Wordle helper](/wordle-helper/).

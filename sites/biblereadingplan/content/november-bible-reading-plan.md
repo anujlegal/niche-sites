@@ -1,15 +1,25 @@
 ---
-image: "/images/november-bible-reading-plan.webp"
-imageAlt: "November Bible reading plan: open Bible for daily reading"
+image: /images/november-bible-reading-plan.webp
+imageAlt: 'November Bible reading plan: open Bible for daily reading'
 imageW: 1200
 imageH: 670
-title: "November Bible Reading Plan: Days 305 to 334"
-listTitle: "November: days 305–334"
-description: "Your November readings for the read-the-Bible-in-a-year plan: Luke 18–20 to 2 Corinthians 7–10, about 3 chapters a day, with a printable checklist."
+title: 'November Bible Reading Plan: Days 305 to 334'
+listTitle: 'November: days 305–334'
+description: 'Your November readings for the read-the-Bible-in-a-year plan: Luke 18–20 to 2 Corinthians 7–10, about 3 chapters a day, with a printable checklist.'
 category: Reading plan
 order: 11
 date: 2026-12-01
-answer: "In November the plan covers Luke 18–20 to 2 Corinthians 7–10, days 305 to 334 of the year, at three or four chapters a day. Tick each day off as you go."
+answer: In November the plan covers Luke 18–20 to 2 Corinthians 7–10, days 305 to 334 of the year, at three or four chapters a day. Tick each day off as you go.
+faq:
+- q: What do I read in November?
+  a: November runs from Day 305 (Luke 18–20) to Day 334 (2 Corinthians 7–10) of the one-year plan. Each day lists the chapters to read.
+- q: How long does each day take?
+  a: Most days are three or four chapters, about 15 to 20 minutes of reading.
+- q: What if I fall behind?
+  a: Skip ahead to today's reading and catch up on missed days at the weekend, a little at a time. Trying to read several days at once is the usual reason people give up.
+- q: Can I print the November plan?
+  a: Yes. Use your browser's print option (Ctrl+P or Cmd+P) and the checklist prints as a table you can tick by hand.
+updated: '2026-12-03'
 ---
 
 <table class="left plan"><tr><th></th><th>Date</th><th>Day</th><th>Read</th></tr>

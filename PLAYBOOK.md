@@ -1,0 +1,115 @@
+# Daily content playbook (niche .click sites)
+
+This repo builds 9 static sites with `node build.js <slug|all>` and deploys each to Netlify.
+Every scheduled run follows this file exactly. Read it to the end before writing anything.
+
+## 0. Setup (each fresh session)
+
+1. Attach the repo with push access (`add_repo` owner `anujlegal`, repo `niche-sites`, access `push`), clone it to `/home/claude/niche-sites`, `cd` there, run `npm ci`.
+2. Git identity for commits: `-c user.name="Anuj Kumar" -c user.email="anuj@legaldesire.com"`.
+3. `proxies.txt` is not in git. Create it fresh (see Deploy).
+
+## 1. What to publish
+
+Publish **3 new pages per site** for the sites your run is assigned. Before choosing a topic:
+- list `sites/<slug>/content/` so you never repeat a slug or near-duplicate an existing page;
+- take topics from the backlog below, top first, skipping ones already published;
+- seasonal topics jump the queue when they are 2 to 8 weeks away (Christmas, New Year, Easter, Ramadan, back to school, tax season, Thanksgiving).
+If a backlog runs low, add 10 fresh topics to it in this file (people's real search phrasing).
+
+## 2. Writing rules (SEO + AEO)
+
+- English for a US/UK/UAE audience. Plain, human sentences. **No em-dashes anywhere** (use commas, colons, "to"). No filler intros, no "In today's world", no "delve", no hype.
+- **Never invent facts, prices, dates, laws or statistics.** Research every factual page with WebSearch/WebFetch from primary sources (official sites, government pages, the brand's own menu or press release). Put every source in `sources:` with a clear title and date. If you cannot verify something, leave it out or say it varies.
+- Prices: give the store/city/source and the month checked. Ranges are fine; guesses are not.
+- Title: the main keyword first, then a benefit, under ~65 characters where possible (e.g. `Five Guys Menu Prices 2026: Burgers, Fries and Shakes`).
+- `description`: 140 to 160 characters, contains the keyword, says what the reader gets.
+- `answer:` 40 to 70 words that fully answer the main query on its own (this feeds the "In short" box and AI answers). Lead with the number or fact.
+- Body: short intro (1 to 2 sentences), then H2s phrased the way people search ("How much is a Baconator?", "What time does breakfast end?"). Use tables for prices, dates and comparisons. 600 to 1,400 words for articles; recipes and wishes can be shorter if complete.
+- `faq:` 3 to 5 real questions with direct 1 to 3 sentence answers that don't just repeat the body word for word.
+- 2 to 4 internal links to related pages on the same site (`[text](/slug/)`).
+- `listTitle`: short card label (brand name for menuprices, e.g. `Five Guys`).
+- `category`: reuse an existing category of that site (see section 5). New category only if nothing fits.
+- `date:` today's date (YYYY-MM-DD). When updating an old page add `updated:`.
+
+Front matter template:
+
+```yaml
+---
+image: "/images/<slug>.webp"
+imageAlt: "<what the photo shows, with the keyword, no brand logos claimed>"
+imageW: 1200
+imageH: 675
+title: "..."
+listTitle: "..."
+description: "..."
+category: "..."
+answer: "..."
+faq:
+  - q: "..."
+    a: "..."
+sources:
+  - title: "Publisher: page title (Mon YYYY)"
+    url: "https://..."
+date: YYYY-MM-DD
+---
+```
+
+Tool pages (everycalculator, freephotoeditor, dailyanswers helper) add `type: tool` and `appCategory`, and their body starts with the working tool (`<div class="tool">` plus inline `<script>`, no external libraries), then the explanation. Copy the structure of `sites/everycalculator/content/tip-calculator.md`. Test the maths in Node before publishing. Tool pages don't need images.
+
+## 3. Images
+
+- Every non-tool page gets one photo. Use Higgsfield `generate_image` with model **`z_image`** (the cheapest model, 0.15 credits). Never use another model. Use `generate_image_batch` (max 12 per batch) for the run's images, then `jobs_wait`.
+- Prompt: realistic editorial photo of the subject, natural light, **no logos, no brand packaging, no readable text, no real people's faces as the focus**.
+- Download, convert to WebP (quality 78, max width 1200) with Pillow, save to `sites/<slug>/static/images/<page-slug>.webp`, set `imageW`/`imageH` to the real size.
+- Filename = page slug (keyword-named). Alt text = what is shown + keyword.
+
+## 4. Build, check, deploy, push
+
+1. `node build.js <slug>` must finish with no errors. Open `dist/<slug>/<page>/index.html` and check: answer box, FAQ, sources, image, no `—` characters (`grep -c "—"` on the new .md files must be 0).
+2. Deploy: call the Netlify tool `netlify-deploy-services-updater` with operation `deploy-site` and the siteId from `sites.json`. Copy the `--proxy-path` URL from its answer into `proxies.txt` as `<slug> <url>`, then run `./d.sh <slug>` (timeout 6 min). Proxy URLs expire quickly: get a fresh one right before each deploy. A 401 means expired, fetch a new one.
+3. Verify live: `curl -s https://<domain>/<page>/` returns 200 and contains the title; `curl -s https://<domain>/sitemap.xml` lists the new URLs.
+4. Commit only `sites/`, `seed/`, `build.js`, `PLAYBOOK.md`, `LOG.md`, then `git -c push.negotiate=true push origin main`. End the commit message with:
+   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`
+5. Append to `LOG.md`: date, site, the 3 URLs, and anything skipped and why.
+6. Google: every site is verified in Search Console and has `sitemap.xml` submitted, so Google picks up new URLs from the sitemap by itself. Don't try to log into Google.
+
+## 5. Sites, categories and backlogs
+
+### menuprices.click (US fast food menus)
+Categories: Burger chains, Chicken chains, Pizza chains, Mexican chains, Coffee and donuts, Sandwich chains. Slug pattern `<brand>-menu-prices`. `listTitle` = brand name exactly as the brand writes it. New brand pages appear automatically in the Menus row and the A to Z page; to place a big brand early in the row add its slug to `brandNav` in `site.json`.
+Backlog: Five Guys, Whataburger, Arby's, Panda Express, Sonic, Jack in the Box, Culver's, Dairy Queen, Wingstop, Papa John's, Little Caesars, Jersey Mike's, Jimmy John's, Panera Bread, Shake Shack, Carl's Jr., Hardee's, Zaxby's, Bojangles, El Pollo Loco, Del Taco, Qdoba, Krispy Kreme, Tim Hortons, Dutch Bros, White Castle, Checkers, Firehouse Subs, Steak 'n Shake, Cava. Then comparison pages: "Fast food breakfast hours", "Cheapest fast food value meals", "Fast food kids meal prices".
+
+### dinnerideas.click (easy weeknight dinners)
+Categories: 30-minute dinners, Air fryer (add Sheet pan, Slow cooker, Vegetarian when needed). Recipes need ingredients with amounts, numbered steps, times, servings, and a Recipe-friendly FAQ (storage, swaps, reheating).
+Backlog: air fryer chicken breast, honey garlic chicken, beef stir fry, chicken alfredo, slow cooker chili, sheet pan sausage and vegetables, shrimp tacos, lemon pepper chicken, teriyaki salmon, black bean burgers, chicken fried rice, butter chicken, baked ziti, turkey meatballs, stuffed peppers, Christmas dinner ideas (seasonal), leftover turkey recipes.
+
+### sendwishes.click (wishes and messages)
+Categories: Birthday wishes, Anniversary wishes, Holiday wishes (add Work messages, Sympathy when needed). Each page: 40+ original messages grouped by tone (short, funny, heartfelt, religious where fitting), with a copy-ready list. All original writing, never copied.
+Backlog (seasonal first): Christmas wishes for family, Christmas messages for coworkers and boss, New Year wishes for friends, happy holidays messages for clients, birthday wishes for dad, sister, brother, boss, husband; good morning messages; congratulations messages; retirement wishes; get well soon messages; thank you messages for teachers; Valentine's messages; sympathy messages.
+
+### govguide.click (plain-English public service guides, US/UK/UAE)
+Categories: US, UK, UAE. Only official sources (gov.uk, travel.state.gov, ssa.gov, dmv sites, u.ae, icp.gov.ae, rta.ae). State fees with the date checked.
+Backlog: first US passport application, replace Social Security card, REAL ID requirements, renew UK driving licence, change address on UK driving licence, apply for UK provisional licence, UK passport fees, UAE residence visa renewal, check Emirates ID status, UAE driving licence renewal, apply for US ITIN, UK council tax bands, US passport fees.
+
+### schoolholidays.click (term dates and public holidays)
+Categories: US, UK, UAE (add India, Canada, Australia when used). Dates only from official calendars, with the source.
+Backlog: UAE school holidays 2026-27, Ramadan 2027 dates, Eid al-Fitr 2027, Easter 2027 dates, UK school term dates 2026-27 (London boroughs then big councils one by one), NYC public school calendar 2026-27, India public holidays 2027, Canada statutory holidays 2027, Australia public holidays 2027, US federal holidays 2028.
+
+### biblereadingplan.click (Bible reading plans)
+Categories: Reading plan, Guides. Quote only public-domain translations (KJV, WEB) and name them.
+Backlog: Advent reading plan, Christmas Bible verses (KJV), chronological Bible reading plan, New Testament in 90 days, Psalms and Proverbs in a month, Gospels in 30 days, Lent reading plan 2027, how long it takes to read the Bible, how many books are in the Bible, Bible verses for New Year.
+
+### dailyanswers.click (word game help, tool site)
+Categories: Word lists, Guides, Tools. Generate every word list from a real dictionary (install an npm word list package such as `an-array-of-english-words` and filter it in code), never type words from memory. Keep lists of common words first.
+Backlog: 5-letter words ending in each common letter (E, Y, T, H, K, L, R, S), 5-letter words with no vowels except Y, 5-letter words with double letters, 4-letter words starting with each letter, 6-letter words starting with A to Z, Wordle hard mode tips, best second words in Wordle.
+
+### everycalculator.click (calculator tools)
+Categories: Money, Everyday, Work. Backlog: BMI calculator, compound interest, mortgage payment, discount, sales tax, UAE VAT 5% calculator, date difference, time duration, GPA, fuel cost, savings goal, overtime pay, salary after tax (UK), inflation calculator. Each tool has the formula explained and worked examples.
+
+### freephotoeditor.click (browser photo tools)
+Categories: Tools, Guides. Tools run fully in the browser with canvas, nothing uploaded. Backlog: PNG to JPG converter, WebP to JPG converter, image to PDF, add text to photo, add border, round corners, passport photo size guide (US/UK/UAE), how to make a photo smaller for email, best image sizes for social media 2026.
+
+## 6. Report
+
+At the end, send the user one short message: sites updated, the new page titles with URLs, credits used for images, and anything that failed. No em-dashes.

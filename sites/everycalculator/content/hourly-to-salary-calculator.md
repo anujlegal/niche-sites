@@ -1,14 +1,21 @@
 ---
-title: "Hourly to Salary Calculator: Hourly Wage to Annual Pay"
-listTitle: "Hourly to salary calculator"
-description: "Convert an hourly wage into weekly, monthly and yearly pay, or a salary back into an hourly rate, based on your hours per week and weeks worked."
+title: 'Hourly to Salary Calculator: Hourly Wage to Annual Pay'
+listTitle: Hourly to salary calculator
+description: Convert an hourly wage into weekly, monthly and yearly pay, or a salary back into an hourly rate, based on your hours per week and weeks worked.
 category: Work
 featured: true
 order: 5
-answer: "Annual pay = hourly rate × hours per week × weeks worked per year. At 40 hours a week for 52 weeks, $25 an hour is $52,000 a year, about $4,333 a month."
+answer: Annual pay = hourly rate × hours per week × weeks worked per year. At 40 hours a week for 52 weeks, $25 an hour is $52,000 a year, about $4,333 a month.
 type: tool
 appCategory: FinanceApplication
 date: 2026-12-01
+faq:
+- q: How do I convert an hourly wage to a yearly salary?
+  a: Multiply the hourly rate by hours per week and then by 52. At $25 an hour and 40 hours a week, that is $25 × 40 × 52 = $52,000 a year before tax.
+- q: How many working hours are in a year?
+  a: A full-time 40-hour week over 52 weeks is 2,080 hours. Take off unpaid holidays or leave if you have them.
+- q: How do I convert a salary to an hourly rate?
+  a: Divide the yearly salary by 2,080 for a 40-hour week. $60,000 a year is about $28.85 an hour.
 ---
 
 <div class="tool">

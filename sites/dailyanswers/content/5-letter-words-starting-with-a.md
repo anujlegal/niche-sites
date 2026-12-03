@@ -1,13 +1,47 @@
 ---
-title: "5 Letter Words Starting With A: 175 Common Words"
-listTitle: "Starting with A"
-description: "A list of 175 common five-letter words that start with A, most common first. Useful for Wordle and other word games."
-category: "Word lists"
+title: '5 Letter Words Starting With A: 175 Common Words'
+listTitle: Starting with A
+description: A list of 175 common five-letter words that start with A, most common first. Useful for Wordle and other word games.
+category: Word lists
 order: 197
-answer: "Common five-letter words starting with A include AFTER, ABOUT, ALIGN, ABOVE, ALBUM, ADDED, AGAIN, ALONG. The full list below has 175 words, sorted with the most common first."
+answer: Common five-letter words starting with A include AFTER, ABOUT, ALIGN, ABOVE, ALBUM, ADDED, AGAIN, ALONG. The full list below has 175 words, sorted with the most common first.
 date: 2026-12-01
+faq:
+- q: How many 5-letter words start with A?
+  a: This page lists 175 common five-letter words starting with A. Full Scrabble dictionaries include more, but most are rare words that Wordle does not use as answers.
+- q: What are the most common 5-letter words starting with A?
+  a: The most common are AFTER, ABOUT, ALIGN, ABOVE, ALBUM, ADDED.
+- q: What 5-letter words start with A and end with E?
+  a: 'From this list: ABOVE, AGREE, ALONE, AWARE, ABUSE, ASIDE, ARGUE, ALIVE, APPLE, ANGLE.'
+- q: What 5-letter words start with A and end with Y?
+  a: 'From this list: APPLY, ABBEY, ARRAY, ANGRY, ALLEY, ALLOY, AGONY, ASSAY, ANNOY, APTLY.'
+- q: Which A words are good Wordle guesses?
+  a: 'Words with five different letters test the most letters at once. From this list: AFTER, ABOUT, ALIGN, ABOVE, ALBUM, ALONG, ACTOR, ASKED.'
+image: /images/5-letter-words.webp
+imageAlt: Letter tiles spelling five-letter words, word list for words starting with A
+imageW: 1200
+imageH: 675
+updated: '2026-12-03'
 ---
 
 <p class="mono" style="word-spacing:12px;line-height:2.1;font-size:17px">AFTER ABOUT ALIGN ABOVE ALBUM ADDED AGAIN ALONG AWARD AREAS ACTOR AGREE ASKED ALLOW ALONE AVOID APPLY AIRED AGENT AHEAD APART ARMED ADULT AWARE AUDIO ABUSE ASIDE ACTED ARGUE ALIVE ARENA AIMED APPLE ANGLE ANGEL ACRES ANIME ABBEY ADMIT ALPHA ARRAY ALIEN ANGRY ALIAS ADOPT AROSE ALTAR ARROW ALTER ATLAS ARISE ANGER ASSET ALERT ATOMS ACUTE AIDED ABBOT ALIKE ASHES ADAPT ACIDS AMINO AMBER ALARM AUDIT ALLEY ANNEX AWFUL AMPLE ANKLE ALLOY ATTIC ADOBE AMEND ABIDE ALGAE AISLE AVAIL AMOUR AWAKE AWAIT ARSON AZURE ARIAS ATOLL ASPEN AXIAL ALOUD ADEPT AXIOM AGILE AEGIS AXLES ABYSS ACORN AVIAN ABODE AGONY ALDER AIDES AFOUL APRON ASSAY ANONS AROMA ANNOY ASCOT ANODE ANION ANVIL ABORT ALIBI AVERT APTLY ASTER ALOFT AUNTS ANGST AMPLY ADORN ALOHA AMITY ARGON AURAL AMIGO AUGER ALOOF AXONS AWOKE ADORE ASKEW AMASS ADDER AMISS AMUSE ALTOS AUTOS AORTA ABUTS ASSES AGAVE ABACK ABATE ADAGE ADIEU AGATE APHID AFFIX ATONE ATRIA ANTES AFOOT AWASH ALLAY AFIRE ANNUL ALLOT AMAZE AGAPE ACHES ATTAR ARTSY APSES AUGUR ANISE ANTIC ALUMS AVAST ASHEN AXING ACRID ABHOR APACE AURAS</p>
+
+## A words by pattern
+
+### Ending in E
+
+ABOVE, AGREE, ALONE, AWARE, ABUSE, ASIDE, ARGUE, ALIVE, APPLE, ANGLE, ANIME, AROSE, ARISE, ACUTE, ALIKE, AMPLE, ANKLE, ADOBE, ABIDE, ALGAE, AISLE, AWAKE, AZURE, AGILE, ABODE, ANODE, AWOKE, ADORE, AMUSE, AGAVE, ABATE, ADAGE, AGATE, ATONE, AFIRE, AMAZE, AGAPE, ANISE, APACE
+
+### Ending in Y
+
+APPLY, ABBEY, ARRAY, ANGRY, ALLEY, ALLOY, AGONY, ASSAY, ANNOY, APTLY, AMPLY, AMITY, ALLAY, ARTSY
+
+### With five different letters
+
+AFTER, ABOUT, ALIGN, ABOVE, ALBUM, ALONG, ACTOR, ASKED, ALONE, AVOID, AIRED, AGENT, ARMED, ADULT, AUDIO, ABUSE, ASIDE, ACTED, ARGUE, ALIVE, AIMED, ANGLE, ANGEL, ACRES, ANIME, ADMIT, ALIEN, ANGRY, ADOPT, AROSE, ALTER, ARISE, ANGER, ALERT, ATOMS, ACUTE, ALIKE, ACIDS, AMINO, AMBER, AUDIT, AWFUL, AMPLE, ANKLE, ADOBE, AMEND, ABIDE, AISLE, AMOUR, ARSON, AZURE, ASPEN, ALOUD, ADEPT, AXIOM, AGILE, AEGIS, AXLES, ACORN, ABODE, AGONY, ALDER, AIDES, AFOUL, APRON, ASCOT, ANODE, ANVIL, ABORT, AVERT, APTLY, ASTER, ALOFT, AUNTS, ANGST, AMPLY, ADORN, AMITY, ARGON, AMIGO, AUGER, AXONS, AWOKE, ADORE, ASKEW, AMUSE, ALTOS, AUTOS, ABUTS, ADIEU, APHID, ATONE, ANTES, AFIRE, ACHES, ARTSY, ANISE, ANTIC, ALUMS, ASHEN, AXING, ACRID, ABHOR
+
+### With three or more vowels
+
+ABOUT, ABOVE, AGAIN, AREAS, AGREE, ALONE, AVOID, AIRED, AHEAD, AWARE, AUDIO, ABUSE, ASIDE, ARGUE, ALIVE, ARENA, AIMED, ANIME, ALIEN, ALIAS, AROSE, ARISE, ACUTE, AIDED, ALIKE, AMINO, AUDIT, ADOBE, ABIDE, ALGAE, AISLE, AVAIL, AMOUR, AWAKE, AWAIT, AZURE, ARIAS, AXIAL, ALOUD, AXIOM, AGILE, AEGIS, AVIAN, ABODE, AIDES, AFOUL, AROMA, ANODE, ANION, ALIBI, ALOHA, AURAL, AMIGO, AUGER, ALOOF, AWOKE, ADORE, AMUSE, AUTOS, AORTA, AGAVE, ABATE, ADAGE, ADIEU, AGATE, ATONE, ATRIA, AFOOT, AFIRE, AMAZE, AGAPE, AUGUR, ANISE, APACE, AURAS
 
  Narrow it down with your clues in the [Wordle helper](/wordle-helper/).

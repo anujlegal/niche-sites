@@ -1,15 +1,25 @@
 ---
-image: "/images/january-bible-reading-plan.webp"
-imageAlt: "January Bible reading plan: open Bible for daily reading"
+image: /images/january-bible-reading-plan.webp
+imageAlt: 'January Bible reading plan: open Bible for daily reading'
 imageW: 1200
 imageH: 670
-title: "January Bible Reading Plan: Days 1 to 31"
-listTitle: "January: days 1–31"
-description: "Your January readings for the read-the-Bible-in-a-year plan: Genesis 1–3 to Leviticus 8–10, about 3 chapters a day, with a printable checklist."
+title: 'January Bible Reading Plan: Days 1 to 31'
+listTitle: 'January: days 1–31'
+description: 'Your January readings for the read-the-Bible-in-a-year plan: Genesis 1–3 to Leviticus 8–10, about 3 chapters a day, with a printable checklist.'
 category: Reading plan
 order: 1
 date: 2026-12-01
-answer: "In January the plan covers Genesis 1–3 to Leviticus 8–10, days 1 to 31 of the year, at three or four chapters a day. Tick each day off as you go."
+answer: In January the plan covers Genesis 1–3 to Leviticus 8–10, days 1 to 31 of the year, at three or four chapters a day. Tick each day off as you go.
+faq:
+- q: What do I read in January?
+  a: January runs from Day 1 (Genesis 1–3) to Day 31 (Leviticus 8–10) of the one-year plan. Each day lists the chapters to read.
+- q: How long does each day take?
+  a: Most days are three or four chapters, about 15 to 20 minutes of reading.
+- q: What if I fall behind?
+  a: Skip ahead to today's reading and catch up on missed days at the weekend, a little at a time. Trying to read several days at once is the usual reason people give up.
+- q: Can I print the January plan?
+  a: Yes. Use your browser's print option (Ctrl+P or Cmd+P) and the checklist prints as a table you can tick by hand.
+updated: '2026-12-03'
 ---
 
 <table class="left plan"><tr><th></th><th>Date</th><th>Day</th><th>Read</th></tr>

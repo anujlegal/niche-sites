@@ -1,14 +1,21 @@
 ---
-title: "Age Calculator: Exact Age in Years, Months and Days"
-listTitle: "Age calculator"
-description: "Find your exact age in years, months and days, plus total days lived and days until your next birthday. Works for any date of birth."
+title: 'Age Calculator: Exact Age in Years, Months and Days'
+listTitle: Age calculator
+description: Find your exact age in years, months and days, plus total days lived and days until your next birthday. Works for any date of birth.
 category: Everyday
 featured: true
 order: 3
 appCategory: UtilitiesApplication
-answer: "Your exact age is the number of full years since your birth date, plus the months and days since your last birthday. Enter your date of birth and today's date to see it, along with the total days you have lived."
+answer: Your exact age is the number of full years since your birth date, plus the months and days since your last birthday. Enter your date of birth and today's date to see it, along with the total days you have lived.
 type: tool
 date: 2026-12-01
+faq:
+- q: How is age calculated?
+  a: Count the full years since your birth date, then the months and days left over. If your birthday has not come yet this year, you are one year younger than the year difference.
+- q: How old am I if I was born on February 29?
+  a: In non-leap years most people count the birthday on February 28 or March 1. Legal rules differ by country.
+- q: Can I find my age in days?
+  a: Yes. Enter your birth date and the calculator shows your age in years, months and days, plus the total number of days.
 ---
 
 <div class="tool">

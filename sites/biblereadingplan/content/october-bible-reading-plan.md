@@ -1,15 +1,25 @@
 ---
-image: "/images/october-bible-reading-plan.webp"
-imageAlt: "October Bible reading plan: open Bible for daily reading"
+image: /images/october-bible-reading-plan.webp
+imageAlt: 'October Bible reading plan: open Bible for daily reading'
 imageW: 1200
 imageH: 670
-title: "October Bible Reading Plan: Days 274 to 304"
-listTitle: "October: days 274–304"
-description: "Your October readings for the read-the-Bible-in-a-year plan: Jonah 1–3 to Luke 15–17, about 3 chapters a day, with a printable checklist."
+title: 'October Bible Reading Plan: Days 274 to 304'
+listTitle: 'October: days 274–304'
+description: 'Your October readings for the read-the-Bible-in-a-year plan: Jonah 1–3 to Luke 15–17, about 3 chapters a day, with a printable checklist.'
 category: Reading plan
 order: 10
 date: 2026-12-01
-answer: "In October the plan covers Jonah 1–3 to Luke 15–17, days 274 to 304 of the year, at three or four chapters a day. Tick each day off as you go."
+answer: In October the plan covers Jonah 1–3 to Luke 15–17, days 274 to 304 of the year, at three or four chapters a day. Tick each day off as you go.
+faq:
+- q: What do I read in October?
+  a: October runs from Day 274 (Jonah 1–3) to Day 304 (Luke 15–17) of the one-year plan. Each day lists the chapters to read.
+- q: How long does each day take?
+  a: Most days are three or four chapters, about 15 to 20 minutes of reading.
+- q: What if I fall behind?
+  a: Skip ahead to today's reading and catch up on missed days at the weekend, a little at a time. Trying to read several days at once is the usual reason people give up.
+- q: Can I print the October plan?
+  a: Yes. Use your browser's print option (Ctrl+P or Cmd+P) and the checklist prints as a table you can tick by hand.
+updated: '2026-12-03'
 ---
 
 <table class="left plan"><tr><th></th><th>Date</th><th>Day</th><th>Read</th></tr>

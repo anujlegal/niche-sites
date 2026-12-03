@@ -1,13 +1,47 @@
 ---
-title: "5 Letter Words Starting With G: 163 Common Words"
-listTitle: "Starting with G"
-description: "A list of 163 common five-letter words that start with G, most common first. Useful for Wordle and other word games."
-category: "Word lists"
+title: '5 Letter Words Starting With G: 163 Common Words'
+listTitle: Starting with G
+description: A list of 163 common five-letter words that start with G, most common first. Useful for Wordle and other word games.
+category: Word lists
 order: 203
-answer: "Common five-letter words starting with G include GROUP, GIVEN, GAMES, GREAT, GOING, GREEN, GENUS, GRAND. The full list below has 163 words, sorted with the most common first."
+answer: Common five-letter words starting with G include GROUP, GIVEN, GAMES, GREAT, GOING, GREEN, GENUS, GRAND. The full list below has 163 words, sorted with the most common first.
 date: 2026-12-01
+faq:
+- q: How many 5-letter words start with G?
+  a: This page lists 163 common five-letter words starting with G. Full Scrabble dictionaries include more, but most are rare words that Wordle does not use as answers.
+- q: What are the most common 5-letter words starting with G?
+  a: The most common are GROUP, GIVEN, GAMES, GREAT, GOING, GREEN.
+- q: What 5-letter words start with G and end with E?
+  a: 'From this list: GRADE, GUIDE, GENRE, GRACE, GRAVE, GROVE, GLOBE, GAUGE, GABLE, GRAPE.'
+- q: What 5-letter words start with G and end with Y?
+  a: 'From this list: GLORY, GYPSY, GULLY, GOOFY, GABBY, GRAVY, GOODY, GODLY, GUSTY, GUPPY.'
+- q: Which G words are good Wordle guesses?
+  a: 'Words with five different letters test the most letters at once. From this list: GROUP, GIVEN, GAMES, GREAT, GENUS, GRAND, GIVES, GOALS.'
+image: /images/5-letter-words.webp
+imageAlt: Letter tiles spelling five-letter words, word list for words starting with G
+imageW: 1200
+imageH: 675
+updated: '2026-12-03'
 ---
 
 <p class="mono" style="word-spacing:12px;line-height:2.1;font-size:17px">GROUP GIVEN GAMES GREAT GOING GREEN GENUS GRAND GIVES GOALS GIRLS GRADE GUIDE GUEST GRANT GUARD GUESS GLASS GOODS GENRE GROWN GIANT GROWS GRACE GRAVE GHOST GATES GRASS GROVE GLOBE GENES GAUGE GROSS GRAIN GRAPH GLORY GAINS GUILD GIFTS GONNA GUILT GASES GABLE GAMMA GRAPE GRIEF GRASP GORGE GANGS GOOSE GYPSY GOATS GOTTA GRAMS GROOM GUISE GEARS GECKO GLOVE GRILL GRIND GRABS GAMER GREED GLAND GENIE GNOME GLIDE GILLS GEESE GLOSS GREET GULLY GOOFY GROIN GOLDS GUSTS GRIDS GRIPS GRAIL GIMME GRAFT GULLS GLAZE GRIST GURUS GULCH GATED GLUED GOONS GOWNS GAUNT GABBY GRAVY GLARE GLYPH GRAZE GRIME GAMUT GEEKS GOURD GIRTH GERMS GLADE GRUNT GLOOM GULAG GOODY GRATE GALES GRUFF GODLY GUSTO GLENS GHOUL GALLS GUANO GRIPE GLEAN GUSTY GUPPY GROUT GALAS GAMED GUAVA GIDDY GONGS GUILE GLOWS GAUDY GROWL GEEKY GUMBO GIZMO GAUZE GORSE GREBE GUYED GRITS GAZES GUTSY GAVEL GENTS GLITZ GOUGE GROAN GLEAM GAFFE GOLLY GUMMY GRUBS GAITS GRADS GLUES GORES GNATS GOOEY GRIMY GRINS GLINT GRUEL GOADS GENII</p>
+
+## G words by pattern
+
+### Ending in E
+
+GRADE, GUIDE, GENRE, GRACE, GRAVE, GROVE, GLOBE, GAUGE, GABLE, GRAPE, GORGE, GOOSE, GUISE, GLOVE, GENIE, GNOME, GLIDE, GEESE, GIMME, GLAZE, GLARE, GRAZE, GRIME, GLADE, GRATE, GRIPE, GUILE, GAUZE, GORSE, GREBE, GOUGE, GAFFE
+
+### Ending in Y
+
+GLORY, GYPSY, GULLY, GOOFY, GABBY, GRAVY, GOODY, GODLY, GUSTY, GUPPY, GIDDY, GAUDY, GEEKY, GUTSY, GOLLY, GUMMY, GOOEY, GRIMY
+
+### With five different letters
+
+GROUP, GIVEN, GAMES, GREAT, GENUS, GRAND, GIVES, GOALS, GIRLS, GRADE, GUIDE, GUEST, GRANT, GUARD, GROWN, GIANT, GROWS, GRACE, GRAVE, GHOST, GATES, GROVE, GLOBE, GRAIN, GRAPH, GLORY, GAINS, GUILD, GIFTS, GUILT, GABLE, GRAPE, GRIEF, GRASP, GOATS, GRAMS, GUISE, GEARS, GECKO, GLOVE, GRIND, GRABS, GAMER, GLAND, GNOME, GLIDE, GROIN, GOLDS, GRIDS, GRIPS, GRAIL, GRAFT, GLAZE, GRIST, GULCH, GATED, GLUED, GOWNS, GAUNT, GRAVY, GLARE, GLYPH, GRAZE, GRIME, GAMUT, GOURD, GIRTH, GERMS, GLADE, GRUNT, GRATE, GALES, GODLY, GUSTO, GLENS, GHOUL, GUANO, GRIPE, GLEAN, GUSTY, GROUT, GAMED, GUILE, GLOWS, GAUDY, GROWL, GUMBO, GIZMO, GAUZE, GORSE, GUYED, GRITS, GAZES, GUTSY, GAVEL, GENTS, GLITZ, GROAN, GLEAM, GRUBS, GAITS, GRADS, GLUES, GORES, GNATS, GRIMY, GRINS, GLINT, GRUEL, GOADS
+
+### With three or more vowels
+
+GUIDE, GAUGE, GOOSE, GUISE, GENIE, GEESE, GUANO, GUAVA, GUILE, GAUZE, GOUGE, GOOEY, GENII
 
  Narrow it down with your clues in the [Wordle helper](/wordle-helper/).

@@ -1,13 +1,47 @@
 ---
-title: "5 Letter Words Starting With R: 168 Common Words"
-listTitle: "Starting with R"
-description: "A list of 168 common five-letter words that start with R, most common first. Useful for Wordle and other word games."
-category: "Word lists"
+title: '5 Letter Words Starting With R: 168 Common Words'
+listTitle: Starting with R
+description: A list of 168 common five-letter words that start with R, most common first. Useful for Wordle and other word games.
+category: Word lists
 order: 214
-answer: "Common five-letter words starting with R include RIGHT, RIVER, ROUND, RADIO, RATIO, REFER, RANGE, ROUTE. The full list below has 168 words, sorted with the most common first."
+answer: Common five-letter words starting with R include RIGHT, RIVER, ROUND, RADIO, RATIO, REFER, RANGE, ROUTE. The full list below has 168 words, sorted with the most common first.
 date: 2026-12-01
+faq:
+- q: How many 5-letter words start with R?
+  a: This page lists 168 common five-letter words starting with R. Full Scrabble dictionaries include more, but most are rare words that Wordle does not use as answers.
+- q: What are the most common 5-letter words starting with R?
+  a: The most common are RIGHT, RIVER, ROUND, RADIO, RATIO, REFER.
+- q: What 5-letter words start with R and end with E?
+  a: 'From this list: RANGE, ROUTE, RAISE, RIDGE, RIFLE, ROUGE, REVUE, ROGUE, REUSE, RHYME.'
+- q: What 5-letter words start with R and end with Y?
+  a: 'From this list: RUGBY, READY, REPLY, ROCKY, RALLY, RELAY, RANDY, RAINY, RUSTY, RISKY.'
+- q: Which R words are good Wordle guesses?
+  a: 'Words with five different letters test the most letters at once. From this list: RIGHT, ROUND, RADIO, RATIO, RANGE, ROUTE, ROYAL, RULES.'
+image: /images/5-letter-words.webp
+imageAlt: Letter tiles spelling five-letter words, word list for words starting with R
+imageW: 1200
+imageH: 675
+updated: '2026-12-03'
 ---
 
 <p class="mono" style="word-spacing:12px;line-height:2.1;font-size:17px">RIGHT RIVER ROUND RADIO RATIO REFER RANGE ROUTE ROYAL RULES ROMAN REACH RURAL ROLES RACES RUGBY ROADS READY RULED RAISE ROOMS REIGN REPLY RATES READS ROOTS RAPID RANKS RIVAL RATED RIDGE ROCKS ROGER RIFLE RULER RABBI ROBOT ROUGH ROBIN RADAR ROCKY RUINS RIDER REBEL RALLY RELAY RISES RANCH RINGS REALM RISKS RAIDS RIDES RACED RIOTS RANDY ROLLS ROUGE REACT RACER RIGID ROSES REVUE RAVEN RAILS RISEN RAINS ROOFS RITES ROGUE RAPED RESTS RAINY ROVER RENEW RESET REUSE RHYME ROTOR ROWER ROPES RODEO RUSTY REEFS RISKY REEVE RAMPS REFIT RELAX RENTS RESIN ROACH RELIC RAZED RAZOR RHINO REGAL REPAY RENAL ROBES REHAB REMIT RIFFS REPEL ROUSE ROWED RAPES RARER REEDS REINS RECAP RACKS REELS RANTS ROAST ROOST ROWDY RAFTS RAVEL RAJAH RUNES RAGED RERUN RADII RAYON RABID REALS REEDY REEKS RECUR RADON REVEL REBUT RUPEE RUMBA ROPED RAKED RINSE RINKS RUDDY RAKES REDID REBUS RISER RAGAS RICKS ROOKS REAMS RIPEN RIFTS RAGES RIVET RIMES RAVES RETRY ROARS ROAMS RIVEN RUNGS RASPY ROSIN REARS RAVED ROBED RILED RUNNY RUMMY ROOMY</p>
+
+## R words by pattern
+
+### Ending in E
+
+RANGE, ROUTE, RAISE, RIDGE, RIFLE, ROUGE, REVUE, ROGUE, REUSE, RHYME, REEVE, ROUSE, RUPEE, RINSE
+
+### Ending in Y
+
+RUGBY, READY, REPLY, ROCKY, RALLY, RELAY, RANDY, RAINY, RUSTY, RISKY, REPAY, ROWDY, REEDY, RUDDY, RETRY, RASPY, RUNNY, RUMMY, ROOMY
+
+### With five different letters
+
+RIGHT, ROUND, RADIO, RATIO, RANGE, ROUTE, ROYAL, RULES, ROMAN, REACH, ROLES, RACES, RUGBY, ROADS, READY, RULED, RAISE, REIGN, REPLY, RATES, READS, RAPID, RANKS, RIVAL, RATED, RIDGE, ROCKS, RIFLE, ROUGH, ROBIN, ROCKY, RUINS, RELAY, RANCH, RINGS, REALM, RAIDS, RIDES, RACED, RIOTS, RANDY, ROUGE, REACT, RAVEN, RAILS, RISEN, RAINS, RITES, ROGUE, RAPED, RAINY, RHYME, ROPES, RUSTY, RISKY, RAMPS, REFIT, RELAX, RENTS, RESIN, ROACH, RELIC, RAZED, RHINO, REGAL, REPAY, RENAL, ROBES, REHAB, REMIT, ROUSE, ROWED, RAPES, REINS, RECAP, RACKS, RANTS, ROAST, ROWDY, RAFTS, RAVEL, RUNES, RAGED, RAYON, RABID, REALS, RADON, REBUT, RUMBA, ROPED, RAKED, RINSE, RINKS, RAKES, REBUS, RICKS, REAMS, RIPEN, RIFTS, RAGES, RIVET, RIMES, RAVES, ROAMS, RIVEN, RUNGS, RASPY, ROSIN, RAVED, ROBED, RILED
+
+### With three or more vowels
+
+RADIO, RATIO, ROUTE, RAISE, ROUGE, REVUE, ROGUE, REUSE, RODEO, REEVE, ROUSE, RADII, RUPEE
 
  Narrow it down with your clues in the [Wordle helper](/wordle-helper/).

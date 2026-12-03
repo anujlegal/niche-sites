@@ -1,13 +1,47 @@
 ---
-title: "5 Letter Words Starting With D: 177 Common Words"
-listTitle: "Starting with D"
-description: "A list of 177 common five-letter words that start with D, most common first. Useful for Wordle and other word games."
-category: "Word lists"
+title: '5 Letter Words Starting With D: 177 Common Words'
+listTitle: Starting with D
+description: A list of 177 common five-letter words that start with D, most common first. Useful for Wordle and other word games.
+category: Word lists
 order: 200
-answer: "Common five-letter words starting with D include DEATH, DEBUT, DOING, DANCE, DAILY, DRAFT, DRAMA, DRIVE. The full list below has 177 words, sorted with the most common first."
+answer: Common five-letter words starting with D include DEATH, DEBUT, DOING, DANCE, DAILY, DRAFT, DRAMA, DRIVE. The full list below has 177 words, sorted with the most common first.
 date: 2026-12-01
+faq:
+- q: How many 5-letter words start with D?
+  a: This page lists 177 common five-letter words starting with D. Full Scrabble dictionaries include more, but most are rare words that Wordle does not use as answers.
+- q: What are the most common 5-letter words starting with D?
+  a: The most common are DEATH, DEBUT, DOING, DANCE, DAILY, DRAFT.
+- q: What 5-letter words start with D and end with E?
+  a: 'From this list: DANCE, DRIVE, DROVE, DENSE, DRAKE, DODGE, DRONE, DIODE, DELVE, DEUCE.'
+- q: What 5-letter words start with D and end with Y?
+  a: 'From this list: DAILY, DELAY, DERBY, DIARY, DIRTY, DAIRY, DEITY, DECAY, DUCHY, DAISY.'
+- q: Which D words are good Wordle guesses?
+  a: 'Words with five different letters test the most letters at once. From this list: DEATH, DEBUT, DOING, DANCE, DAILY, DRAFT, DRIVE, DATES.'
+image: /images/5-letter-words.webp
+imageAlt: Letter tiles spelling five-letter words, word list for words starting with D
+imageW: 1200
+imageH: 675
+updated: '2026-12-03'
 ---
 
 <p class="mono" style="word-spacing:12px;line-height:2.1;font-size:17px">DEATH DEBUT DOING DANCE DAILY DRAFT DRAMA DRIVE DATES DRUMS DOUBT DRAWN DEPTH DATED DREAM DRUGS DOORS DOZEN DEALT DEALS DRINK DRESS DYING DELAY DEPOT DELTA DROVE DEVIL DRAWS DERBY DENSE DIARY DIRTY DEMON DAIRY DROPS DEITY DRUNK DRAKE DECAY DEBTS DRIED DRILL DIGIT DISCO DONOR DWARF DRAIN DISCS DOWNS DUCHY DODGE DEEDS DRIFT DAISY DEMOS DITCH DOLLS DIVER DUCKS DOCKS DUKES DADDY DUNES DRONE DOSES DECKS DUMMY DITTO DISKS DARTS DINER DOLLY DUSTY DETER DEFER DOUGH DUETS DOMES DIETS DUNNO DESKS DRANK DIVES DUMPS DRIER DROWN DOWRY DWELL DUCAL DOMED DANDY DREAD DOGMA DEANS DARED DECOR DIZZY DEEMS DEBUG DEBIT DAFFY DECOY DIODE DAMES DRAGS DUSKY DUCTS DOVES DELVE DIVAS DRUID DUELS DATUM DYKES DENIM DRYER DRIES DARES DIVED DIALS DEUCE DORMS DWELT DINGO DIMER DUDES DALES DAZED DUPED DICKS DOWNY DOPED DINED DIVAN DIMLY DIMES DINKY DOYEN DITTY DECAL DALLY DIRGE DICED DRIPS DROOP DROLL DETOX DINGY DRAPE DICEY DEISM DOTTY DOGGY DENTS DILLY DROSS DOPEY DINES DOWDY DAWNS DECRY DAVIT DICTA DEBAR DIRKS DUPES DELLS DRYAD DACHA DYERS DREGS DOWSE DUNCE DUNKS DOUSE DOWEL</p>
+
+## D words by pattern
+
+### Ending in E
+
+DANCE, DRIVE, DROVE, DENSE, DRAKE, DODGE, DRONE, DIODE, DELVE, DEUCE, DIRGE, DRAPE, DOWSE, DUNCE, DOUSE
+
+### Ending in Y
+
+DAILY, DELAY, DERBY, DIARY, DIRTY, DAIRY, DEITY, DECAY, DUCHY, DAISY, DADDY, DUMMY, DOLLY, DUSTY, DOWRY, DANDY, DIZZY, DAFFY, DECOY, DUSKY, DOWNY, DIMLY, DINKY, DITTY, DALLY, DINGY, DICEY, DOTTY, DOGGY, DILLY, DOPEY, DOWDY, DECRY
+
+### With five different letters
+
+DEATH, DEBUT, DOING, DANCE, DAILY, DRAFT, DRIVE, DATES, DRUMS, DOUBT, DRAWN, DEPTH, DREAM, DRUGS, DOZEN, DEALT, DEALS, DRINK, DYING, DELAY, DEPOT, DELTA, DROVE, DEVIL, DRAWS, DERBY, DIARY, DIRTY, DEMON, DAIRY, DROPS, DEITY, DRUNK, DRAKE, DECAY, DEBTS, DISCO, DWARF, DRAIN, DOWNS, DUCHY, DRIFT, DAISY, DEMOS, DITCH, DIVER, DUCKS, DOCKS, DUKES, DUNES, DRONE, DECKS, DARTS, DINER, DUSTY, DOUGH, DUETS, DOMES, DIETS, DRANK, DIVES, DUMPS, DROWN, DOWRY, DUCAL, DOGMA, DEANS, DECOR, DEBUG, DEBIT, DECOY, DAMES, DRAGS, DUSKY, DUCTS, DOVES, DIVAS, DUELS, DATUM, DYKES, DENIM, DRIES, DARES, DIALS, DORMS, DWELT, DINGO, DIMER, DALES, DICKS, DOWNY, DIVAN, DIMLY, DIMES, DINKY, DOYEN, DECAL, DIRGE, DRIPS, DETOX, DINGY, DRAPE, DICEY, DEISM, DENTS, DOPEY, DINES, DAWNS, DECRY, DAVIT, DICTA, DEBAR, DIRKS, DUPES, DYERS, DREGS, DOWSE, DUNCE, DUNKS, DOUSE, DOWEL
+
+### With three or more vowels
+
+DIODE, DEUCE, DOUSE
 
  Narrow it down with your clues in the [Wordle helper](/wordle-helper/).

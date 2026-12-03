@@ -1,15 +1,25 @@
 ---
-image: "/images/march-bible-reading-plan.webp"
-imageAlt: "March Bible reading plan: open Bible for daily reading"
+image: /images/march-bible-reading-plan.webp
+imageAlt: 'March Bible reading plan: open Bible for daily reading'
 imageW: 1200
 imageH: 670
-title: "March Bible Reading Plan: Days 60 to 90"
-listTitle: "March: days 60–90"
-description: "Your March readings for the read-the-Bible-in-a-year plan: Joshua 6–8 to 1 Kings 1–2, about 3 chapters a day, with a printable checklist."
+title: 'March Bible Reading Plan: Days 60 to 90'
+listTitle: 'March: days 60–90'
+description: 'Your March readings for the read-the-Bible-in-a-year plan: Joshua 6–8 to 1 Kings 1–2, about 3 chapters a day, with a printable checklist.'
 category: Reading plan
 order: 3
 date: 2026-12-01
-answer: "In March the plan covers Joshua 6–8 to 1 Kings 1–2, days 60 to 90 of the year, at three or four chapters a day. Tick each day off as you go."
+answer: In March the plan covers Joshua 6–8 to 1 Kings 1–2, days 60 to 90 of the year, at three or four chapters a day. Tick each day off as you go.
+faq:
+- q: What do I read in March?
+  a: March runs from Day 60 (Joshua 6–8) to Day 90 (2 Samuel 23–24; 1 Kings 1–2) of the one-year plan. Each day lists the chapters to read.
+- q: How long does each day take?
+  a: Most days are three or four chapters, about 15 to 20 minutes of reading.
+- q: What if I fall behind?
+  a: Skip ahead to today's reading and catch up on missed days at the weekend, a little at a time. Trying to read several days at once is the usual reason people give up.
+- q: Can I print the March plan?
+  a: Yes. Use your browser's print option (Ctrl+P or Cmd+P) and the checklist prints as a table you can tick by hand.
+updated: '2026-12-03'
 ---
 
 <table class="left plan"><tr><th></th><th>Date</th><th>Day</th><th>Read</th></tr>

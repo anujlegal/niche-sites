@@ -49,6 +49,12 @@ header.site{background:var(--paper);border-bottom:1px solid var(--line)}
 nav.main{display:flex;gap:26px;flex-wrap:wrap;overflow-x:auto}
 nav.main a{color:var(--ink);text-decoration:none;font:700 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:14px 0 16px;border-bottom:3px solid transparent;white-space:nowrap}
 nav.main a:hover{border-color:var(--a)}
+nav.brands{display:flex;gap:8px;overflow-x:auto;padding:0 0 14px;scrollbar-width:thin;align-items:center}
+nav.brands b{font:700 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap;margin-right:4px}
+nav.brands a{white-space:nowrap;text-decoration:none;color:var(--ink);font:600 13px/1 var(--body);padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+nav.brands a:hover{border-color:var(--a);color:var(--a)}
+ul.azlist{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}ul.azlist a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--paper);text-decoration:none;color:var(--ink)}ul.azlist span{font-size:13px;color:var(--muted)}ul.azlist a:hover{border-color:var(--a)}
+nav.brands a.all{background:var(--ink);color:#fff;border-color:var(--ink)}
 main{padding:32px 0 0}
 h1,h2,h3{font-family:var(--head);color:var(--ink);font-weight:${hw};letter-spacing:${t.upper ? '0' : '-.015em'};line-height:1.15}
 h1{font-size:clamp(30px,4.2vw,46px);margin:6px 0 14px}
@@ -176,7 +182,7 @@ ${preload ? `<link rel="preload" as="image" href="${preload}">` : ''}
 <style>${css(site)}</style>
 ${schema.map(jsonld).join('\n')}
 </head><body>
-<header class="site"><div class="wrap"><div class="top"><a class="logo" href="/">${esc(site.logoA || site.name)}<span>${esc(site.logoB || '')}</span></a>${site.signup ? `<a class="pill" href="#newsletter">${esc(site.signup.cta || 'Newsletter')}</a>` : ''}</div><nav class="main" aria-label="Main">${nav}</nav></div></header>
+<header class="site"><div class="wrap"><div class="top"><a class="logo" href="/">${esc(site.logoA || site.name)}<span>${esc(site.logoB || '')}</span></a>${site.signup ? `<a class="pill" href="#newsletter">${esc(site.signup.cta || 'Newsletter')}</a>` : ''}</div><nav class="main" aria-label="Main">${nav}</nav>${site._brands && site._brands.length ? `<nav class="brands" aria-label="Restaurants"><b>Menus</b>${site._brands.map((b) => `<a href="${b.href}">${esc(b.label)}</a>`).join('')}<a class="all" href="/restaurants/">All A–Z</a></nav>` : ''}</div></header>
 <main><div class="wrap">${body}</div></main>
 ${signupBlock(site)}
 <footer class="site"><div class="wrap"><div><p><strong style="color:var(--ink)">${esc(site.name)}</strong></p><p>${esc(site.footerNote || site.tagline)}</p></div><div><p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a></p><p>&copy; ${new Date().getUTCFullYear()} ${esc(site.name)}</p></div></div></footer>
@@ -248,6 +254,13 @@ function buildSite(slug) {
   fs.rmSync(out, { recursive: true, force: true });
   const posts = loadPosts(dir);
   const pages = []; // for sitemap
+  if (site.brandNav) {
+    const order = site.brandNav;
+    const bp = posts.filter((p) => p.listTitle && /chains|donuts/i.test(p.category || ''));
+    bp.sort((a, b) => { const ia = order.indexOf(a.slug), ib = order.indexOf(b.slug); return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib) || a.listTitle.localeCompare(b.listTitle); });
+    site._brands = bp.map((p) => ({ label: p.listTitle, href: `/${p.slug}/` }));
+    site._brandPosts = bp;
+  }
 
   // posts
   for (const p of posts) {
@@ -316,6 +329,21 @@ ${posts.length < 6 ? `<div class="shead"><h2>${esc(site.latestTitle || 'Latest')
     schema: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.baseUrl + '/', description: site.description },
       { '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: site.baseUrl + '/' }] }));
   pages.unshift({ loc: site.baseUrl + '/', lastmod: posts[0] ? iso(posts[0].updated) : iso(new Date()) });
+
+  if (site._brandPosts) {
+    const az = [...site._brandPosts].sort((a, b) => a.listTitle.localeCompare(b.listTitle));
+    const url = `${site.baseUrl}/restaurants/`;
+    const groups = {};
+    for (const p of az) { const L = /[a-z]/i.test(p.listTitle[0]) ? p.listTitle[0].toUpperCase() : '#'; (groups[L] = groups[L] || []).push(p); }
+    const body = `<p class="crumbs"><a href="/">Home</a> / Restaurants</p><h1>All restaurant menus A to Z</h1><p class="lede">Every chain we cover, with full menu prices, combo prices and the source and date for each price. ${az.length} restaurants and counting.</p>
+<p class="letters">${Object.keys(groups).map((L) => `<a href="#l-${L}">${L}</a>`).join('')}</p>
+${Object.entries(groups).map(([L, arr]) => `<div class="shead" id="l-${L}"><h2>${L}</h2></div><ul class="azlist">${arr.map((p) => `<li><a href="/${p.slug}/"><strong>${esc(p.listTitle)} menu prices</strong><span>${esc(p.category)}</span></a></li>`).join('')}</ul>`).join('')}
+<div class="shead"><h2>Browse with photos</h2></div>${cards(az)}`;
+    const schema = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'All restaurant menus A to Z', url, mainEntity: { '@type': 'ItemList', itemListElement: az.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: `${p.listTitle} menu prices`, url: `${site.baseUrl}/${p.slug}/` })) } },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: site.baseUrl + '/' }, { '@type': 'ListItem', position: 2, name: 'Restaurants', item: url }] }];
+    write(path.join(out, 'restaurants', 'index.html'), layout(site, { title: 'All Restaurant Menus with Prices A to Z', description: `Menu prices for ${az.map((p) => p.listTitle).slice(0, 6).join(', ')} and ${Math.max(az.length - 6, 0)} more US restaurant chains, A to Z.`, canonical: url, body, schema }));
+    pages.push({ loc: url, lastmod: iso(posts[0].updated) });
+  }
 
   // standard pages
   const std = {
