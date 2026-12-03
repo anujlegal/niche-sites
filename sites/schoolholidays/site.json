@@ -1,0 +1,53 @@
+{
+ "name": "School Holidays",
+ "logoA": "School",
+ "logoB": "Holidays",
+ "accent": "#1D4ED8",
+ "tagline": "School terms and public holidays",
+ "h1": "School term dates and public holidays",
+ "description": "Public holiday and school break dates for the US, UK and UAE, checked against official sources and kept up to date.",
+ "nav": [
+  {
+   "label": "US",
+   "href": "/category/us/"
+  },
+  {
+   "label": "UK",
+   "href": "/category/uk/"
+  },
+  {
+   "label": "UAE",
+   "href": "/category/uae/"
+  }
+ ],
+ "disclaimer": "Dates are checked against official sources but can change. Confirm school dates with your school or district.",
+ "signup": {
+  "title": "Holiday dates, a month ahead",
+  "text": "One email before each public holiday in the US, UK and UAE.",
+  "button": "Sign me up",
+  "cta": "Newsletter"
+ },
+ "slug": "schoolholidays",
+ "domain": "schoolholidays.click",
+ "baseUrl": "https://schoolholidays.click",
+ "indexable": true,
+ "footerNote": "",
+ "theme": {
+  "fonts": "family=Manrope:wght@400;600;700;800",
+  "head": "'Manrope'",
+  "body": "'Manrope'",
+  "bg": "#F4F6F8",
+  "paper": "#FFFFFF",
+  "ink": "#102A43",
+  "text": "#334E68",
+  "muted": "#627D98",
+  "line": "#D9E2EC",
+  "accent": "#2457C5"
+ },
+ "featuredTitle": "2027 holiday calendars",
+ "mode": "magazine",
+ "heroPost": "us-federal-holidays-2027",
+ "sideTitle": "Most viewed",
+ "homeModule": "<style>.hometable{border-collapse:collapse;width:100%;background:var(--paper);border:1px solid var(--line);font-size:16px}.hometable th{background:var(--ink);color:#fff;text-align:left;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:11px 14px}.hometable td{padding:12px 14px;border-bottom:1px solid var(--line);color:var(--ink)}.hometable td:nth-child(2){font-weight:700;color:var(--a)}</style><div class=\"shead\"><h2>Next US federal holidays in 2027</h2><a href=\"/us-federal-holidays-2027/\">Full list</a></div><div class=\"tablewrap\"><table class=\"hometable\"><tr><th>Holiday</th><th>Date</th></tr><tr><td>New Year's Day</td><td>Friday, January 1</td></tr><tr><td>Martin Luther King Jr. Day</td><td>Monday, January 18</td></tr><tr><td>Washington's Birthday</td><td>Monday, February 15</td></tr><tr><td>Memorial Day</td><td>Monday, May 31</td></tr><tr><td>Juneteenth (observed)</td><td>Friday, June 18</td></tr><tr><td>Independence Day (observed)</td><td>Monday, July 5</td></tr></table></div><p class=\"credit\">Source: US Office of Personnel Management. School terms vary by district.</p>",
+ "imageNote": "Illustrative image."
+}

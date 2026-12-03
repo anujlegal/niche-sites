@@ -1,0 +1,54 @@
+{
+ "name": "Gov Guide",
+ "logoA": "Gov",
+ "logoB": "Guide",
+ "accent": "#0F766E",
+ "tagline": "Plain-English guides to public services",
+ "h1": "Public services, explained step by step",
+ "description": "Plain-English, step-by-step guides to passports, IDs, visas and public services in the UAE, US and UK, with links to every official source.",
+ "nav": [
+  {
+   "label": "UAE",
+   "href": "/category/uae/"
+  },
+  {
+   "label": "US",
+   "href": "/category/us/"
+  },
+  {
+   "label": "UK",
+   "href": "/category/uk/"
+  }
+ ],
+ "disclaimer": "Gov Guide is an independent publication. It is not a government website and is not affiliated with any government agency. We do not process applications or charge for any service. Fees and rules change: always confirm on the official website linked in each guide.",
+ "articleNote": "Independent guide, not a government website. Always confirm fees and rules on the official site linked above.",
+ "signup": {
+  "title": "Fee changes, as they happen",
+  "text": "A short alert when a passport or ID fee changes in the US, UK or UAE.",
+  "button": "Sign me up",
+  "cta": "Newsletter"
+ },
+ "slug": "govguide",
+ "domain": "govguide.click",
+ "baseUrl": "https://govguide.click",
+ "indexable": true,
+ "footerNote": "Independent guide. Not a government website and not affiliated with any agency.",
+ "theme": {
+  "fonts": "family=Public+Sans:wght@400;600;700",
+  "head": "'Public Sans'",
+  "body": "'Public Sans'",
+  "bg": "#FFFFFF",
+  "paper": "#FFFFFF",
+  "ink": "#0B1F33",
+  "text": "#2E3B4A",
+  "muted": "#5F6B78",
+  "line": "#D9DEE4",
+  "accent": "#0B6E69",
+  "band": "#EEF4F3"
+ },
+ "mode": "magazine",
+ "heroPost": "renew-us-passport-online",
+ "sideTitle": "Most read guides",
+ "homeModule": "<style>.hometable{border-collapse:collapse;width:100%;background:var(--paper);border:1px solid var(--line);font-size:16px}.hometable th{background:var(--ink);color:#fff;text-align:left;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:11px 14px}.hometable td{padding:12px 14px;border-bottom:1px solid var(--line);color:var(--ink)}.hometable td:nth-child(3){font-weight:700;color:var(--a)}</style><div class=\"shead\"><h2>Official fees at a glance</h2></div><div class=\"tablewrap\"><table class=\"hometable\"><tr><th>Service</th><th>Country</th><th>Fee</th></tr><tr><td>Passport book renewal</td><td>US</td><td>$130</td></tr><tr><td>Adult passport renewal, online</td><td>UK</td><td>£102</td></tr><tr><td>Emirates ID card fee</td><td>UAE</td><td>AED 100 per year of validity</td></tr></table></div><p class=\"credit\">We are not a government website and never charge fees. Always pay on the official site.</p>",
+ "imageNote": "Illustrative image."
+}

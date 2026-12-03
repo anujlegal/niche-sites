@@ -1,0 +1,53 @@
+{
+ "name": "Every Calculator",
+ "logoA": "Every",
+ "logoB": "Calculator",
+ "accent": "#B45309",
+ "tagline": "Free online calculators",
+ "h1": "Free online calculators",
+ "description": "Fast, free calculators for money, work, dates, travel and everyday maths, with the formula and a worked example on every page.",
+ "nav": [
+  {
+   "label": "Money",
+   "href": "/category/money/"
+  },
+  {
+   "label": "Everyday",
+   "href": "/category/everyday/"
+  },
+  {
+   "label": "Work",
+   "href": "/category/work/"
+  }
+ ],
+ "disclaimer": "Calculators give estimates for general information. For tax, legal or financial decisions, confirm with a qualified professional or the official source.",
+ "signup": {
+  "title": "New calculators each month",
+  "text": "Get the new tools first.",
+  "button": "Subscribe"
+ },
+ "slug": "everycalculator",
+ "domain": "everycalculator.click",
+ "baseUrl": "https://everycalculator.click",
+ "indexable": true,
+ "footerNote": "",
+ "theme": {
+  "fonts": "family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500",
+  "head": "'IBM Plex Sans'",
+  "body": "'IBM Plex Sans'",
+  "bg": "#F5F3EE",
+  "paper": "#FFFFFF",
+  "ink": "#1A1A1A",
+  "text": "#3A3A3A",
+  "muted": "#75716A",
+  "line": "#E2DED5",
+  "accent": "#9A5406",
+  "mono": "'IBM Plex Mono'"
+ },
+ "featuredTitle": "Calculators",
+ "mode": "tool",
+ "homeTool": "uae-gratuity-calculator",
+ "toolsTitle": "All calculators",
+ "guidesTitle": "Guides",
+ "imageNote": ""
+}

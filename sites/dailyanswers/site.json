@@ -1,0 +1,58 @@
+{
+ "name": "Daily Answers",
+ "logoA": "Daily",
+ "logoB": "Answers",
+ "accent": "#7C3AED",
+ "tagline": "Word game help",
+ "h1": "Word game help, without the spoilers",
+ "description": "A Wordle helper, word lists and strategy guides to help you solve daily word puzzles yourself.",
+ "nav": [
+  {
+   "label": "Helper",
+   "href": "/wordle-helper/"
+  },
+  {
+   "label": "Word lists",
+   "href": "/category/word-lists/"
+  },
+  {
+   "label": "Guides",
+   "href": "/category/guides/"
+  }
+ ],
+ "disclaimer": "Daily Answers is an independent fan site and is not affiliated with The New York Times or any game publisher. Game names are trademarks of their owners.",
+ "articleNote": "Independent fan site, not affiliated with any game publisher.",
+ "signup": {
+  "title": "Get better at word games",
+  "text": "One tip and one tricky word each week.",
+  "button": "Subscribe"
+ },
+ "slug": "dailyanswers",
+ "domain": "dailyanswers.click",
+ "baseUrl": "https://dailyanswers.click",
+ "indexable": true,
+ "footerNote": "Independent fan site. Not affiliated with any game publisher.",
+ "theme": {
+  "fonts": "family=DM+Sans:wght@400;600;700&family=DM+Mono:wght@500",
+  "head": "'DM Sans'",
+  "body": "'DM Sans'",
+  "bg": "#F5F4EF",
+  "paper": "#FFFFFF",
+  "ink": "#141414",
+  "text": "#373737",
+  "muted": "#76746D",
+  "line": "#E3E1DA",
+  "accent": "#5B3E8E",
+  "mono": "'DM Mono'"
+ },
+ "featuredTitle": "Start here",
+ "mode": "tool",
+ "homeTool": "wordle-helper",
+ "toolsTitle": "Tools",
+ "guidesTitle": "Guides",
+ "hideFromHome": [
+  "Word lists"
+ ],
+ "homeModule": "<div class=\"shead\"><h2>5 letter words starting with</h2></div><div class=\"letters\"><a href=\"/5-letter-words-starting-with-a/\">A</a><a href=\"/5-letter-words-starting-with-b/\">B</a><a href=\"/5-letter-words-starting-with-c/\">C</a><a href=\"/5-letter-words-starting-with-d/\">D</a><a href=\"/5-letter-words-starting-with-e/\">E</a><a href=\"/5-letter-words-starting-with-f/\">F</a><a href=\"/5-letter-words-starting-with-g/\">G</a><a href=\"/5-letter-words-starting-with-h/\">H</a><a href=\"/5-letter-words-starting-with-i/\">I</a><a href=\"/5-letter-words-starting-with-j/\">J</a><a href=\"/5-letter-words-starting-with-k/\">K</a><a href=\"/5-letter-words-starting-with-l/\">L</a><a href=\"/5-letter-words-starting-with-m/\">M</a><a href=\"/5-letter-words-starting-with-n/\">N</a><a href=\"/5-letter-words-starting-with-o/\">O</a><a href=\"/5-letter-words-starting-with-p/\">P</a><a href=\"/5-letter-words-starting-with-q/\">Q</a><a href=\"/5-letter-words-starting-with-r/\">R</a><a href=\"/5-letter-words-starting-with-s/\">S</a><a href=\"/5-letter-words-starting-with-t/\">T</a><a href=\"/5-letter-words-starting-with-u/\">U</a><a href=\"/5-letter-words-starting-with-v/\">V</a><a href=\"/5-letter-words-starting-with-w/\">W</a><a href=\"/5-letter-words-starting-with-y/\">Y</a></div>",
+ "imageNote": ""
+}

@@ -1,0 +1,67 @@
+{
+ "name": "Menu Prices",
+ "logoA": "Menu",
+ "logoB": "Prices",
+ "accent": "#C2410C",
+ "tagline": "Fast food menus and prices",
+ "h1": "Fast food menus, prices and hours",
+ "description": "Full menus with prices, calories and what comes in every combo for America's biggest fast food and coffee chains, with the source and date for every price.",
+ "nav": [
+  {
+   "label": "Burgers",
+   "href": "/category/burger-chains/"
+  },
+  {
+   "label": "Chicken",
+   "href": "/category/chicken-chains/"
+  },
+  {
+   "label": "Pizza",
+   "href": "/category/pizza-chains/"
+  },
+  {
+   "label": "Mexican",
+   "href": "/category/mexican-chains/"
+  },
+  {
+   "label": "Coffee",
+   "href": "/category/coffee-and-donuts/"
+  },
+  {
+   "label": "Sandwiches",
+   "href": "/category/sandwich-chains/"
+  }
+ ],
+ "disclaimer": "Menu Prices is an independent guide and is not affiliated with, endorsed by or sponsored by any restaurant brand named on this site. Brand names are used only to describe their menus. Prices are approximate, vary by location and change often; check with your local restaurant before ordering.",
+ "articleNote": "Not affiliated with any restaurant brand. Prices are approximate and vary by location.",
+ "signup": {
+  "title": "Price changes, in your inbox",
+  "text": "One short email when a menu we cover changes price. No spam.",
+  "button": "Sign me up",
+  "cta": "Newsletter"
+ },
+ "slug": "menuprices",
+ "domain": "menuprices.click",
+ "baseUrl": "https://menuprices.click",
+ "indexable": true,
+ "footerNote": "Independent guide. Not affiliated with any restaurant brand. Prices vary by location.",
+ "theme": {
+  "fonts": "family=Archivo+Narrow:wght@500;700&family=Inter:wght@400;600",
+  "head": "'Archivo Narrow'",
+  "body": "'Inter'",
+  "bg": "#FAF6EE",
+  "paper": "#FFFDF8",
+  "ink": "#1F1A17",
+  "text": "#3B332D",
+  "muted": "#7A6E63",
+  "line": "#E6DDCF",
+  "accent": "#B8321D",
+  "upper": true
+ },
+ "featuredTitle": "Menus with prices",
+ "mode": "magazine",
+ "heroPost": "mcdonalds-menu-prices",
+ "sideTitle": "Most checked",
+ "homeModule": "<style>.hometable{border-collapse:collapse;width:100%;background:var(--paper);border:1px solid var(--line);font-size:16px}.hometable th{background:var(--ink);color:#fff;text-align:left;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:11px 14px}.hometable td{padding:12px 14px;border-bottom:1px solid var(--line);color:var(--ink)}.hometable td:nth-child(3){font-weight:700;color:var(--a)}</style><div class=\"shead\"><h2>Price check: popular orders</h2></div><div class=\"tablewrap\"><table class=\"hometable\"><tr><th>Chain</th><th>Item</th><th>Price</th><th>Where we got it</th></tr><tr><td>McDonald's</td><td>Big Mac (US average)</td><td>$6.22</td><td>The Economist, Jul 2026</td></tr><tr><td>Burger King</td><td>Whopper (typical store)</td><td>$6.19</td><td>BK online menu, 60 cities</td></tr><tr><td>Wendy's</td><td>Baconator (typical store)</td><td>$8.49</td><td>Wendy’s online menu, 14 cities</td></tr><tr><td>KFC</td><td>8 pc. bucket (typical store)</td><td>$20.99</td><td>KFC online menu, 60 cities</td></tr><tr><td>Taco Bell</td><td>Crunchwrap Supreme (typical)</td><td>$6.69</td><td>Taco Bell online menu</td></tr><tr><td>Chipotle</td><td>Chicken burrito or bowl</td><td>$9.35 to $11.50</td><td>4 cities, Oct 2026</td></tr><tr><td>Domino's</td><td>Large cheese pizza</td><td>$15.99 to $16.99</td><td>3 cities, Oct 2026</td></tr><tr><td>Raising Cane's</td><td>Box Combo</td><td>$11.49</td><td>Georgia store, Feb 2026</td></tr></table></div><p class=\"credit\">Prices vary by location. Each menu page names where and when every price was checked.</p>",
+ "imageNote": "Illustrative image."
+}

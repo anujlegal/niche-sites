@@ -1,0 +1,51 @@
+{
+ "name": "Send Wishes",
+ "logoA": "Send",
+ "logoB": "Wishes",
+ "accent": "#DB2777",
+ "tagline": "Wishes and messages to copy and send",
+ "h1": "Wishes and messages for every occasion",
+ "description": "Heartfelt, funny and short wishes for birthdays, anniversaries and holidays. Tap copy and send.",
+ "nav": [
+  {
+   "label": "Birthday",
+   "href": "/category/birthday-wishes/"
+  },
+  {
+   "label": "Anniversary",
+   "href": "/category/anniversary-wishes/"
+  },
+  {
+   "label": "Holidays",
+   "href": "/category/holiday-wishes/"
+  }
+ ],
+ "signup": {
+  "title": "A nudge before the big days",
+  "text": "Fresh wishes before every major holiday. One email, no spam.",
+  "button": "Sign me up",
+  "cta": "Newsletter"
+ },
+ "slug": "sendwishes",
+ "domain": "sendwishes.click",
+ "baseUrl": "https://sendwishes.click",
+ "indexable": true,
+ "footerNote": "",
+ "theme": {
+  "fonts": "family=Lora:wght@500;600&family=Nunito+Sans:wght@400;600;700",
+  "head": "'Lora'",
+  "body": "'Nunito Sans'",
+  "bg": "#FBF6F4",
+  "paper": "#FFFFFF",
+  "ink": "#2A1E22",
+  "text": "#4A3B40",
+  "muted": "#8A787E",
+  "line": "#EEDFE0",
+  "accent": "#A8345A",
+  "serif": true
+ },
+ "mode": "magazine",
+ "heroPost": "birthday-wishes-for-mom",
+ "sideTitle": "Popular right now",
+ "imageNote": "Illustrative image."
+}

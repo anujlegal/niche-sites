@@ -1,0 +1,1 @@
+document.querySelectorAll('.copy button').forEach(function(b){b.addEventListener('click',function(){var t=b.parentElement.querySelector('p').innerText;navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)})})});

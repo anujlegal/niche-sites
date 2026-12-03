@@ -1,0 +1,56 @@
+{
+ "name": "Free Photo Editor",
+ "logoA": "FreePhoto",
+ "logoB": "Editor",
+ "accent": "#2563EB",
+ "tagline": "Edit photos in your browser",
+ "h1": "Free online photo editor",
+ "description": "Free photo tools that run in your browser: resize, crop, compress, rotate and filter images. No sign-up, no upload: your photos never leave your device.",
+ "nav": [
+  {
+   "label": "Resize",
+   "href": "/resize-image/"
+  },
+  {
+   "label": "Crop",
+   "href": "/crop-image/"
+  },
+  {
+   "label": "Compress",
+   "href": "/compress-image/"
+  },
+  {
+   "label": "All tools",
+   "href": "/category/tools/"
+  }
+ ],
+ "disclaimer": "All editing happens in your browser. Images are not uploaded to our servers.",
+ "signup": {
+  "title": "New free tools, once a month",
+  "text": "Be first to try new photo tools.",
+  "button": "Subscribe"
+ },
+ "slug": "freephotoeditor",
+ "domain": "freephotoeditor.click",
+ "baseUrl": "https://freephotoeditor.click",
+ "indexable": true,
+ "footerNote": "",
+ "theme": {
+  "fonts": "family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600",
+  "head": "'Inter Tight'",
+  "body": "'Inter'",
+  "bg": "#F6F7F9",
+  "paper": "#FFFFFF",
+  "ink": "#0E1726",
+  "text": "#334155",
+  "muted": "#64748B",
+  "line": "#E2E6EC",
+  "accent": "#2B59C3"
+ },
+ "featuredTitle": "Photo tools",
+ "mode": "tool",
+ "homeTool": "resize-image",
+ "toolsTitle": "All photo tools",
+ "guidesTitle": "Guides",
+ "imageNote": ""
+}

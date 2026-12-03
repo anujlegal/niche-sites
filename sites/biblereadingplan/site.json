@@ -1,0 +1,54 @@
+{
+ "name": "Bible Reading Plan",
+ "logoA": "Bible Reading",
+ "logoB": "Plan",
+ "accent": "#92400E",
+ "tagline": "Read the whole Bible in a year",
+ "h1": "Read the whole Bible in one year",
+ "description": "A simple daily plan to read all 1,189 chapters of the Bible in 365 days, with the King James Version text, printable checklists and reading guides.",
+ "nav": [
+  {
+   "label": "The plan",
+   "href": "/bible-in-a-year-reading-plan/"
+  },
+  {
+   "label": "Months",
+   "href": "/category/reading-plan/"
+  },
+  {
+   "label": "Guides",
+   "href": "/category/guides/"
+  }
+ ],
+ "disclaimer": "Scripture quotations are from the King James Version (public domain).",
+ "signup": {
+  "title": "Today's reading, each morning",
+  "text": "A short email with the day's chapters. Unsubscribe any time.",
+  "button": "Sign me up",
+  "cta": "Daily email"
+ },
+ "slug": "biblereadingplan",
+ "domain": "biblereadingplan.click",
+ "baseUrl": "https://biblereadingplan.click",
+ "indexable": true,
+ "footerNote": "",
+ "theme": {
+  "fonts": "family=EB+Garamond:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600",
+  "head": "'EB Garamond'",
+  "body": "'Source Serif 4'",
+  "bg": "#F8F4EC",
+  "paper": "#FFFCF6",
+  "ink": "#2B2118",
+  "text": "#43372C",
+  "muted": "#7D6F60",
+  "line": "#E5DCCB",
+  "accent": "#7A2E1F",
+  "serif": true
+ },
+ "featuredTitle": "Start here",
+ "mode": "magazine",
+ "heroPost": "bible-in-a-year-reading-plan",
+ "sideTitle": "Popular plans",
+ "homeModule": "<div class=\"shead\"><h2>Reading plans by month</h2></div><div class=\"tiles\"><a href=\"/january-bible-reading-plan/\"><span class=\"t\">January</span><span class=\"d\">Daily chapters for January</span></a><a href=\"/february-bible-reading-plan/\"><span class=\"t\">February</span><span class=\"d\">Daily chapters for February</span></a><a href=\"/march-bible-reading-plan/\"><span class=\"t\">March</span><span class=\"d\">Daily chapters for March</span></a><a href=\"/april-bible-reading-plan/\"><span class=\"t\">April</span><span class=\"d\">Daily chapters for April</span></a><a href=\"/may-bible-reading-plan/\"><span class=\"t\">May</span><span class=\"d\">Daily chapters for May</span></a><a href=\"/june-bible-reading-plan/\"><span class=\"t\">June</span><span class=\"d\">Daily chapters for June</span></a><a href=\"/july-bible-reading-plan/\"><span class=\"t\">July</span><span class=\"d\">Daily chapters for July</span></a><a href=\"/august-bible-reading-plan/\"><span class=\"t\">August</span><span class=\"d\">Daily chapters for August</span></a><a href=\"/september-bible-reading-plan/\"><span class=\"t\">September</span><span class=\"d\">Daily chapters for September</span></a><a href=\"/october-bible-reading-plan/\"><span class=\"t\">October</span><span class=\"d\">Daily chapters for October</span></a><a href=\"/november-bible-reading-plan/\"><span class=\"t\">November</span><span class=\"d\">Daily chapters for November</span></a><a href=\"/december-bible-reading-plan/\"><span class=\"t\">December</span><span class=\"d\">Daily chapters for December</span></a></div>",
+ "imageNote": "Illustrative image."
+}
