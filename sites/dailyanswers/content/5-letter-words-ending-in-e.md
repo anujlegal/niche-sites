@@ -1,0 +1,128 @@
+---
+title: '5 Letter Words Ending in E: 240 Common Words'
+listTitle: Ending in E
+description: A list of 240 common five-letter words that end in E, most common first, grouped by first letter. Handy for Wordle when you know the last letter.
+category: Word lists
+order: 230
+answer: Common five-letter words ending in E include THERE, WHERE, THESE, WHILE, SINCE, THREE, STATE, STYLE. The full list below has 240 words from a standard English dictionary, sorted with the most common first and grouped by first letter.
+date: 2026-12-03
+faq:
+- q: How many 5-letter words end in E?
+  a: This page lists 240 common five-letter words ending in E. Full Scrabble dictionaries include more, but most extra entries are rare words that Wordle does not use as answers.
+- q: What are the most common 5-letter words ending in E?
+  a: The most common are THERE, WHERE, THESE, WHILE, SINCE, THREE.
+- q: Which 5-letter words ending in E are good Wordle guesses?
+  a: 'Words with five different letters test the most letters at once. From this list: WHILE, SINCE, STYLE, ABOVE, PLACE, THOSE, IMAGE, HOUSE.'
+- q: What are the most common last letters in 5-letter words?
+  a: 'In our common-word list of 3,225 five-letter words, the most frequent final letters are S, E, Y, D, in that order.'
+image: /images/5-letter-words.webp
+imageAlt: Letter tiles spelling five-letter words, word list for words ending in E
+imageW: 1200
+imageH: 675
+---
+
+<p class="mono" style="word-spacing:12px;line-height:2.1;font-size:17px">THERE WHERE THESE WHILE SINCE THREE STATE STYLE ABOVE PLACE THOSE TITLE IMAGE HOUSE LARGE WHITE ISSUE WROTE CLOSE FORCE SPACE STAGE RANGE WHOSE MERGE VALUE ROUTE AGREE QUITE WHOLE LEAVE MOVIE SCOPE SENSE TRADE WRITE CAUSE MAYBE SCORE TABLE SERVE VOICE JUDGE STONE ALONE DANCE PRIME PRIZE SCENE TWICE PIECE STORE DRIVE SHARE PEACE GRADE GUIDE THEME SCALE CRIME FALSE PRICE HORSE SHAPE BROKE PHASE AWARE USAGE HENCE FRAME CHOSE PROVE RAISE ABUSE QUOTE UNCLE GENRE PHONE VENUE PROSE PLANE CYCLE ASIDE TRIBE SHORE ARGUE WASTE ALIVE CABLE BIBLE RIDGE SPOKE PLATE WORSE APPLE ANGLE GRACE ELITE GRAVE NOBLE RIFLE VERSE SOLVE NOISE SLAVE SIEGE LODGE PASTE CHASE EAGLE TASTE EXILE GROVE DROVE SUITE GLOBE STALE PRIDE NURSE GAUGE VAGUE MOUSE LOOSE CURVE STAKE SNAKE FLUTE SMOKE SPITE TRACE DENSE LEASE AROSE SLOPE BLADE SPARE ARISE BLAME BADGE KNIFE SLIDE CACHE ACUTE FENCE VALVE SHAME OLIVE BRIDE TENSE FLAME ALIKE CRANE CEASE NIECE MAPLE NERVE UNDUE BRAVE PRONE SHADE NICHE SLATE SPIKE CURSE WHALE SMILE JUICE CASTE CHOKE PULSE ROUGE PROBE GABLE BRAKE REVUE STOLE BORNE GRAPE SAUCE LANCE DODGE SEIZE SHIRE SHAKE UNITE SHINE AMPLE SPINE GORGE ROGUE QUEUE CLONE ANKLE SURGE FORGE CANOE OXIDE PURGE SKATE STOKE GOOSE ADOBE EVADE URINE ABIDE REUSE RHYME DRONE PAUSE SCARE ALGAE TRUCE VOGUE NAIVE PURSE VERGE AISLE SPIRE BARGE SPICE HEDGE GUISE MOOSE BRACE BLAZE SLICE WEDGE MAIZE AWAKE SPREE GLOVE AZURE ERASE BUTTE STOVE BRIBE QUAKE EVOKE VERVE PARSE</p>
+
+## Words ending in E by first letter
+
+Silent E endings are very common, second only to plural S endings, so E is a strong letter to test in the last position early.
+
+### Starting with A
+
+ABOVE, AGREE, ALONE, AWARE, ABUSE, ASIDE, ARGUE, ALIVE, APPLE, ANGLE, AROSE, ARISE, ACUTE, ALIKE, AMPLE, ANKLE, ADOBE, ABIDE, ALGAE, AISLE, AWAKE, AZURE
+
+### Starting with B
+
+BROKE, BIBLE, BLADE, BLAME, BADGE, BRIDE, BRAVE, BRAKE, BORNE, BARGE, BRACE, BLAZE, BUTTE, BRIBE
+
+### Starting with C
+
+CLOSE, CAUSE, CRIME, CHOSE, CYCLE, CABLE, CHASE, CURVE, CACHE, CRANE, CEASE, CURSE, CASTE, CHOKE, CLONE, CANOE
+
+### Starting with D
+
+DANCE, DRIVE, DROVE, DENSE, DODGE, DRONE
+
+### Starting with E
+
+ELITE, EAGLE, EXILE, EVADE, ERASE, EVOKE
+
+### Starting with F
+
+FORCE, FALSE, FRAME, FLUTE, FENCE, FLAME, FORGE
+
+### Starting with G
+
+GRADE, GUIDE, GENRE, GRACE, GRAVE, GROVE, GLOBE, GAUGE, GABLE, GRAPE, GORGE, GOOSE, GUISE, GLOVE
+
+### Starting with H
+
+HOUSE, HORSE, HENCE, HEDGE
+
+### Starting with I
+
+IMAGE, ISSUE
+
+### Starting with J
+
+JUDGE, JUICE
+
+### Starting with K
+
+KNIFE
+
+### Starting with L
+
+LARGE, LEAVE, LODGE, LOOSE, LEASE, LANCE
+
+### Starting with M
+
+MERGE, MOVIE, MAYBE, MOUSE, MAPLE, MOOSE, MAIZE
+
+### Starting with N
+
+NOBLE, NOISE, NURSE, NIECE, NERVE, NICHE, NAIVE
+
+### Starting with O
+
+OLIVE, OXIDE
+
+### Starting with P
+
+PLACE, PRIME, PRIZE, PIECE, PEACE, PRICE, PHASE, PROVE, PHONE, PROSE, PLANE, PLATE, PASTE, PRIDE, PRONE, PULSE, PROBE, PURGE, PAUSE, PURSE, PARSE
+
+### Starting with Q
+
+QUITE, QUOTE, QUEUE, QUAKE
+
+### Starting with R
+
+RANGE, ROUTE, RAISE, RIDGE, RIFLE, ROUGE, REVUE, ROGUE, REUSE, RHYME
+
+### Starting with S
+
+SINCE, STATE, STYLE, SPACE, STAGE, SCOPE, SENSE, SCORE, SERVE, STONE, SCENE, STORE, SHARE, SCALE, SHAPE, SHORE, SPOKE, SOLVE, SLAVE, SIEGE, SUITE, STALE, STAKE, SNAKE, SMOKE, SPITE, SLOPE, SPARE, SLIDE, SHAME, SHADE, SLATE, SPIKE, SMILE, STOLE, SAUCE, SEIZE, SHIRE, SHAKE, SHINE, SPINE, SURGE, SKATE, STOKE, SCARE, SPIRE, SPICE, SLICE, SPREE, STOVE
+
+### Starting with T
+
+THERE, THESE, THREE, THOSE, TITLE, TRADE, TABLE, TWICE, THEME, TRIBE, TASTE, TRACE, TENSE, TRUCE
+
+### Starting with U
+
+USAGE, UNCLE, UNDUE, UNITE, URINE
+
+### Starting with V
+
+VALUE, VOICE, VENUE, VERSE, VAGUE, VALVE, VOGUE, VERGE, VERVE
+
+### Starting with W
+
+WHERE, WHILE, WHITE, WROTE, WHOSE, WHOLE, WRITE, WASTE, WORSE, WHALE, WEDGE
+
+## Ending in E with five different letters
+
+WHILE, SINCE, STYLE, ABOVE, PLACE, THOSE, IMAGE, HOUSE, LARGE, WHITE, WROTE, CLOSE, FORCE, SPACE, STAGE, RANGE, WHOSE, VALUE, ROUTE, QUITE, WHOLE, MOVIE, SCOPE, TRADE, WRITE, CAUSE, MAYBE, SCORE, TABLE, VOICE, JUDGE, STONE, ALONE, DANCE, PRIME, PRIZE, TWICE, STORE, DRIVE, SHARE, GRADE, GUIDE, SCALE, CRIME, FALSE, PRICE, HORSE, SHAPE, BROKE, PHASE, USAGE, FRAME, CHOSE, PROVE, RAISE, ABUSE, QUOTE, UNCLE, PHONE, PROSE, PLANE, ASIDE, TRIBE, SHORE, ARGUE, WASTE, ALIVE, CABLE, RIDGE, SPOKE, PLATE, WORSE, ANGLE, GRACE, GRAVE, NOBLE, RIFLE, SOLVE, NOISE, SLAVE, LODGE, PASTE, CHASE, GROVE, DROVE, SUITE, GLOBE, STALE, PRIDE, NURSE, VAGUE, MOUSE, CURVE, STAKE, SNAKE, FLUTE, SMOKE, SPITE, TRACE, AROSE, SLOPE, BLADE, SPARE, ARISE, BLAME, BADGE, KNIFE, SLIDE, ACUTE, SHAME, OLIVE, BRIDE, FLAME, ALIKE, CRANE, MAPLE, BRAVE, PRONE, SHADE, NICHE, SLATE, SPIKE, CURSE, WHALE, SMILE, JUICE, CASTE, CHOKE, PULSE, ROUGE, PROBE, GABLE, BRAKE, STOLE, BORNE, GRAPE, SAUCE, LANCE, SHIRE, SHAKE, UNITE, SHINE, AMPLE, SPINE, ROGUE, CLONE, ANKLE, SURGE, FORGE, CANOE, OXIDE, PURGE, SKATE, STOKE, ADOBE, URINE, ABIDE, RHYME, DRONE, PAUSE, SCARE, TRUCE, VOGUE, NAIVE, PURSE, AISLE, SPIRE, BARGE, SPICE, GUISE, BRACE, BLAZE, SLICE, MAIZE, GLOVE, AZURE, STOVE, QUAKE, PARSE
+
+## How to use this list
+
+If your Wordle clue shows E in green in the fifth spot, scan the groups above for words that also fit your yellow letters. Combine it with a starting letter from our lists of [5-letter words starting with S](/5-letter-words-starting-with-s/) or [starting with C](/5-letter-words-starting-with-c/), see the [best Wordle starting words](/best-wordle-starting-words/), or enter every clue into the [Wordle helper](/wordle-helper/) to filter automatically.

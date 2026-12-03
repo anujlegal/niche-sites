@@ -1,0 +1,132 @@
+---
+title: '5 Letter Words Ending in T: 223 Common Words'
+listTitle: Ending in T
+description: A list of 223 common five-letter words that end in T, most common first, grouped by first letter. Handy for Wordle when you know the last letter.
+category: Word lists
+order: 232
+answer: Common five-letter words ending in T include FIRST, ABOUT, RIGHT, POINT, BUILT, GREAT, MIGHT, SHORT. The full list below has 223 words from a standard English dictionary, sorted with the most common first and grouped by first letter.
+date: 2026-12-03
+faq:
+- q: How many 5-letter words end in T?
+  a: This page lists 223 common five-letter words ending in T. Full Scrabble dictionaries include more, but most extra entries are rare words that Wordle does not use as answers.
+- q: What are the most common 5-letter words ending in T?
+  a: The most common are FIRST, ABOUT, RIGHT, POINT, BUILT, GREAT.
+- q: Which 5-letter words ending in T are good Wordle guesses?
+  a: 'Words with five different letters test the most letters at once. From this list: FIRST, ABOUT, RIGHT, POINT, BUILT, GREAT, MIGHT, SHORT.'
+- q: What 5-letter words end in ST?
+  a: 'From this list: FIRST, LEAST, COAST, EXIST, TRUST, GUEST, WORST, GHOST, QUEST, CHEST.'
+image: /images/5-letter-words.webp
+imageAlt: Letter tiles spelling five-letter words, word list for words ending in T
+imageW: 1200
+imageH: 675
+---
+
+<p class="mono" style="word-spacing:12px;line-height:2.1;font-size:17px">FIRST ABOUT RIGHT POINT BUILT GREAT MIGHT SHORT LEAST EVENT COURT START DEBUT LIGHT NIGHT FRONT EIGHT SPENT COAST PLANT EXIST FIGHT HEART CHART MOUNT SPLIT DRAFT COUNT MEANT SAINT SPORT VISIT TRUST GUEST JOINT LIMIT GRANT AGENT PILOT FLEET DOUBT APART ADULT SHIFT PRINT EXACT INPUT FRUIT WORST MERIT GIANT SWEET TREAT DEALT GHOST PAINT SHOOT ROBOT CRAFT SIGHT SMART ORBIT ADMIT DEPOT UPSET SHEET FAULT OUGHT SCOUT QUIET QUEST ADOPT CHEST TIGHT ELECT ASSET ALERT STINT SWIFT CREST WHEAT HABIT FEAST SHIRT BLAST SHAFT BEAST ABBOT BURNT VAULT SWEPT BOOST CADET THEFT TRACT YACHT MOIST TWIST ADAPT FLOAT FROST ONSET GUILT BURST DIGIT ERECT AUDIT REACT MIDST STUNT TROUT TRAIT FLINT BLUNT COMET DRIFT INLET RESET CHANT IDIOT SNOUT WRIST STOUT FAINT CRUST YEAST SHOUT WAIST SLEPT SWEAT CRYPT SKIRT AWAIT TWEET UNFIT SCENT ENACT EDICT OVERT CHEAT ADEPT EXERT TOAST PIVOT REMIT SLANT SCANT GREET HAUNT INERT FACET BOAST UNCUT ROAST VALET DEBIT SQUAT GRAFT QUILT CLEFT ROOST ABORT INEPT BESET AVERT BRUNT ALOFT STRUT ANGST HOIST TACIT EJECT BERET FLIRT GAUNT TENET EVICT TAUNT BIGOT VOMIT CLOUT GAMUT ERUPT SHUNT GRUNT DWELT UNSET REBUT CREPT SPOUT CARAT TAINT SMELT WREST TEMPT SPURT AFOOT RIVET QUART KARAT KNELT ALLOT FEINT SLEET FOUNT SPLAT EXALT SNORT GLINT FLOUT JAUNT SCOOT COVET FILET DAUNT FOIST GLOAT DUVET CLEAT BLURT BEFIT PLEAT EXULT</p>
+
+## Words ending in T by first letter
+
+Common endings include -ST, -NT, -HT and -RT, so pair the T with one of those consonants when you guess.
+
+### Starting with A
+
+ABOUT, AGENT, APART, ADULT, ADMIT, ADOPT, ASSET, ALERT, ABBOT, ADAPT, AUDIT, AWAIT, ADEPT, ABORT, AVERT, ALOFT, ANGST, AFOOT, ALLOT
+
+### Starting with B
+
+BUILT, BLAST, BEAST, BURNT, BOOST, BURST, BLUNT, BOAST, BESET, BRUNT, BERET, BIGOT, BLURT, BEFIT
+
+### Starting with C
+
+COURT, COAST, CHART, COUNT, CRAFT, CHEST, CREST, CADET, COMET, CHANT, CRUST, CRYPT, CHEAT, CLEFT, CLOUT, CREPT, CARAT, COVET, CLEAT
+
+### Starting with D
+
+DEBUT, DRAFT, DOUBT, DEALT, DEPOT, DIGIT, DRIFT, DEBIT, DWELT, DAUNT, DUVET
+
+### Starting with E
+
+EVENT, EIGHT, EXIST, EXACT, ELECT, ERECT, ENACT, EDICT, EXERT, EJECT, EVICT, ERUPT, EXALT, EXULT
+
+### Starting with F
+
+FIRST, FRONT, FIGHT, FLEET, FRUIT, FAULT, FEAST, FLOAT, FROST, FLINT, FAINT, FACET, FLIRT, FEINT, FOUNT, FLOUT, FILET, FOIST
+
+### Starting with G
+
+GREAT, GUEST, GRANT, GIANT, GHOST, GUILT, GREET, GRAFT, GAUNT, GAMUT, GRUNT, GLINT, GLOAT
+
+### Starting with H
+
+HEART, HABIT, HAUNT, HOIST
+
+### Starting with I
+
+INPUT, INLET, IDIOT, INERT, INEPT
+
+### Starting with J
+
+JOINT, JAUNT
+
+### Starting with K
+
+KARAT, KNELT
+
+### Starting with L
+
+LEAST, LIGHT, LIMIT
+
+### Starting with M
+
+MIGHT, MOUNT, MEANT, MERIT, MOIST, MIDST
+
+### Starting with N
+
+NIGHT
+
+### Starting with O
+
+ORBIT, OUGHT, ONSET, OVERT
+
+### Starting with P
+
+POINT, PLANT, PILOT, PRINT, PAINT, PIVOT, PLEAT
+
+### Starting with Q
+
+QUIET, QUEST, QUILT, QUART
+
+### Starting with R
+
+RIGHT, ROBOT, REACT, RESET, REMIT, ROAST, ROOST, REBUT, RIVET
+
+### Starting with S
+
+SHORT, START, SPENT, SPLIT, SAINT, SPORT, SHIFT, SWEET, SHOOT, SIGHT, SMART, SHEET, SCOUT, STINT, SWIFT, SHIRT, SHAFT, SWEPT, STUNT, SNOUT, STOUT, SHOUT, SLEPT, SWEAT, SKIRT, SCENT, SLANT, SCANT, SQUAT, STRUT, SHUNT, SPOUT, SMELT, SPURT, SLEET, SPLAT, SNORT, SCOOT
+
+### Starting with T
+
+TRUST, TREAT, TIGHT, THEFT, TRACT, TWIST, TROUT, TRAIT, TWEET, TOAST, TACIT, TENET, TAUNT, TAINT, TEMPT
+
+### Starting with U
+
+UPSET, UNFIT, UNCUT, UNSET
+
+### Starting with V
+
+VISIT, VAULT, VALET, VOMIT
+
+### Starting with W
+
+WORST, WHEAT, WRIST, WAIST, WREST
+
+### Starting with Y
+
+YACHT, YEAST
+
+## Ending in T with five different letters
+
+FIRST, ABOUT, RIGHT, POINT, BUILT, GREAT, MIGHT, SHORT, LEAST, COURT, DEBUT, LIGHT, NIGHT, FRONT, EIGHT, SPENT, COAST, PLANT, EXIST, FIGHT, HEART, CHART, MOUNT, SPLIT, DRAFT, COUNT, MEANT, SAINT, SPORT, GUEST, JOINT, GRANT, AGENT, PILOT, DOUBT, ADULT, SHIFT, PRINT, EXACT, INPUT, FRUIT, WORST, MERIT, GIANT, DEALT, GHOST, PAINT, CRAFT, SIGHT, SMART, ORBIT, ADMIT, DEPOT, UPSET, FAULT, OUGHT, SCOUT, QUIET, QUEST, ADOPT, CHEST, ALERT, SWIFT, CREST, WHEAT, HABIT, FEAST, SHIRT, BLAST, SHAFT, BEAST, BURNT, VAULT, SWEPT, CADET, YACHT, MOIST, FLOAT, FROST, ONSET, GUILT, BURST, AUDIT, REACT, MIDST, FLINT, BLUNT, COMET, DRIFT, INLET, CHANT, SNOUT, WRIST, FAINT, CRUST, YEAST, SHOUT, WAIST, SLEPT, SWEAT, CRYPT, SKIRT, UNFIT, SCENT, ENACT, EDICT, OVERT, CHEAT, ADEPT, PIVOT, REMIT, SLANT, SCANT, HAUNT, INERT, FACET, BOAST, ROAST, VALET, DEBIT, SQUAT, GRAFT, QUILT, CLEFT, ABORT, INEPT, AVERT, BRUNT, ALOFT, ANGST, HOIST, FLIRT, GAUNT, EVICT, BIGOT, VOMIT, CLOUT, GAMUT, ERUPT, SHUNT, GRUNT, DWELT, UNSET, REBUT, CREPT, SPOUT, SMELT, WREST, SPURT, RIVET, QUART, KNELT, FEINT, FOUNT, SPLAT, EXALT, SNORT, GLINT, FLOUT, JAUNT, COVET, FILET, DAUNT, FOIST, GLOAT, DUVET, CLEAT, BLURT, BEFIT, PLEAT, EXULT
+
+## How to use this list
+
+If your Wordle clue shows T in green in the fifth spot, scan the groups above for words that also fit your yellow letters. Combine it with a starting letter from our lists of [5-letter words starting with S](/5-letter-words-starting-with-s/) or [starting with C](/5-letter-words-starting-with-c/), see the [best Wordle starting words](/best-wordle-starting-words/), or enter every clue into the [Wordle helper](/wordle-helper/) to filter automatically.
