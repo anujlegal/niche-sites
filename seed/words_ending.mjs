@@ -8,20 +8,26 @@ const WL = require('wordlist-english');
 const dict = new Set([...WL['english/10'], ...WL['english/20'], ...WL['english/35']]);
 const pop = words.getMostPopular(1e7);
 const seen = new Set();
-const BLOCK = new Set(['pussy','horny','booby','sissy','kinky','bitch','butch','hussy','slutty','penis','semen','sperm','dildo','whore','tramp','crude','pubic','titty','booze']);
+const BLOCK = new Set(['pussy','horny','booby','sissy','kinky','bitch','butch','hussy','slutty','penis','semen','sperm','dildo','whore','tramp','crude','pubic','titty','booze','lynch','prick','spank','chink']);
 const w5 = pop.filter(w => /^[a-z]{5}$/.test(w) && dict.has(w) && !BLOCK.has(w) && !seen.has(w) && seen.add(w)).map(w => w.toUpperCase());
-const CAP = 240, today = '2026-12-03';
+const CAP = 240, today = process.env.TODAY || new Date().toISOString().slice(0, 10);
 const letters = process.argv.slice(2);
-let order = 230;
+let order = Number(process.env.ORDER || 230);
 const notes = {
   E: 'Silent E endings are very common, second only to plural S endings, so E is a strong letter to test in the last position early.',
   Y: 'Many of these end in -LY, -RY or -TY, and Y often acts as the only vowel sound at the end.',
-  T: 'Common endings include -ST, -NT, -HT and -RT, so pair the T with one of those consonants when you guess.'
+  T: 'Common endings include -ST, -NT, -HT and -RT, so pair the T with one of those consonants when you guess.',
+  H: 'Almost every word here ends in a two-letter pair: -CH, -SH, -TH or -GH. If H is green in the fifth spot, test C, S and T in the fourth spot first.',
+  K: 'Most of these end in -CK, -NK, -AK or -RK, so the fourth letter is usually C, N, A or R.',
+  L: 'Many of these end in -AL, -EL or -LL, so a vowel or a second L is the usual partner in the fourth spot.'
 };
 const extraFaq = {
   E: {q: 'What are the most common last letters in 5-letter words?', a: 'In our common-word list, E is the most frequent final letter, ahead of S, Y and T.'},
   Y: {q: 'What 5-letter words end in LY?', a: null},
-  T: {q: 'What 5-letter words end in ST?', a: null}
+  T: {q: 'What 5-letter words end in ST?', a: null},
+  H: {q: 'What 5-letter words end in CH?', a: null},
+  K: {q: 'What 5-letter words end in CK?', a: null},
+  L: {q: 'What 5-letter words end in AL?', a: null}
 };
 for (const L of letters) {
   const all = w5.filter(w => w.endsWith(L));
@@ -33,6 +39,7 @@ for (const L of letters) {
   const ex = extraFaq[L];
   if (L === 'Y') ex.a = `From this list: ${list.filter(w => w.endsWith('LY')).slice(0, 10).join(', ')}.`;
   if (L === 'T') ex.a = `From this list: ${list.filter(w => w.endsWith('ST')).slice(0, 10).join(', ')}.`;
+  for (const [K, end] of [['H', 'CH'], ['K', 'CK'], ['L', 'AL']]) if (L === K) ex.a = `From this list: ${list.filter(w => w.endsWith(end)).slice(0, 10).join(', ')}.`;
   if (L === 'E') {
     const counts = {};
     for (const w of w5) counts[w[4]] = (counts[w[4]] || 0) + 1;
