@@ -90,11 +90,11 @@ Backlog (seasonal first): Christmas wishes for family, Christmas messages for co
 
 ### govguide.click (plain-English public service guides, US/UK/UAE)
 Categories: US, UK, UAE. Only official sources (gov.uk, travel.state.gov, ssa.gov, dmv sites, u.ae, icp.gov.ae, rta.ae). State fees with the date checked.
-Backlog: first US passport application, replace Social Security card, REAL ID requirements, renew UK driving licence, change address on UK driving licence, apply for UK provisional licence, UK passport fees, UAE residence visa renewal, check Emirates ID status, UAE driving licence renewal, apply for US ITIN, UK council tax bands, US passport fees.
+Backlog: first US passport application, replace Social Security card, REAL ID requirements, renew UK driving licence, change address on UK driving licence, apply for UK provisional licence, UK passport fees, UAE residence visa renewal, check Emirates ID status, UAE driving licence renewal, apply for US ITIN, UK council tax bands, US passport fees (skipped 6 Dec 2026: travel.state.gov fees page last updated Oct 2025 and the Oct 2026 fee PDF could not be opened; retry when the PDF is readable).
 
 ### schoolholidays.click (term dates and public holidays)
 Categories: US, UK, UAE (add India, Canada, Australia when used). Dates only from official calendars, with the source.
-Backlog: UAE school holidays 2026-27, Ramadan 2027 dates, Eid al-Fitr 2027, Easter 2027 dates, UK school term dates 2026-27 (London boroughs then big councils one by one), NYC public school calendar 2026-27, India public holidays 2027, Canada statutory holidays 2027, Australia public holidays 2027, US federal holidays 2028.
+Backlog: UAE school holidays 2026-27, Ramadan 2027 dates, Eid al-Fitr 2027, Easter 2027 dates, UK school term dates 2026-27 (London boroughs then big councils one by one; Kent done; Birmingham page could not be fetched 6 Dec 2026), NYC public school calendar 2026-27, India public holidays 2027, Canada statutory holidays 2027 (skipped 6 Dec 2026: canada.ca only lists 2026 so far), Australia public holidays 2027, US federal holidays 2028.
 
 ### biblereadingplan.click (Bible reading plans)
 Categories: Reading plan, Guides. Quote only public-domain translations (KJV, WEB) and name them.

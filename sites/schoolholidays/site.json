@@ -5,7 +5,7 @@
  "accent": "#1D4ED8",
  "tagline": "School terms and public holidays",
  "h1": "School term dates and public holidays",
- "description": "Public holiday and school break dates for the US, UK, UAE and India, checked against official sources and kept up to date.",
+ "description": "Public holiday and school break dates for the US, UK, UAE, India and Australia, checked against official sources and kept up to date.",
  "nav": [
   {
    "label": "US",
@@ -22,6 +22,10 @@
   {
    "label": "India",
    "href": "/category/india/"
+  },
+  {
+   "label": "Australia",
+   "href": "/category/australia/"
   }
  ],
  "disclaimer": "Dates are checked against official sources but can change. Confirm school dates with your school or district.",
