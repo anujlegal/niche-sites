@@ -19,7 +19,9 @@ const notes = {
   T: 'Common endings include -ST, -NT, -HT and -RT, so pair the T with one of those consonants when you guess.',
   H: 'Almost every word here ends in a two-letter pair: -CH, -SH, -TH or -GH. If H is green in the fifth spot, test C, S and T in the fourth spot first.',
   K: 'Most of these end in -CK, -NK, -AK or -RK, so the fourth letter is usually C, N, A or R.',
-  L: 'Many of these end in -AL, -EL or -LL, so a vowel or a second L is the usual partner in the fourth spot.'
+  L: 'Many of these end in -AL, -EL or -LL, so a vowel or a second L is the usual partner in the fourth spot.',
+  R: 'Most of these end in -ER, with -AR, -OR and -IR far behind, so E is the first letter to test in the fourth spot.',
+  S: 'Many words ending in S are plurals or verb forms of four-letter words (TIMES, LOOKS). Wordle rarely uses those as answers, so the words with five different letters and the non-plural endings like -SS and -US are better bets.'
 };
 const extraFaq = {
   E: {q: 'What are the most common last letters in 5-letter words?', a: 'In our common-word list, E is the most frequent final letter, ahead of S, Y and T.'},
@@ -27,7 +29,9 @@ const extraFaq = {
   T: {q: 'What 5-letter words end in ST?', a: null},
   H: {q: 'What 5-letter words end in CH?', a: null},
   K: {q: 'What 5-letter words end in CK?', a: null},
-  L: {q: 'What 5-letter words end in AL?', a: null}
+  L: {q: 'What 5-letter words end in AL?', a: null},
+  R: {q: 'What 5-letter words end in ER?', a: null},
+  S: {q: 'What 5-letter words end in SS?', a: null}
 };
 for (const L of letters) {
   const all = w5.filter(w => w.endsWith(L));
@@ -39,7 +43,7 @@ for (const L of letters) {
   const ex = extraFaq[L];
   if (L === 'Y') ex.a = `From this list: ${list.filter(w => w.endsWith('LY')).slice(0, 10).join(', ')}.`;
   if (L === 'T') ex.a = `From this list: ${list.filter(w => w.endsWith('ST')).slice(0, 10).join(', ')}.`;
-  for (const [K, end] of [['H', 'CH'], ['K', 'CK'], ['L', 'AL']]) if (L === K) ex.a = `From this list: ${list.filter(w => w.endsWith(end)).slice(0, 10).join(', ')}.`;
+  for (const [K, end] of [['H', 'CH'], ['K', 'CK'], ['L', 'AL'], ['R', 'ER'], ['S', 'SS']]) if (L === K) ex.a = `From this list: ${list.filter(w => w.endsWith(end)).slice(0, 10).join(', ')}.`;
   if (L === 'E') {
     const counts = {};
     for (const w of w5) counts[w[4]] = (counts[w[4]] || 0) + 1;

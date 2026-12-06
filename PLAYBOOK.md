@@ -102,13 +102,13 @@ Backlog: Advent reading plan, Christmas Bible verses (KJV), chronological Bible 
 
 ### dailyanswers.click (word game help, tool site)
 Categories: Word lists, Guides, Tools. Generate every word list from a real dictionary (install an npm word list package such as `an-array-of-english-words` and filter it in code), never type words from memory. Keep lists of common words first.
-Backlog: 5-letter words ending in each common letter (E, Y, T, H, K, L, R, S), 5-letter words with no vowels except Y, 5-letter words with double letters, 4-letter words starting with each letter, 6-letter words starting with A to Z, Wordle hard mode tips, best second words in Wordle.
+Backlog: 5-letter words ending in each common letter (E, Y, T, H, K, L, R, S: all done), 5-letter words with no vowels except Y (done), 5-letter words with double letters, 4-letter words starting with each letter, 6-letter words starting with A to Z, Wordle hard mode tips, best second words in Wordle.
 
 ### everycalculator.click (calculator tools)
 Categories: Money, Everyday, Work. Backlog: BMI calculator, compound interest, mortgage payment, discount, sales tax, UAE VAT 5% calculator, date difference, time duration, GPA, fuel cost, savings goal, overtime pay, salary after tax (UK), inflation calculator. Each tool has the formula explained and worked examples.
 
 ### freephotoeditor.click (browser photo tools)
-Categories: Tools, Guides. Tools run fully in the browser with canvas, nothing uploaded. Backlog: PNG to JPG converter, WebP to JPG converter, image to PDF, add text to photo, add border, round corners, passport photo size guide (US/UK/UAE), how to make a photo smaller for email, best image sizes for social media 2026.
+Categories: Tools, Guides. Tools run fully in the browser with canvas, nothing uploaded. Backlog: PNG to JPG converter, WebP to JPG converter, image to PDF, add text to photo, add border, round corners, passport photo size guide (US/UK/UAE), passport photo maker, add watermark, best image sizes for social media 2026 (skipped 6 Dec 2026: official platform help pages could not be fetched, retry), how to make a photo smaller for email (skipped 6 Dec 2026: near-duplicate of reduce-photo-file-size-guide; expand that page instead), blur part of an image, pixelate faces or number plates, JPG to PNG converter, HEIC to JPG guide, collage maker (2 to 4 photos), meme generator, image colour picker, flip text mirror image, change image DPI for print, signature photo to transparent PNG.
 
 ## 6. Report
 

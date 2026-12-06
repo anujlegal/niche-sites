@@ -1,0 +1,132 @@
+---
+title: '5 Letter Words Ending in S: 240 Common Words'
+listTitle: Ending in S
+description: A list of 240 common five-letter words that end in S, most common first, grouped by first letter. Handy for Wordle when you know the last letter.
+category: Word lists
+order: 237
+answer: Common five-letter words ending in S include YEARS, EDITS, LINKS, TIMES, CLASS, GAMES, WORKS, SEEMS. The full list below has 240 words from a standard English dictionary, sorted with the most common first and grouped by first letter.
+date: 2026-12-06
+faq:
+- q: How many 5-letter words end in S?
+  a: This page lists 240 common five-letter words ending in S. Full Scrabble dictionaries include more, but most extra entries are rare words that Wordle does not use as answers.
+- q: What are the most common 5-letter words ending in S?
+  a: The most common are YEARS, EDITS, LINKS, TIMES, CLASS, GAMES.
+- q: Which 5-letter words ending in S are good Wordle guesses?
+  a: 'Words with five different letters test the most letters at once. From this list: YEARS, EDITS, LINKS, TIMES, GAMES, WORKS, PAGES, TEAMS.'
+- q: What 5-letter words end in SS?
+  a: 'From this list: CLASS, PRESS, CROSS, GUESS, GLASS, CHESS, DRESS, GRASS, GROSS, BRASS.'
+image: /images/5-letter-words.webp
+imageAlt: Letter tiles spelling five-letter words, word list for words ending in S
+imageW: 1200
+imageH: 675
+---
+
+<p class="mono" style="word-spacing:12px;line-height:2.1;font-size:17px">YEARS EDITS LINKS TIMES CLASS GAMES WORKS SEEMS PRESS BOOKS USERS PAGES AREAS TEAMS SHOWS SONGS MEANS MAKES NEEDS FILMS PARTS NAMES CASES TERMS WORDS GENUS HOURS PLAYS UNITS TAKES LINES COMES FAILS WEEKS LOOKS GIVES GOALS NOTES RULES BASIS FOCUS VOTES FORMS LIVES LISTS MILES SHIPS CROSS STARS SITES PLANS TYPES MEETS GIRLS MALES ROLES VIEWS CLUBS SALES TELLS IDEAS SIDES DATES DRUMS HOLDS SEATS CORPS FALLS RACES TOOLS HANDS ITEMS TOWNS FINDS WANTS TREES CELLS CALLS YARDS BANDS BIRDS LEADS WALLS GUESS GLASS FACTS TURNS ROADS FUNDS LANDS HOMES HELPS BYTES TRIES POEMS FILES BANKS COSTS GOODS HILLS ROOMS HEADS HOSTS FLOWS KNOWS TESTS CARDS WINGS MOVES BLUES STEPS POSTS RATES READS SIGNS TEXTS MARKS KINGS ROOTS PARKS RANKS DRUGS BONUS TALKS BOATS LAKES ROCKS GROWS BEARS MILLS DOORS FEELS TOURS CHESS KEEPS ACRES TASKS FACES LACKS PAIRS MINES KINDS COINS SHOPS OPENS WOODS STOPS BASES WINDS TANKS DEALS SEEDS SOCKS SPOTS VIRUS STUBS CAMPS DRESS TAXES BUSES TALES BLOGS WELLS KILLS CITES WAVES GATES SHOTS RUINS GRASS CROPS BOXES CODES FARMS BILLS PORTS HOPES POETS GENES BURNS GROSS FIRMS BONES JOINS LIKES EDGES DRAWS LIONS HOLES LOVES ALIAS TRIPS TENDS RISES FOODS ZONES FIRES RINGS SEEKS LORDS BALLS SIZES FLAGS MONKS SENDS BRASS WALKS BONDS FOLKS SORTS RISKS BOMBS SHOES LOANS FLIES SINGS TWINS CHAOS POLES BEATS CREWS YOURS MODES ATLAS STEMS MINUS GAINS PATHS LANES PEAKS LOSES HALLS RAIDS BELLS GIFTS SAVES WIVES PEERS WATTS ATOMS</p>
+
+## Words ending in S by first letter
+
+Many words ending in S are plurals or verb forms of four-letter words (TIMES, LOOKS). Wordle rarely uses those as answers, so the words with five different letters and the non-plural endings like -SS and -US are better bets.
+
+### Starting with A
+
+AREAS, ACRES, ALIAS, ATLAS, ATOMS
+
+### Starting with B
+
+BOOKS, BASIS, BANDS, BIRDS, BYTES, BANKS, BLUES, BONUS, BOATS, BEARS, BASES, BUSES, BLOGS, BOXES, BILLS, BURNS, BONES, BALLS, BRASS, BONDS, BOMBS, BEATS, BELLS
+
+### Starting with C
+
+CLASS, CASES, COMES, CROSS, CLUBS, CORPS, CELLS, CALLS, COSTS, CARDS, CHESS, COINS, CAMPS, CITES, CROPS, CODES, CHAOS, CREWS
+
+### Starting with D
+
+DATES, DRUMS, DRUGS, DOORS, DEALS, DRESS, DRAWS
+
+### Starting with E
+
+EDITS, EDGES
+
+### Starting with F
+
+FILMS, FAILS, FOCUS, FORMS, FALLS, FINDS, FACTS, FUNDS, FILES, FLOWS, FEELS, FACES, FARMS, FIRMS, FOODS, FIRES, FLAGS, FOLKS, FLIES
+
+### Starting with G
+
+GAMES, GENUS, GIVES, GOALS, GIRLS, GUESS, GLASS, GOODS, GROWS, GATES, GRASS, GENES, GROSS, GAINS, GIFTS
+
+### Starting with H
+
+HOURS, HOLDS, HANDS, HOMES, HELPS, HILLS, HEADS, HOSTS, HOPES, HOLES, HALLS
+
+### Starting with I
+
+IDEAS, ITEMS
+
+### Starting with J
+
+JOINS
+
+### Starting with K
+
+KNOWS, KINGS, KEEPS, KINDS, KILLS
+
+### Starting with L
+
+LINKS, LINES, LOOKS, LIVES, LISTS, LEADS, LANDS, LAKES, LACKS, LIKES, LIONS, LOVES, LORDS, LOANS, LANES, LOSES
+
+### Starting with M
+
+MEANS, MAKES, MILES, MEETS, MALES, MOVES, MARKS, MILLS, MINES, MONKS, MODES, MINUS
+
+### Starting with N
+
+NEEDS, NAMES, NOTES
+
+### Starting with O
+
+OPENS
+
+### Starting with P
+
+PRESS, PAGES, PARTS, PLAYS, PLANS, POEMS, POSTS, PARKS, PAIRS, PORTS, POETS, POLES, PATHS, PEAKS, PEERS
+
+### Starting with R
+
+RULES, ROLES, RACES, ROADS, ROOMS, RATES, READS, ROOTS, RANKS, ROCKS, RUINS, RISES, RINGS, RISKS, RAIDS
+
+### Starting with S
+
+SEEMS, SHOWS, SONGS, SHIPS, STARS, SITES, SALES, SIDES, SEATS, STEPS, SIGNS, SHOPS, STOPS, SEEDS, SOCKS, SPOTS, STUBS, SHOTS, SEEKS, SIZES, SENDS, SORTS, SHOES, SINGS, STEMS, SAVES
+
+### Starting with T
+
+TIMES, TEAMS, TERMS, TAKES, TYPES, TELLS, TOOLS, TOWNS, TREES, TURNS, TRIES, TESTS, TEXTS, TALKS, TOURS, TASKS, TANKS, TAXES, TALES, TRIPS, TENDS, TWINS
+
+### Starting with U
+
+USERS, UNITS
+
+### Starting with V
+
+VOTES, VIEWS, VIRUS
+
+### Starting with W
+
+WORKS, WORDS, WEEKS, WANTS, WALLS, WINGS, WOODS, WINDS, WELLS, WAVES, WALKS, WIVES, WATTS
+
+### Starting with Y
+
+YEARS, YARDS, YOURS
+
+### Starting with Z
+
+ZONES
+
+## Ending in S with five different letters
+
+YEARS, EDITS, LINKS, TIMES, GAMES, WORKS, PAGES, TEAMS, MEANS, MAKES, FILMS, PARTS, NAMES, TERMS, WORDS, GENUS, HOURS, PLAYS, UNITS, TAKES, LINES, COMES, FAILS, GIVES, GOALS, NOTES, RULES, FOCUS, VOTES, FORMS, LIVES, MILES, PLANS, TYPES, GIRLS, MALES, ROLES, VIEWS, CLUBS, IDEAS, DATES, DRUMS, HOLDS, CORPS, RACES, HANDS, ITEMS, TOWNS, FINDS, WANTS, YARDS, BANDS, BIRDS, LEADS, FACTS, TURNS, ROADS, FUNDS, LANDS, HOMES, HELPS, BYTES, TRIES, POEMS, FILES, BANKS, HEADS, FLOWS, KNOWS, CARDS, WINGS, MOVES, BLUES, RATES, READS, MARKS, KINGS, PARKS, RANKS, DRUGS, BONUS, TALKS, BOATS, LAKES, ROCKS, GROWS, BEARS, TOURS, ACRES, FACES, LACKS, PAIRS, MINES, KINDS, COINS, OPENS, WINDS, TANKS, DEALS, VIRUS, CAMPS, TAXES, TALES, BLOGS, CITES, WAVES, GATES, RUINS, CROPS, BOXES, CODES, FARMS, PORTS, HOPES, POETS, BURNS, FIRMS, BONES, JOINS, LIKES, DRAWS, LIONS, HOLES, LOVES, TRIPS, TENDS, ZONES, FIRES, RINGS, LORDS, FLAGS, MONKS, WALKS, BONDS, FOLKS, LOANS, FLIES, TWINS, CHAOS, POLES, BEATS, CREWS, YOURS, MODES, MINUS, GAINS, PATHS, LANES, PEAKS, RAIDS, GIFTS, WIVES, ATOMS
+
+## How to use this list
+
+If your Wordle clue shows S in green in the fifth spot, scan the groups above for words that also fit your yellow letters. Combine it with a starting letter from our lists of [5-letter words starting with S](/5-letter-words-starting-with-s/) or [starting with C](/5-letter-words-starting-with-c/), see the [best Wordle starting words](/best-wordle-starting-words/), or enter every clue into the [Wordle helper](/wordle-helper/) to filter automatically.
