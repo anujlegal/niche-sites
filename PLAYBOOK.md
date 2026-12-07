@@ -82,7 +82,7 @@ Backlog: Five Guys, Whataburger, Arby's, Panda Express, Sonic, Jack in the Box, 
 
 ### dinnerideas.click (easy weeknight dinners)
 Categories: 30-minute dinners, Air fryer, Sheet pan, Slow cooker, Vegetarian, Holiday dinners. Recipes need ingredients with amounts, numbered steps, times, servings, and a Recipe-friendly FAQ (storage, swaps, reheating).
-Backlog: air fryer chicken breast, honey garlic chicken, beef stir fry, chicken alfredo, slow cooker chili, sheet pan sausage and vegetables, shrimp tacos, lemon pepper chicken, teriyaki salmon, black bean burgers, chicken fried rice, butter chicken, baked ziti, turkey meatballs, stuffed peppers, Christmas dinner ideas (seasonal), leftover turkey recipes.
+Backlog: air fryer chicken breast, honey garlic chicken, beef stir fry, chicken alfredo, slow cooker chili, sheet pan sausage and vegetables, shrimp tacos, lemon pepper chicken, teriyaki salmon, black bean burgers, chicken fried rice, butter chicken, baked ziti, turkey meatballs, stuffed peppers, Christmas dinner ideas (seasonal), leftover turkey recipes. Next (added 8 Dec 2026): New Year's Eve dinner ideas (seasonal), leftover ham recipes (seasonal), chicken pot pie, beef stroganoff, slow cooker pot roast, sheet pan gnocchi, chicken tortilla soup, air fryer pork chops, vegetable curry, Tuscan chicken.
 
 ### sendwishes.click (wishes and messages)
 Categories: Birthday wishes, Anniversary wishes, Holiday wishes (add Work messages, Sympathy when needed). Each page: 40+ original messages grouped by tone (short, funny, heartfelt, religious where fitting), with a copy-ready list. All original writing, never copied.
