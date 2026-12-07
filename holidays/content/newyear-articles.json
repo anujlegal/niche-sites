@@ -969,6 +969,61 @@
      "a": "Christmas Day 2027 is on a Saturday. In the US the federal holiday is observed on Friday 24 December, and in the UK the substitute bank holidays are Monday 27 and Tuesday 28 December."
     }
    ]
+  },
+  "new-year-resolution-statistics": {
+   "title": "New Year's Resolution Statistics: What the Studies Show",
+   "meta": "New Year's resolution statistics from real studies: how many people keep resolutions, the most common goals, and why approach goals beat avoidance goals.",
+   "h1": "New Year's Resolution Statistics: What Research Really Shows",
+   "nav": "Resolution Statistics",
+   "intro": "<p>Contrary to the popular claim that almost everyone fails, research suggests New Year's resolutions work better than many people think. In a large Swedish study published in <em>PLOS ONE</em> in 2020, <strong>55% of people who responded at the one-year follow-up said they had kept their resolution</strong>. An earlier US study found that <strong>46% of resolvers were still succeeding after six months, compared with 4% of people</strong> who wanted to change but didn't make a resolution.</p><p>Below we summarise what these two peer-reviewed studies found, the most common resolutions, the type of goal that works best and how to use the findings for your own 2027 goals. Every figure here comes from the published studies named, and we've avoided the many unsourced statistics that circulate online.</p>",
+   "sections": [
+    {
+     "h2": "How many people keep their New Year's resolutions?",
+     "html": "<p>The largest recent study is by Martin Oscarsson and colleagues at Stockholm University and Linköping University, published in <em>PLOS ONE</em> in December 2020. It followed 1,066 participants in Sweden who made resolutions for 2017.</p><ul><li><strong>55%</strong> of those who responded at the one-year follow-up considered themselves successful.</li><li>Participants counted as successful if they rated their own success at 70% or more.</li></ul><p>Self-reported success isn't perfect, and people who dropped out of the study may have been less successful, but the results suggest that more than half of committed resolvers make real progress over a year.</p>"
+    },
+    {
+     "h2": "Do resolutions work better than no resolution?",
+     "html": "<p>A study by John Norcross, Marci Mrykalo and Matthew Blagys, published in the <em>Journal of Clinical Psychology</em> in 2002, compared 159 New Year's resolvers with 123 people who wanted to change a problem but didn't make a resolution.</p><ul><li>At six months, <strong>46%</strong> of resolvers reported success, compared with just <strong>4%</strong> of non-resolvers.</li><li>Self-efficacy (believing you can change), having the skills to change and being ready to change all predicted success for resolvers.</li></ul><p>In other words, making a clear resolution at New Year seems to help, as long as you feel ready and have a plan.</p>"
+    },
+    {
+     "h2": "The most common New Year's resolutions",
+     "html": "<p>In the Swedish study, participants' main resolutions fell into these categories:</p><ul><li><strong>Physical health:</strong> 33%</li><li><strong>Weight loss:</strong> 20%</li><li><strong>Eating habits:</strong> 13%</li><li><strong>Personal growth:</strong> 9%</li><li><strong>Mental health and sleep:</strong> 5%</li><li><strong>Other goals:</strong> 20%, including work, studies and stopping smoking</li></ul><p>Health-related goals made up two thirds of all resolutions, which matches the familiar January rush to gyms and healthy eating. Looking for ideas beyond fitness? See our <a href=\"/new-year-resolution-ideas/\">New Year resolution ideas</a>.</p>"
+    },
+    {
+     "h2": "Approach goals beat avoidance goals",
+     "html": "<p>The most useful finding of the 2020 study is about how a resolution is worded:</p><ul><li><strong>Approach-oriented goals</strong>, which describe something to start or do more of (\"I will eat fruit every day\"), had a success rate of <strong>58.9%</strong>.</li><li><strong>Avoidance-oriented goals</strong>, which describe something to stop or avoid (\"I will stop eating sweets\"), had a success rate of <strong>47.1%</strong>.</li></ul><p>About 64.5% of participants chose an approach-oriented goal for their main resolution. If your resolution starts with \"stop\" or \"no more\", try rewording it as something positive to do instead.</p>"
+    },
+    {
+     "h2": "Does support help you keep a resolution?",
+     "html": "<p>The Swedish researchers split participants into three groups: one received general information only, one received some support (including naming a support person and monthly follow-ups) and one received extended support with goal-setting exercises and interim goals.</p><p>The group that received some support was the only one significantly more successful than the others. The extended support group did not do better than the group with no extra support, which suggests that a little encouragement and regular check-ins may matter more than complicated plans.</p>"
+    },
+    {
+     "h2": "How to use the research for your 2027 resolution",
+     "html": "<ul><li><strong>Make a resolution:</strong> the 2002 study suggests resolvers do far better than people who simply hope to change.</li><li><strong>Word it positively:</strong> \"walk 20 minutes a day\" beats \"stop being lazy\".</li><li><strong>Tell one person:</strong> a friend who checks in each month can make a real difference.</li><li><strong>Believe you can do it:</strong> start with a goal small enough that you feel confident about week one.</li><li><strong>Check your progress monthly:</strong> regular follow-ups were part of the most successful group's routine.</li></ul><p>For a step-by-step plan, read <a href=\"/how-to-keep-new-year-resolutions/\">how to keep New Year resolutions</a>.</p>"
+    }
+   ],
+   "faqs": [
+    {
+     "q": "What percentage of people keep their New Year's resolutions?",
+     "a": "In a 2020 PLOS ONE study of 1,066 people in Sweden, 55% of those who responded after one year said they had kept their resolution. Results vary between studies and depend on how success is measured."
+    },
+    {
+     "q": "Do New Year's resolutions actually work?",
+     "a": "Research suggests they can. A 2002 study in the Journal of Clinical Psychology found that 46% of resolvers were succeeding after six months, compared with 4% of people who wanted to change but made no resolution."
+    },
+    {
+     "q": "What is the most common New Year's resolution?",
+     "a": "Health goals are the most common. In the 2020 Swedish study, 33% of resolutions were about physical health, 20% about weight loss and 13% about eating habits."
+    },
+    {
+     "q": "What type of New Year's resolution is most successful?",
+     "a": "Approach-oriented goals, which focus on starting a positive habit, were kept by 58.9% of participants in the 2020 study, compared with 47.1% for goals about avoiding or stopping something."
+    },
+    {
+     "q": "Is it true that 80% of resolutions fail by February?",
+     "a": "We couldn't find a peer-reviewed study behind that widely shared figure. The published studies above show much higher success rates among people who make a clear resolution."
+    }
+   ]
   }
  }
 }
