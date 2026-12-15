@@ -14,7 +14,7 @@ faq:
 - q: Why do my rounded corners turn black or white?
   a: JPG cannot store transparency, so the corners must be filled with a colour. Pick PNG to keep them see-through, or choose a JPG background colour that matches where the image will be used.
 - q: How do I make an image a circle?
-  a: Crop it to a square first with the [crop tool](/crop-image/), then set the radius to 50%. On a rectangle, 50% gives a pill shape with fully round ends.
+  a: Crop it to a square first with the crop tool, then set the radius to 50%. On a rectangle, 50% gives a pill shape with fully round ends.
 - q: What radius do apps and websites use?
   a: There is no single standard. Profile cards and buttons often look right at about 5% to 15% of the shorter side, so try a few values and compare the preview.
 ---

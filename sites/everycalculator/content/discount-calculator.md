@@ -16,7 +16,7 @@ faq:
 - q: How do I find the original price from a sale price?
   a: Divide the sale price by (1 minus the discount). If a jacket costs $63 after 30% off, the original price was 63 ÷ 0.7 = $90.
 - q: Does the discount apply before or after sales tax?
-  a: In most US stores the discount comes off first and sales tax is charged on the lower price. Use the [sales tax calculator](/sales-tax-calculator/) on the sale price to get what you will pay at the till.
+  a: In most US stores the discount comes off first and sales tax is charged on the lower price. Use the sales tax calculator on the sale price to get what you will pay at the till.
 ---
 
 <div class="tool">

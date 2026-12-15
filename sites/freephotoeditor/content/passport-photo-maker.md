@@ -16,7 +16,7 @@ faq:
 - q: Does this tool change the background to white?
   a: No. It crops and sizes the photo but does not edit the background, because most passport offices reject photos that have been digitally altered. Take the photo against a plain wall instead.
 - q: Will my photo be accepted?
-  a: The tool gets the size and framing right, but acceptance also depends on lighting, expression, glasses and how recent the photo is. Check the [passport photo size guide](/passport-photo-size-guide/) and your passport office's own rules before you apply.
+  a: The tool gets the size and framing right, but acceptance also depends on lighting, expression, glasses and how recent the photo is. Check the passport photo size guide and your passport office's own rules before you apply.
 ---
 
 <div class="tool" id="pp">
