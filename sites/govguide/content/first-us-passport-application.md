@@ -24,8 +24,8 @@ faq:
   - q: "What if I am travelling in the next two weeks?"
     a: "If you travel internationally within 14 days (or 28 days if you need a visa), you can book an urgent travel appointment at a passport agency. There is no appointment fee, but slots are not guaranteed."
 sources:
-  - title: "U.S. Department of State: Passport fee chart (updated June 2026, checked Dec 2026)"
-    url: "https://adoption.state.gov/content/dam/tsg_aem/passports/documents/forms-fees/English-TSG-FeeChart-2026.pdf"
+  - title: "U.S. Department of State: Passport fee chart (updated October 2026, checked Dec 2026)"
+    url: "https://travel.state.gov/content/dam/tsg_aem/passports/documents/forms-fees/Passport_Fees_OCT_2026.pdf"
   - title: "U.S. Department of State: Apply for your first passport as an adult (checked Dec 2026)"
     url: "https://travel.state.gov/content/travel/en/passports/need-passport/apply-in-person.html"
   - title: "USAGov: Apply for a new adult passport (updated Mar 2026)"
@@ -33,13 +33,14 @@ sources:
   - title: "U.S. Department of State: Get my passport fast (checked Dec 2026)"
     url: "https://travel.state.gov/content/travel/en/passports/get-fast.html"
 date: 2026-12-04
+updated: 2026-12-15
 ---
 
 If you have never had a US passport, you cannot renew online or by mail. You apply in person with Form DS-11. Here is what it costs and what to bring.
 
 ## How much does a first passport cost?
 
-Fees from the State Department fee chart (updated June 2026). You pay two separate payments: the application fee to the U.S. Department of State and the acceptance fee to the facility.
+Fees from the State Department fee chart (updated October 2026). You pay two separate payments: the application fee to the U.S. Department of State and the acceptance fee to the facility.
 
 | Adult (16 and over) | Application fee | Acceptance fee | Total |
 | --- | --- | --- | --- |
@@ -53,7 +54,7 @@ Fees from the State Department fee chart (updated June 2026). You pay two separa
 | Passport card | $15 | $35 | $50 |
 | Book and card | $115 | $35 | $150 |
 
-Optional extras: **expedited service $60**, and **1 to 3 day return delivery $23.36** (US addresses only, not for card-only applications). Fees change from time to time, so check the State Department fees page on the day you apply.
+Optional extras: **expedited service $60**, and **1 to 3 day return delivery $26.87** (US addresses only, not for card-only applications). Fees change from time to time, so check the State Department fees page on the day you apply.
 
 ## What documents do I need?
 
