@@ -51,7 +51,7 @@ Renewals on Form DS-82 have no acceptance fee, so they cost $35 less.
 | Passport card | **$30** |
 | Book and card | **$160** |
 
-The price is the same by mail and online. See [how to renew a US passport online](/renew-us-passport-online/) to check if you qualify.
+The price is the same [by mail](/renew-us-passport-by-mail/) and online. See [how to renew a US passport online](/renew-us-passport-online/) to check if you qualify.
 
 ## How much is a passport for a child under 16?
 
@@ -61,7 +61,7 @@ The price is the same by mail and online. See [how to renew a US passport online
 | Passport card | $15 | $35 | **$50** |
 | Book and card | $115 | $35 | **$150** |
 
-Children under 16 always apply in person on Form DS-11, even if they have had a passport before. That means the $35 acceptance fee comes up every time.
+[Children under 16](/us-passport-for-child-under-16/) always apply in person on Form DS-11, even if they have had a passport before. That means the $35 acceptance fee comes up every time.
 
 ## What do expedited service and fast delivery cost?
 

@@ -79,7 +79,7 @@ Greater Manchester councils set their own calendars, which matters if you have c
 | Salford | Friday 2 April 2027 | Monday 19 April 2027 | Thursday 22 July 2027 |
 | Stockport | Thursday 25 March 2027 | Monday 12 April 2027 | 21 July (secondary) or 28 July (primary) |
 
-All three have the same October and February half terms. Stockport's primary schools also get a longer May half term, from 31 May to 11 June 2027.
+All three have the same October and February half terms. [Stockport's](/stockport-term-dates-2026-27/) primary schools also get a longer May half term, from 31 May to 11 June 2027.
 
 ## When are INSET days in Manchester?
 

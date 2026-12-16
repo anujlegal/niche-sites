@@ -41,7 +41,7 @@ All of these must be true:
 - You are **not travelling abroad in the next 8 weeks**.
 - You are renewing a book as a book, a card as a card, or both together.
 
-If any of these do not apply, renew by mail with Form DS-82 or apply in person.
+If any of these do not apply, [renew by mail with Form DS-82](/renew-us-passport-by-mail/) or apply in person.
 
 ## Fees
 
