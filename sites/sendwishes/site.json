@@ -22,6 +22,10 @@
   {
    "label": "Everyday",
    "href": "/category/everyday-messages/"
+  },
+  {
+   "label": "Work",
+   "href": "/category/work-messages/"
   }
  ],
  "signup": {
