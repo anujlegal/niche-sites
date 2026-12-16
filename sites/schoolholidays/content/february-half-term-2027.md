@@ -61,7 +61,7 @@ February half term 2027 falls in the middle of the month, right after Valentine'
 | [Kent](/kent-term-dates-2026-27/) | 15 to 19 February | Monday 22 February |
 | [Lancashire](/lancashire-term-dates-2026-27/) | 15 to 19 February | Monday 22 February |
 | [Leeds](/leeds-term-dates-2026-27/) | 15 to 19 February | Monday 22 February |
-| Norfolk | 15 to 19 February | Monday 22 February |
+| [Norfolk](/norfolk-term-dates-2026-27/) | 15 to 19 February | Monday 22 February |
 | [Nottinghamshire](/nottinghamshire-term-dates-2026-27/) | 15 to 19 February | Monday 22 February |
 | [Surrey](/surrey-term-dates-2026-27/) | 15 to 19 February | Monday 22 February |
 | [Swindon](/swindon-term-dates-2026-27/) | 15 to 19 February | Monday 22 February |

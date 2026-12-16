@@ -25,9 +25,10 @@ faq:
 sources:
   - title: "US Department of State: Renew my passport online"
     url: "https://travel.state.gov/content/travel/en/passports/have-passport/renew-online.html"
-  - title: "US Department of State: Passport fees"
-    url: "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html"
+  - title: "US Department of State: Passport fee chart (updated October 2026, checked Dec 2026)"
+    url: "https://travel.state.gov/content/dam/tsg_aem/passports/documents/forms-fees/Passport_Fees_OCT_2026.pdf"
 date: 2026-12-01
+updated: 2026-12-16
 ---
 
 ## Who can renew online
@@ -50,7 +51,7 @@ If any of these do not apply, renew by mail with Form DS-82 or apply in person.
 | Passport card renewal | $30 |
 | Book and card together | $160 |
 | Expedited service (optional) | +$60 |
-| 1 to 2 day delivery of the book (optional) | +$21.36 |
+| 1 to 3 day delivery of the book (optional) | +$26.87 |
 
 ## Step by step
 

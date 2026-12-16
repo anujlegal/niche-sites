@@ -39,6 +39,8 @@ This plan takes you through the Bible from Genesis to Revelation in order. Every
 | November | Days 305–334 | Luke 18–20 to 2 Corinthians 7–10 | [Open](/november-bible-reading-plan/) |
 | December | Days 335–365 | 2 Corinthians 11–13 to Revelation 19–22 | [Open](/december-bible-reading-plan/) |
 
+Prefer to read events in the order they happened? Use our [chronological Bible reading plan for 2027](/chronological-bible-reading-plan/).
+
 ## Tips that help people finish
 
 1. **Read at the same time every day.** Attach it to something you already do, like morning coffee.
