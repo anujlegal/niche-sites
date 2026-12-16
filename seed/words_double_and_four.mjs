@@ -7,7 +7,7 @@ const require = createRequire(import.meta.url);
 const WL = require('wordlist-english');
 const dict = new Set([...WL['english/10'], ...WL['english/20'], ...WL['english/35']]);
 const BLOCK = new Set(['pussy','horny','booby','sissy','kinky','bitch','butch','hussy','slutty','penis','semen','sperm','dildo','whore','tramp','crude','pubic','titty','booze','lynch','prick','spank','chink','booty','fatty','paddy','nappy','anal','anus','butt','butts','boob','boobs','arse','bras','boos',
-  'gonna','wanna','gimme','lemme','dunno','asses']);
+  'cock','crap','damn','gonna','wanna','gimme','lemme','dunno','asses']);
 const pop = words.getMostPopular(1e7);
 const pick = (n, test) => [...new Set(pop.filter(w => w.length === n && /^[a-z]+$/.test(w) && dict.has(w) && !BLOCK.has(w) && test(w)))].map(w => w.toUpperCase());
 const today = process.env.TODAY || new Date().toISOString().slice(0, 10);
@@ -60,7 +60,10 @@ function four(L, order) {
   body += `## Highest-scoring 4-letter ${L} words in Scrabble\n\nFace value of the English tiles, before any bonus squares.\n\n| Word | Points |\n| --- | --- |\n` + top.map(x => `| ${x.w} | ${x.s} |`).join('\n') + '\n\n';
   const bl = sc.filter(x => x.blank); if (bl.length) body += `${bl.map(x => x.w).join(', ')} ${bl.length > 1 ? 'are' : 'is'} left out of the table because the bag does not hold enough of one letter to spell ${bl.length > 1 ? 'them' : 'it'} without a blank.\n\n`;
   body += L === 'A' ? `## ${L} words with three vowels\n\nGood for clearing a rack full of vowels: ${vow.join(', ')}.\n\n` : `## ${L} words with a double letter\n\nEasy to miss in a crossword or word grid: ${dl.join(', ')}.\n\n`;
-  const other = L === 'A' ? 'B' : 'A';
+  // link to the neighbouring letters that already have a page (or are being generated in this run)
+  const inRun = process.argv.slice(2).map(a => a.split(':')[0]);
+  const has = c => inRun.includes(c) || fs.existsSync(new URL(`../sites/dailyanswers/content/4-letter-words-starting-with-${c.toLowerCase()}.md`, import.meta.url));
+  const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', i0 = AZ.indexOf(L), other = [AZ[i0 + 1], AZ[i0 - 1], 'A', 'B'].find(c => c && c !== L && has(c));
   body += `## How to use this list\n\n- **Crosswords:** use the second-letter groups when a crossing word gives you that square.\n- **Scrabble and similar games:** check the last-letter table to find a word that hooks onto the board. Always confirm a word in the dictionary your game uses.\n- **Four-letter daily puzzles:** open with a word that has four different letters, such as ${uniq.slice(0, 4).join(', ')}.\n\nNext: [4-letter words starting with ${other}](/4-letter-words-starting-with-${other.toLowerCase()}/), or move up a size with [5-letter words starting with ${L}](/5-letter-words-starting-with-${lo}/). Playing Wordle? The [Wordle helper](/wordle-helper/) filters five-letter words by your clues.\n`;
   page(`4-letter-words-starting-with-${lo}`, {title: `4 Letter Words Starting With ${L}: ${n} Common Words`, listTitle: `4 letters: ${L}`, description: `${n} common four-letter words that start with ${L}, most used first, grouped by second and last letter, plus the top Scrabble scores. For crosswords and word games.`, category: 'Word lists', order,
     answer: `Common four-letter words starting with ${L} include ${list.slice(0, 10).join(', ')}. This page lists ${n} from a standard English dictionary, most common first, then groups them by second letter and last letter. The highest Scrabble score in the list is ${top[0].w} at ${top[0].s} points.`, date: today,

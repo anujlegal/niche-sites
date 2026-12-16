@@ -111,4 +111,4 @@ Easy to miss in a crossword or word grid: BEEN, BOOK, BILL, BASS, BALL, BELL, BU
 - **Scrabble and similar games:** check the last-letter table to find a word that hooks onto the board. Always confirm a word in the dictionary your game uses.
 - **Four-letter daily puzzles:** open with a word that has four different letters, such as BORN, BOTH, BEST, BACK.
 
-Next: [4-letter words starting with A](/4-letter-words-starting-with-a/), or move up a size with [5-letter words starting with B](/5-letter-words-starting-with-b/). Playing Wordle? The [Wordle helper](/wordle-helper/) filters five-letter words by your clues.
+Next: [4-letter words starting with C](/4-letter-words-starting-with-c/) or [starting with A](/4-letter-words-starting-with-a/), or move up a size with [5-letter words starting with B](/5-letter-words-starting-with-b/). Playing Wordle? The [Wordle helper](/wordle-helper/) filters five-letter words by your clues.
