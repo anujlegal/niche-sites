@@ -299,6 +299,23 @@ ${related.length ? `<div class="shead"><h2>More ${esc(p.category || 'like this')
   }
 
   // home
+  // restaurant logo picker (menuprices): built from every brand page, so new menus appear automatically
+  let brandPicker = '';
+  if (site._brandPosts && site._brandPosts.length) {
+    const tiles = site._brandPosts.map((p) => {
+      const key = p.slug.replace(/-menu-prices$/, '');
+      const hasLogo = fs.existsSync(path.join(dir, 'static', 'logos', key + '.webp'));
+      const mark = hasLogo
+        ? `<img src="/logos/${key}.webp" alt="" width="96" height="56" loading="lazy" decoding="async">`
+        : `<span class="mono" aria-hidden="true">${esc(p.listTitle.replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase())}</span>`;
+      return `<a class="bp" href="/${p.slug}/" data-n="${esc(p.listTitle.toLowerCase())}">${mark}<span class="bn">${esc(p.listTitle)}</span></a>`;
+    }).join('');
+    brandPicker = `<style>.picker{margin:0 0 34px}.picker .ph{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 14px}.picker h2{margin:0;font-size:26px}.picker p{margin:4px 0 0;color:var(--muted);font-size:15px}.picker input{font:inherit;font-size:15px;padding:10px 14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;min-width:240px}.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}.bp{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px 12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s,border-color .15s}.bp:hover,.bp:focus-visible{transform:translateY(-2px);border-color:var(--a);box-shadow:0 6px 18px rgba(0,0,0,.08)}.bp img{width:96px;height:56px;object-fit:contain}.bp .mono{width:56px;height:56px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--a);color:#fff;font-weight:700;font-size:22px}.bn{font-size:13.5px;font-weight:600;text-align:center;line-height:1.25}.bp.hide{display:none}.picker .none{display:none;color:var(--muted)}.picker small{display:block;margin-top:10px;color:var(--muted);font-size:12px}@media(max-width:560px){.bgrid{grid-template-columns:repeat(4,1fr);gap:8px}.bp{padding:10px 4px 8px;gap:6px}.bp img{width:100%;max-width:72px;height:40px}.bp .mono{width:40px;height:40px;font-size:16px}.bn{font-size:11.5px}.picker input{min-width:0;width:100%}}</style>
+<section class="picker" aria-labelledby="pick-h"><div class="ph"><div><h2 id="pick-h">${esc(site.pickerTitle || 'Pick a restaurant')}</h2><p>${esc(site.pickerText || `Tap a logo to see its full menu with prices. ${site._brandPosts.length} chains and counting.`)}</p></div><input type="search" id="bpq" placeholder="Search restaurants" aria-label="Search restaurants"></div>
+<div class="bgrid" id="bgrid">${tiles}</div><p class="none" id="bpnone">No match. See <a href="/restaurants/">all restaurants A to Z</a>.</p>
+<small>Logos are trademarks of their owners and are shown only to identify each menu. ${esc(site.name)} is not affiliated with any brand.</small></section>
+<script>(function(){var q=document.getElementById('bpq'),t=[].slice.call(document.querySelectorAll('#bgrid .bp')),n=document.getElementById('bpnone');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase().replace(/[^a-z0-9 ]/g,''),k=0;t.forEach(function(a){var m=!v||a.getAttribute('data-n').replace(/[^a-z0-9 ]/g,'').indexOf(v)>-1;a.classList.toggle('hide',!m);if(m)k++});n.style.display=k?'none':'block'})})();</script>`;
+  }
   const homeIntro = fs.existsSync(path.join(dir, 'home.md')) ? marked.parse(fs.readFileSync(path.join(dir, 'home.md'), 'utf8')) : '';
   const featured = posts.filter((p) => p.featured);
   let homeBody;
@@ -319,7 +336,7 @@ ${guides.length ? `<div class="shead"><h2>${esc(site.guidesTitle || 'Guides')}</
     const lead = posts.find((p) => p.slug === site.heroPost) || featured[0] || posts[0];
     const side = posts.filter((p) => p !== lead).slice(0, 4);
     homeBody = `<h1 class="kicker" style="font-size:12px;margin:0 0 14px;letter-spacing:.11em">${esc(site.h1 || site.name)}</h1>
-<section class="hero"><a class="feature" href="/${lead.slug}/">${pic(lead, '', true)}<span class="card">${kick(lead)}<span class="t">${esc(lead.title)}</span><span class="d">${esc(lead.description)}</span></span></a>
+${brandPicker}<section class="hero"><a class="feature" href="/${lead.slug}/">${pic(lead, '', true)}<span class="card">${kick(lead)}<span class="t">${esc(lead.title)}</span><span class="d">${esc(lead.description)}</span></span></a>
 <div class="side"><span class="h">${esc(site.sideTitle || 'Popular now')}</span>${side.map((p) => `<a href="/${p.slug}/">${pic(p)}<span>${kick(p)}<span class="t">${esc(p.listTitle || p.title)}</span></span></a>`).join('')}</div></section>
 ${site.homeModule || ''}
 ${homeIntro}
