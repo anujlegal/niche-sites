@@ -8,6 +8,7 @@ const WL = require('wordlist-english');
 const dict = new Set([...WL['english/10'], ...WL['english/20'], ...WL['english/35']]);
 const BLOCK = new Set(['pussy','horny','booby','sissy','kinky','bitch','butch','hussy','slutty','penis','semen','sperm','dildo','whore','tramp','crude','pubic','titty','booze','lynch','prick','spank','chink','booty','fatty','paddy','nappy','anal','anus','butt','butts','boob','boobs','arse','bras','boos',
   'cock','crap','damn','gonna','wanna','gimme','lemme','dunno','asses']);
+const RARE_BLOCK = new Set(['kike','john','jess','jill','jane','jock']);
 const pop = words.getMostPopular(1e7);
 const pick = (n, test) => [...new Set(pop.filter(w => w.length === n && /^[a-z]+$/.test(w) && dict.has(w) && !BLOCK.has(w) && test(w)))].map(w => w.toUpperCase());
 const today = process.env.TODAY || new Date().toISOString().slice(0, 10);
@@ -53,6 +54,7 @@ function four(L, order) {
   const g = by(list, w => w[1]), ks = Object.keys(g).sort(), bigKs = [...ks].sort((a, b) => g[b].length - g[a].length);
   const uniq = list.filter(w => new Set(w).size === 4), E = by(list, w => w[3]), eks = Object.keys(E).sort((a, b) => E[b].length - E[a].length);
   const sc = list.map(w => ({w, ...score(w)})).sort((a, b) => b.s - a.s || a.w.localeCompare(b.w)), top = sc.filter(x => !x.blank).slice(0, 10);
+  const ties = top.filter(x => x.s === top[0].s).map(x => x.w);
   const vow = list.filter(w => [...w].filter(c => 'AEIOU'.includes(c)).length >= 3), dl = list.filter(w => /(.)\1/.test(w));
   let body = `These ${n} common four-letter words start with ${L}. The most widely used come first, so start at the top if you are stuck on a puzzle.\n\n` + mono(list);
   body += `## ${L} words grouped by second letter\n\nThe most common second letter is ${bigKs[0]} (${g[bigKs[0]].length} words), then ${bigKs[1]} (${g[bigKs[1]].length}) and ${bigKs[2]} (${g[bigKs[2]].length}).\n\n` + ks.map(k => `### Starting with ${L}${k}\n\n${g[k].join(', ')}\n\n`).join('');
@@ -60,16 +62,19 @@ function four(L, order) {
   body += `## Highest-scoring 4-letter ${L} words in Scrabble\n\nFace value of the English tiles, before any bonus squares.\n\n| Word | Points |\n| --- | --- |\n` + top.map(x => `| ${x.w} | ${x.s} |`).join('\n') + '\n\n';
   const bl = sc.filter(x => x.blank); if (bl.length) body += `${bl.map(x => x.w).join(', ')} ${bl.length > 1 ? 'are' : 'is'} left out of the table because the bag does not hold enough of one letter to spell ${bl.length > 1 ? 'them' : 'it'} without a blank.\n\n`;
   body += L === 'A' ? `## ${L} words with three vowels\n\nGood for clearing a rack full of vowels: ${vow.join(', ')}.\n\n` : `## ${L} words with a double letter\n\nEasy to miss in a crossword or word grid: ${dl.join(', ')}.\n\n`;
+  // short letters (I, J, K...) also get the next tiers of the same dictionary package
+  const rare = n < 40 ? [...new Set(['40', '50', '55'].flatMap(t => WL['english/' + t]))].filter(w => w.length === 4 && w[0] === lo && /^[a-z]+$/.test(w) && !dict.has(w) && !BLOCK.has(w) && !RARE_BLOCK.has(w)).sort().map(w => w.toUpperCase()) : [];
+  if (rare.length) body += `## Less common 4-letter ${L} words\n\nThese ${rare.length} come from the rarer sections of the same dictionary. They are handy for crosswords and Scrabble, but a daily puzzle is less likely to use them: ${rare.join(', ')}.\n\n`;
   // link to the neighbouring letters that already have a page (or are being generated in this run)
   const inRun = process.argv.slice(2).map(a => a.split(':')[0]);
   const has = c => inRun.includes(c) || fs.existsSync(new URL(`../sites/dailyanswers/content/4-letter-words-starting-with-${c.toLowerCase()}.md`, import.meta.url));
   const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', i0 = AZ.indexOf(L), other = [AZ[i0 + 1], AZ[i0 - 1], 'A', 'B'].find(c => c && c !== L && has(c));
   body += `## How to use this list\n\n- **Crosswords:** use the second-letter groups when a crossing word gives you that square.\n- **Scrabble and similar games:** check the last-letter table to find a word that hooks onto the board. Always confirm a word in the dictionary your game uses.\n- **Four-letter daily puzzles:** open with a word that has four different letters, such as ${uniq.slice(0, 4).join(', ')}.\n\nNext: [4-letter words starting with ${other}](/4-letter-words-starting-with-${other.toLowerCase()}/), or move up a size with [5-letter words starting with ${L}](/5-letter-words-starting-with-${lo}/). Playing Wordle? The [Wordle helper](/wordle-helper/) filters five-letter words by your clues.\n`;
   page(`4-letter-words-starting-with-${lo}`, {title: `4 Letter Words Starting With ${L}: ${n} Common Words`, listTitle: `4 letters: ${L}`, description: `${n} common four-letter words that start with ${L}, most used first, grouped by second and last letter, plus the top Scrabble scores. For crosswords and word games.`, category: 'Word lists', order,
-    answer: `Common four-letter words starting with ${L} include ${list.slice(0, 10).join(', ')}. This page lists ${n} from a standard English dictionary, most common first, then groups them by second letter and last letter. The highest Scrabble score in the list is ${top[0].w} at ${top[0].s} points.`, date: today,
+    answer: `Common four-letter words starting with ${L} include ${list.slice(0, 10).join(', ')}. This page lists ${n} from a standard English dictionary, most common first, then groups them by second letter and last letter. ${ties.length > 1 ? `The highest Scrabble score in the list is ${top[0].s} points, shared by ${ties.join(', ')}` : `The highest Scrabble score in the list is ${top[0].w} at ${top[0].s} points`}.`, date: today,
     faq: [[`How many 4-letter words start with ${L}?`, `This page lists ${n} common ones. Full Scrabble dictionaries allow many more, but most of the extras are rare words you seldom see outside word games.`],
       [`What are the most common 4-letter words starting with ${L}?`, `The most common are ${list.slice(0, 6).join(', ')}.`],
       [`What 4-letter words start with ${L} and end in E?`, `From this list: ${E.E.slice(0, 12).join(', ')}.`],
-      [`What is the best 4-letter ${L} word for Scrabble?`, `By tile value, ${top[0].w} scores ${top[0].s} points, followed by ${top[1].w} with ${top[1].s} and ${top[2].w} with ${top[2].s}. Bonus squares can change which word is best on your turn.`]], ...img(`Letter tiles on a table, list of 4-letter words starting with ${L}`)}, body);
+      [`What is the best 4-letter ${L} word for Scrabble?`, ties.length > 1 ? `By tile value, ${ties.join(', ')} all score ${top[0].s} points. Bonus squares can change which word is best on your turn.` : `By tile value, ${top[0].w} scores ${top[0].s} points, followed by ${top[1].w} with ${top[1].s} and ${top[2].w} with ${top[2].s}. Bonus squares can change which word is best on your turn.`]], ...img(`Letter tiles on a table, list of 4-letter words starting with ${L}`)}, body);
 }
 for (const a of process.argv.slice(2)) { const [t, o] = a.split(':'); t === 'double' ? dbl(+o) : four(t, +o); }
