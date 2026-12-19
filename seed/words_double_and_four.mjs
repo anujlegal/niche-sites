@@ -7,7 +7,7 @@ const require = createRequire(import.meta.url);
 const WL = require('wordlist-english');
 const dict = new Set([...WL['english/10'], ...WL['english/20'], ...WL['english/35']]);
 const BLOCK = new Set(['pussy','horny','booby','sissy','kinky','bitch','butch','hussy','slutty','penis','semen','sperm','dildo','whore','tramp','crude','pubic','titty','booze','lynch','prick','spank','chink','booty','fatty','paddy','nappy','anal','anus','butt','butts','boob','boobs','arse','bras','boos',
-  'cock','crap','damn','gonna','wanna','gimme','lemme','dunno','asses']);
+  'cock','crap','rape','orgy','puss','damn','gonna','wanna','gimme','lemme','dunno','asses']);
 const RARE_BLOCK = new Set(['kike','john','jess','jill','jane','jock']);
 const pop = words.getMostPopular(1e7);
 const pick = (n, test) => [...new Set(pop.filter(w => w.length === n && /^[a-z]+$/.test(w) && dict.has(w) && !BLOCK.has(w) && test(w)))].map(w => w.toUpperCase());
