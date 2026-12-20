@@ -395,5 +395,7 @@ ${Object.entries(groups).map(([L, arr]) => `<div class="shead" id="l-${L}"><h2>$
 }
 
 const arg = process.argv[2];
-const slugs = arg === 'all' || !arg ? fs.readdirSync(path.join(__dirname, 'sites')) : [arg];
+// govguide.click is retired (301 redirects to legaldesire.com from a redirect-only deploy): never build it.
+if (arg === 'govguide') { console.error('govguide is retired: see sites/govguide/RETIRED.md. Not building.'); process.exit(1); }
+const slugs = (arg === 'all' || !arg ? fs.readdirSync(path.join(__dirname, 'sites')) : [arg]).filter((s) => s !== 'govguide');
 slugs.forEach(buildSite);

@@ -68,4 +68,4 @@ There is no single national Taco Bell price list. The table below is one officia
 
 From Taco Bell's own online menu across more than 8,000 locations (October 2026), a Crunchwrap Supreme costs $5.49 to $7.49, typically $6.69. A combo adds about $3.80.
 
-Related: [Chipotle menu prices](/chipotle-menu-prices/).
+Related: [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [Chipotle menu prices](/chipotle-menu-prices/) and [fast food deals this week](/fast-food-deals-this-week/).

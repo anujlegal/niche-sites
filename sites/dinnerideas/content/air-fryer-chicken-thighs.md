@@ -75,3 +75,7 @@ Bone-in thighs are hard to overcook and the air fryer turns the skin crisp witho
 - Leave space between pieces; overlapping thighs steam.
 - For boneless thighs, cook 12 to 14 minutes in total at the same temperature.
 - A squeeze of lemon or a spoon of hot honey at the end lifts the whole dish.
+
+## More air fryer chicken
+
+For a cheaper cut that is just as easy, try [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/), or glaze your thighs like our [honey garlic chicken](/honey-garlic-chicken/).

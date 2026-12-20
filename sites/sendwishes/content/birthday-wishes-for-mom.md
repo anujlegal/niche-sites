@@ -81,4 +81,6 @@ Pick a message below, tap **Copy**, and add one personal detail before you send 
 2. **Say what she means to you now.** Moms like to hear that the relationship is still growing.
 3. **End with a wish for her year.** Rest, travel, health or simply more time together.
 
+Writing more family cards? See [birthday wishes for daughter](/birthday-wishes-for-daughter/) and [birthday wishes for dad](/birthday-wishes-for-dad/).
+
 <script src="/copy.js" defer></script>

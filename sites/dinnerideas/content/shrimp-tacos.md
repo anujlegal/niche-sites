@@ -92,4 +92,4 @@ Bright, crunchy and on the table in 20 minutes. The shrimp cook in about 3 minut
 
 ## More easy dinners
 
-Love quick seafood? Try [air fryer salmon bites](/air-fryer-salmon-bites/) or [garlic butter salmon and green beans](/garlic-butter-salmon-and-green-beans/). For a Tex-Mex night with chicken, make [sheet pan chicken fajitas](/sheet-pan-chicken-fajitas/).
+Love quick seafood? Try [honey garlic shrimp](/honey-garlic-shrimp/), [air fryer salmon bites](/air-fryer-salmon-bites/) or [garlic butter salmon and green beans](/garlic-butter-salmon-and-green-beans/). For a Tex-Mex night with chicken, make [sheet pan chicken fajitas](/sheet-pan-chicken-fajitas/).

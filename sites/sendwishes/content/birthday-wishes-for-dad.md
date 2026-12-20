@@ -99,4 +99,4 @@ Dads rarely ask for much on their birthday, so a few honest words go a long way.
 - **Funny is fine,** but end with one warm line so he knows you mean it.
 - **Keep it short for texts** and save the longer message for the card.
 
-Writing for the rest of the family? See [birthday wishes for mom](/birthday-wishes-for-mom/), [birthday wishes for sister](/birthday-wishes-for-sister/) and [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/).
+Writing for the rest of the family? See [birthday wishes for daughter](/birthday-wishes-for-daughter/), [birthday wishes for mom](/birthday-wishes-for-mom/), [birthday wishes for sister](/birthday-wishes-for-sister/) and [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/).

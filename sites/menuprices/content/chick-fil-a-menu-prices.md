@@ -62,4 +62,4 @@ Served until 10:30 a.m. at most restaurants.
 
 For the exact price at your restaurant, start an order in the Chick-fil-A app.
 
-Related: [Popeyes menu prices](/popeyes-menu-prices/), [KFC bucket prices](/kfc-menu-prices/) and [Raising Cane's menu prices](/raising-canes-menu-prices/).
+Related: [Chick-fil-A vs Popeyes prices](/chick-fil-a-vs-popeyes-prices/), [Popeyes menu prices](/popeyes-menu-prices/), [KFC bucket prices](/kfc-menu-prices/) and [Raising Cane's menu prices](/raising-canes-menu-prices/).

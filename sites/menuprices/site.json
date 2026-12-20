@@ -12,6 +12,10 @@
       "href": "/restaurants/"
     },
     {
+      "label": "Deals",
+      "href": "/category/deals-and-comparisons/"
+    },
+    {
       "label": "Burgers",
       "href": "/category/burger-chains/"
     },

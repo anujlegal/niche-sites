@@ -67,4 +67,4 @@ A meal adds fries and a drink.
 - **$5 Duo:** two items from a list that includes the Whopper Jr., about $5 to $6 depending on the store.
 - **Skip the large:** going from a medium to a large meal adds about 70 cents at a typical store.
 
-Related: [McDonald's menu prices](/mcdonalds-menu-prices/) and [Wendy's menu prices](/wendys-menu-prices/).
+Related: [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [McDonald's menu prices](/mcdonalds-menu-prices/) and [Wendy's menu prices](/wendys-menu-prices/).

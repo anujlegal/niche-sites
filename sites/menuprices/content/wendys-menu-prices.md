@@ -60,4 +60,4 @@ Wendy's prices differ by store. The prices below come from Wendy's own online or
 - **$7.99 Dave's Single Combo:** a Dave's Single, small Hot & Crispy fries and a small drink, for a limited time from October 19, 2026.
 - **Biggie Deals:** Wendy's value bundles start at $4. Prices may be higher in Alaska, California, Hawaii and on delivery apps.
 
-Related: [Burger King menu prices](/burger-king-menu-prices/) and [McDonald's menu prices](/mcdonalds-menu-prices/).
+Related: [fast food deals this week](/fast-food-deals-this-week/) (including the new $9.99 Dave's Double Combo), [Burger King menu prices](/burger-king-menu-prices/) and [McDonald's menu prices](/mcdonalds-menu-prices/).

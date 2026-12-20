@@ -77,4 +77,4 @@ Each store sets its own price, even on the Under $3 menu, and McValue deals do n
 2. Open the app once a week for the rotating deal.
 3. Skip delivery apps. Their menu prices are higher than at the counter, and McValue deals are excluded.
 
-Related: [Burger King menu prices](/burger-king-menu-prices/), [Wendy's menu prices](/wendys-menu-prices/) and [In-N-Out menu prices](/in-n-out-menu-prices/).
+Related: [fast food deals this week](/fast-food-deals-this-week/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [Burger King menu prices](/burger-king-menu-prices/) and [Wendy's menu prices](/wendys-menu-prices/).

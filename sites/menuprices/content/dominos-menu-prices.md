@@ -61,4 +61,4 @@ Domino's stores set their own prices. These come from Domino's per-store menu sy
 
 Coupons change often and each has its own conditions, so check your store's coupon page before ordering.
 
-Related: [Pizza Hut menu prices](/pizza-hut-menu-prices/).
+Related: [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/), [Pizza Hut menu prices](/pizza-hut-menu-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
