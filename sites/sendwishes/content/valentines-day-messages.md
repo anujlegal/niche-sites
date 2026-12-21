@@ -101,4 +101,4 @@ You don't need to be a poet. Choose a line that sounds like something you would 
 3. **Say what they bring to your life** in one plain sentence.
 4. **Stop there.** Two honest lines beat a page of borrowed poetry.
 
-For more ideas, see [Valentine's Day messages for husband](/valentines-day-messages-for-husband/), [anniversary wishes for wife](/anniversary-wishes-for-wife/), [birthday wishes for husband](/birthday-wishes-for-husband/) and [good morning messages](/good-morning-messages/).
+For more ideas, see [Valentine's Day messages for husband](/valentines-day-messages-for-husband/), [Valentine's Day messages for wife](/valentines-day-messages-for-wife/), [anniversary wishes for wife](/anniversary-wishes-for-wife/), [birthday wishes for husband](/birthday-wishes-for-husband/) and [good morning messages](/good-morning-messages/).

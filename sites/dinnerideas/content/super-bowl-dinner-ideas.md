@@ -89,6 +89,7 @@ Feeding more than 6? Make two pans and bake them one after the other, so the sec
 | [Baked ziti](/baked-ziti/) | One dish feeds 8 | Yes, assemble the day before |
 | [Shrimp tacos](/shrimp-tacos/) | Fast to cook, guests build their own | Prep toppings ahead |
 | [Sheet pan chicken fajitas](/sheet-pan-chicken-fajitas/) | One pan, warm tortillas on the side | Slice everything ahead |
+| [Air fryer chicken wings](/air-fryer-chicken-wings/) | Crispy wings without a deep fryer | Cook in batches |
 | [Air fryer chicken thighs](/air-fryer-chicken-thighs/) | A lighter alternative to wings | Cook in batches |
 
 ## How much food do I need for a Super Bowl party?

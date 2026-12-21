@@ -90,4 +90,4 @@ The new year is a good moment to tell your family what they mean to you. Pick a 
 3. **Make a plan.** A trip, a Sunday call, a family dinner you will actually organise.
 4. **Send it in time.** For relatives abroad, send before midnight in their time zone.
 
-Still sending Christmas messages? Try [Christmas wishes for family](/christmas-wishes-for-family/). For friends, see [New Year wishes for friends](/new-year-wishes-for-friends/), or browse all our [New Year wishes](/new-year-wishes/).
+Still sending Christmas messages? Try [Christmas wishes for family](/christmas-wishes-for-family/). For friends, see [New Year wishes for friends](/new-year-wishes-for-friends/), or browse all our [New Year wishes](/new-year-wishes/). Celebrating in February too? See [Lunar New Year wishes](/lunar-new-year-wishes/) for 2027.

@@ -55,4 +55,6 @@ Copy one of these for your midnight text, then add a memory from 2026 you are gl
 
 
 
+More New Year messages: [New Year wishes for family](/new-year-wishes-for-family/), [New Year wishes for coworkers](/new-year-wishes-for-coworkers/) and, for February 6, 2027, [Lunar New Year wishes](/lunar-new-year-wishes/).
+
 <script src="/copy.js" defer></script>

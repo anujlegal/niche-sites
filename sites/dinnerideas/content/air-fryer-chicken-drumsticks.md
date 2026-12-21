@@ -101,4 +101,4 @@ Air fryers vary, so check the first batch with a thermometer and adjust next tim
 
 Rice, coleslaw, corn on the cob or roasted potatoes all work. For a 30-minute meal, cook a pot of rice while the chicken is in the air fryer and toss a bag of salad.
 
-More air fryer chicken: [air fryer chicken thighs](/air-fryer-chicken-thighs/) and [air fryer chicken breast](/air-fryer-chicken-breast/). Love the glaze? Try our [honey garlic chicken](/honey-garlic-chicken/).
+More air fryer chicken: [air fryer chicken wings](/air-fryer-chicken-wings/), [air fryer chicken tenders](/air-fryer-chicken-tenders/), [air fryer chicken thighs](/air-fryer-chicken-thighs/) and [air fryer chicken breast](/air-fryer-chicken-breast/). Love the glaze? Try our [honey garlic chicken](/honey-garlic-chicken/).

@@ -3,12 +3,13 @@ image: "/images/air-fryer-chicken-breast.webp"
 imageAlt: "Juicy air fryer chicken breast sliced on a board with lemon wedges"
 imageW: 1200
 imageH: 675
-title: Juicy Air Fryer Chicken Breast in 20 Minutes
+title: 'Air Fryer Chicken Breast: Juicy in 20 Minutes at 380°F'
 listTitle: Air fryer chicken breast
-description: Juicy air fryer chicken breast with a garlic and paprika rub, cooked in about 20 minutes. Includes timings by size, the safe temperature and storage tips.
+description: 'How long to cook chicken breast in the air fryer: 16 to 20 minutes at 380°F (190°C), with a time chart by size, frozen breast times and tips to keep it juicy.'
 category: Air fryer
 type: recipe
 date: '2026-12-04'
+updated: '2026-12-22'
 answer: Brush boneless chicken breasts with oil, season with salt, garlic powder,
   paprika and pepper, and air fry at 190°C (380°F) for 16 to 20 minutes, turning
   halfway, until the thickest part reaches 74°C (165°F). Rest for 5 minutes before
@@ -54,6 +55,10 @@ faq:
 - q: How do I store and reheat leftover chicken breast?
   a: Refrigerate within 2 hours and eat within 3 to 4 days. Reheat slices in the air
     fryer at 180°C (350°F) for 3 to 4 minutes, or eat cold in salads and wraps.
+- q: Do I need to flip chicken breast in the air fryer?
+  a: Yes, turn it once halfway through. The side touching the basket browns less, and turning gives an even colour and lets you check the temperature at the same time.
+- q: Should I preheat the air fryer for chicken breast?
+  a: A 3-minute preheat helps the outside brown before the middle overcooks. If you skip it, add 1 to 2 minutes and go by the 74°C (165°F) reading.
 - q: Can I cook frozen chicken breast in the air fryer?
   a: Yes, but it takes roughly half as long again and the outside can dry out before
     the middle is cooked. Thawing in the fridge overnight gives a juicier result.
@@ -96,4 +101,4 @@ Air fryers vary, so these are guides. The chicken is safe when the thickest part
 
 - **Seasoning:** swap the spice mix for 2 tsp Cajun seasoning, or lemon pepper and dried thyme.
 - **Serve with:** rice and a quick salad, or toss sliced chicken through pasta.
-- For crisp skin and juicier meat with less attention, try [air fryer chicken thighs](/air-fryer-chicken-thighs/). For a fish night, make [air fryer salmon bites](/air-fryer-salmon-bites/). On a budget? [Air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/) cost less and are hard to overcook.
+- For crisp skin and juicier meat with less attention, try [air fryer chicken thighs](/air-fryer-chicken-thighs/). For a fish night, make [air fryer salmon bites](/air-fryer-salmon-bites/). On a budget? [Air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/) cost less and are hard to overcook. Want a crunchy coating? Cut the breasts into strips and make [air fryer chicken tenders](/air-fryer-chicken-tenders/), or serve it with the sauce from [honey garlic chicken](/honey-garlic-chicken/).

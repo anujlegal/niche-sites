@@ -77,4 +77,4 @@ Other offers reported for the season:
 - Join DQ Rewards in the app. Most 2026 deals, including the Blizzard upgrade, were for members.
 - Order the Meal Deal instead of building a combo yourself.
 - In Texas, use the DQ Texas app, since its deals differ.
-- Compare other burger values: [Sonic menu prices](/sonic-menu-prices/), [Wendy's menu prices](/wendys-menu-prices/) and [Burger King menu prices](/burger-king-menu-prices/).
+- Compare other burger values: [Sonic menu prices](/sonic-menu-prices/), [Culver's menu prices](/culvers-menu-prices/) (frozen custard and ButterBurgers), [Wendy's menu prices](/wendys-menu-prices/) and [Burger King menu prices](/burger-king-menu-prices/).
