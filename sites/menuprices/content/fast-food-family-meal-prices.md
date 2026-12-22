@@ -98,3 +98,5 @@ Skipping the sides saves a lot. Church's 8 pieces were $14.99 alone against $22.
 3. Ask about price at your store. Franchisees set their own prices, so a $20 deal can cost more in some cities.
 
 More ways to save: [fast food deals this week](/fast-food-deals-this-week/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [KFC bucket prices](/kfc-menu-prices/), [Popeyes menu prices](/popeyes-menu-prices/), [Church's Texas Chicken menu prices](/churchs-texas-chicken-menu-prices/), [Bojangles menu prices](/bojangles-menu-prices/) and [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/).
+
+Head to head: [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/) and [Taco Bell vs Chipotle prices](/taco-bell-vs-chipotle-prices/).

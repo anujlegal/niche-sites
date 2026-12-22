@@ -108,3 +108,5 @@ Turkey meatballs are lighter than beef ones but can turn dry and crumbly. Soakin
 Roll the meatballs and keep them covered in the fridge for up to a day before baking. Cooked meatballs keep in the fridge for 3 to 4 days. Reheat them in sauce on the stove until they reach 165°F (74°C).
 
 Want more weeknight ideas? Try [baked ziti](/baked-ziti/), [chicken alfredo](/chicken-alfredo/) or [honey garlic chicken](/honey-garlic-chicken/).
+
+Prefer beef? Make [air fryer meatballs](/air-fryer-meatballs/) in about 25 minutes.

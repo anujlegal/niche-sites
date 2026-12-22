@@ -94,3 +94,5 @@ The weekday bucket meals are for in-store and app orders, not DoorDash or Uber E
 - **Drumstick & Thigh Bucket:** $11 for 8 pieces of dark meat.
 
 Related: [fast food family meal prices](/fast-food-family-meal-prices/) (KFC vs Popeyes, Church's and Bojangles), [fast food deals this week](/fast-food-deals-this-week/), [Popeyes menu prices](/popeyes-menu-prices/), [Church's Texas Chicken menu prices](/churchs-texas-chicken-menu-prices/) and [Chick-fil-A menu prices](/chick-fil-a-menu-prices/).
+
+Which chicken chain is cheaper? See [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/).

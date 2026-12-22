@@ -96,3 +96,5 @@ Whether she's turning five or thirty-five, your daughter will keep the words you
 - For a milestone birthday (16, 18, 21, 30), say the number and what it means to you.
 
 More family birthday wishes: [birthday wishes for mom](/birthday-wishes-for-mom/), [birthday wishes for sister](/birthday-wishes-for-sister/), [birthday wishes for dad](/birthday-wishes-for-dad/) and [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/).
+
+Writing for your son too? See [birthday wishes for son](/birthday-wishes-for-son/).

@@ -159,3 +159,5 @@ Which chain is cheaper? See [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut
 3. Check the price at your restaurant. Franchisees set their own prices, so a $5 deal can cost more in some cities.
 
 Looking for the cheapest everyday options instead of short-term deals? See [cheapest fast food value menus](/cheapest-fast-food-value-menus/) and [McDonald's menu prices](/mcdonalds-menu-prices/).
+
+Price comparisons: [KFC vs Popeyes](/kfc-vs-popeyes-prices/), [Wendy's vs McDonald's](/wendys-vs-mcdonalds-prices/), [Burger King vs McDonald's](/burger-king-vs-mcdonalds-prices/) and [Taco Bell vs Chipotle](/taco-bell-vs-chipotle-prices/).

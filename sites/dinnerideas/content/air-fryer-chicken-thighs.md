@@ -3,13 +3,13 @@ image: "/images/air-fryer-chicken-thighs.webp"
 imageAlt: "Crispy air fryer chicken thighs on a plate with lemon and parsley"
 imageW: 1200
 imageH: 896
-title: Crispy Air Fryer Chicken Thighs
+title: "Air Fryer Chicken Thighs: Crispy Skin in 25 Minutes"
 listTitle: Air fryer chicken thighs
-description: Juicy bone-in chicken thighs with crisp skin, cooked in the air fryer
-  in about 25 minutes with a simple garlic and paprika rub.
+description: "Air fryer chicken thighs with crispy skin in about 25 minutes at 380°F (190°C): bone-in, boneless and frozen times, a garlic paprika rub and storage tips."
 category: Air fryer
 type: recipe
 date: '2026-12-01'
+updated: '2026-12-23'
 featured: true
 order: 3
 answer: Pat bone-in, skin-on chicken thighs dry, rub with oil, salt, garlic powder
@@ -46,6 +46,21 @@ faq:
 - q: Why is my chicken skin not crispy?
   a: Usually the skin was wet or the basket was crowded. Dry the chicken well and
     cook in batches.
+- q: How long do boneless chicken thighs take in the air fryer?
+  a: About 12 to 14 minutes at 380°F (190°C), turning once, until they reach 165°F
+    (74°C). They cook faster than bone-in thighs, so start checking at 12 minutes.
+- q: Can I air fry frozen chicken thighs?
+  a: Yes, but it takes longer and the skin is less crisp. Cook at 360°F (180°C) for
+    about 15 minutes, pat dry and season, then cook at 380°F (190°C) until the meat
+    reaches 165°F (74°C) next to the bone, usually another 12 to 18 minutes.
+- q: How do I store and reheat leftover chicken thighs?
+  a: Refrigerate within 2 hours and eat within 3 to 4 days. Reheat in the air fryer
+    at 375°F (190°C) for 5 to 7 minutes so the skin crisps again.
+sources:
+- title: "FoodSafety.gov: Safe minimum internal temperatures chart (checked Dec 2026)"
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+- title: "USDA FSIS: Leftovers and food safety (checked Dec 2026)"
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
 ---
 
 Bone-in thighs are hard to overcook and the air fryer turns the skin crisp without a pan of hot oil.
@@ -76,6 +91,16 @@ Bone-in thighs are hard to overcook and the air fryer turns the skin crisp witho
 - For boneless thighs, cook 12 to 14 minutes in total at the same temperature.
 - A squeeze of lemon or a spoon of hot honey at the end lifts the whole dish.
 
+## Air fryer chicken thigh times
+
+| Thighs | Temperature | Time |
+| --- | --- | --- |
+| Bone-in, skin-on | 380°F (190°C) | 22 to 25 minutes, turning once |
+| Boneless, skinless | 380°F (190°C) | 12 to 14 minutes, turning once |
+| Frozen bone-in | 360°F (180°C), then 380°F (190°C) | about 15 minutes, then 12 to 18 minutes |
+
+Chicken is safe at 165°F (74°C), per FoodSafety.gov. Thighs are tender even a little past that, so they forgive a few extra minutes.
+
 ## More air fryer chicken
 
-For a cheaper cut that is just as easy, try [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/), or glaze your thighs like our [honey garlic chicken](/honey-garlic-chicken/).
+For a cheaper cut that is just as easy, try [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/), or glaze your thighs like our [honey garlic chicken](/honey-garlic-chicken/). For leaner meat see [air fryer chicken breast](/air-fryer-chicken-breast/), and for game night [air fryer chicken wings](/air-fryer-chicken-wings/). Want something other than chicken? Try [air fryer meatballs](/air-fryer-meatballs/).

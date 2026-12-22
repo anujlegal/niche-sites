@@ -93,3 +93,5 @@ Valentine's Day 2027 is on Sunday, February 14. These messages are written to be
 - Write it by hand. A short handwritten card means more than a long printed one.
 
 More Valentine's ideas: [Valentine's Day messages](/valentines-day-messages/) for everyone, [Valentine's Day messages for husband](/valentines-day-messages-for-husband/), [anniversary wishes for wife](/anniversary-wishes-for-wife/) and [Christmas wishes for wife](/christmas-wishes-for-wife/).
+
+More Valentine's lines: [Valentine's Day messages for boyfriend](/valentines-day-messages-for-boyfriend/).

@@ -93,3 +93,5 @@ Five pantry ingredients turn plain chicken thighs into a sticky, sweet and savou
 Try [crispy air fryer chicken thighs](/air-fryer-chicken-thighs/), [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/) with the same honey garlic glaze, [juicy air fryer chicken breast](/air-fryer-chicken-breast/) or [sheet pan chicken fajitas](/sheet-pan-chicken-fajitas/).
 
 Prefer seafood? The same sauce makes a 20-minute [honey garlic shrimp](/honey-garlic-shrimp/). For a side, try [chicken fried rice](/chicken-fried-rice/).
+
+Same glaze, faster dinner: try [honey garlic salmon](/honey-garlic-salmon/).

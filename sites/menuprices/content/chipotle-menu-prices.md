@@ -68,3 +68,5 @@ The price is the same whichever you choose.
 Delivery costs more: in Los Angeles a chicken burrito was $10.50 for pickup and $13.65 on delivery.
 
 Related: [Taco Bell menu prices](/taco-bell-menu-prices/).
+
+Compare Chipotle with Taco Bell in [Taco Bell vs Chipotle prices](/taco-bell-vs-chipotle-prices/).

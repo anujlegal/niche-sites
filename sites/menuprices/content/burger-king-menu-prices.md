@@ -68,3 +68,5 @@ A meal adds fries and a drink.
 - **Skip the large:** going from a medium to a large meal adds about 70 cents at a typical store.
 
 Related: [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [McDonald's menu prices](/mcdonalds-menu-prices/) and [Wendy's menu prices](/wendys-menu-prices/).
+
+Whopper or Big Mac? See [Burger King vs McDonald's prices](/burger-king-vs-mcdonalds-prices/).

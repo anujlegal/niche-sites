@@ -91,3 +91,5 @@ Sticky, savoury salmon with a sauce you can make from pantry staples. Start the 
 ## More easy dinners
 
 More fish dinners: [air fryer salmon bites](/air-fryer-salmon-bites/), [garlic butter salmon and green beans](/garlic-butter-salmon-and-green-beans/) and quick [shrimp tacos](/shrimp-tacos/). Want a beef version of the same flavours? Make [beef stir fry](/beef-stir-fry/).
+
+Another sticky salmon dinner: [honey garlic salmon](/honey-garlic-salmon/).
