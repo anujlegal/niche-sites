@@ -14,7 +14,7 @@ faq:
   - q: "What is on the Sonic $1.99 Menu?"
     a: "When it launched in June 2026 it had the Jr Bacon Cheeseburger, Vanilla Soft Serve Cup, Cheesy Baja Crispy Tender Wrap and Small Root Beer Float, each $1.99. Sonic says the menu refreshes, so check the app for the current lineup."
   - q: "Does Sonic still have Happy Hour?"
-    a: "Sonic has long offered half-price drinks and slushes from 2 to 4 p.m. at most locations, but we could not find a 2026 official statement of the terms. Check the Sonic app for your drive-in."
+    a: "Yes. Sonic's latest official terms (August 2025) give half-price SONIC drinks and slushes ordered on the lot from 2 to 4 PM, or any time as an app reward, with exclusions such as Mini sizes, coffee and combos. See our Sonic Happy Hour page for the full rules."
   - q: "How much is the Santa Slush Float?"
     a: "It was $2.99 at one Los Angeles Sonic in October 2026, according to Brand Eating. Sonic's press release did not give a national price."
 sources:
@@ -28,9 +28,12 @@ sources:
     url: "https://www.sonicdrivein.com/"
   - title: "Living On The Cheap: 99-cent corn dogs at Sonic (Dec 2026)"
     url: "https://livingonthecheap.com/special-corn-dog-sonic-drive-in/"
+  - title: "Inspire Brands: Snacky Hour and half-price drinks 2 to 4 PM terms (Aug 4, 2025)"
+    url: "https://stories.inspirebrands.com/snacky-hour-starts-now-sonic-serves-up-1-afternoon-cravings/"
   - title: "Inspire Brands Stories: Sonic Happy Hour (Jul 2019)"
     url: "https://stories.inspirebrands.com/sonic-drive-in-brings-the-fire-with-new-lineup-of-mocktail-slushes/"
 date: 2026-12-05
+updated: 2026-12-24
 ---
 
 Sonic Drive-In is the car-hop burger chain known for slushes, tots and a huge drinks menu. Sonic does not post a full national price list, so here are the prices it has announced in 2026, plus dated local prices where they exist.
@@ -76,10 +79,12 @@ Expect different prices outside Los Angeles.
 
 - **$1.49 Mozz Sticks:** advertised on sonicdrivein.com in December 2026, with the discount applied automatically at checkout.
 - **99-cent corn dogs on December 10 and December 22, 2026:** reported by Living On The Cheap at participating locations, with no limit. The usual price it gives is $3.19.
-- **Happy Hour:** Sonic has traditionally offered half-price drinks and slushes from 2 to 4 p.m. at most locations. We could not find 2026 terms from Sonic, so confirm in the app.
+- **Happy Hour:** half-price SONIC drinks and slushes on the lot from 2 to 4 PM, under Sonic's August 2025 terms. Full rules and prices: [Sonic Happy Hour](/sonic-happy-hour/).
 
 ## How to save money at Sonic
 
 - Order the $7 Big Deal Meal rather than building a combo yourself.
 - Use the Sonic app for rewards offers, which Sonic runs most months.
 - For other burger values compare [Whataburger menu prices](/whataburger-menu-prices/), [Wendy's menu prices](/wendys-menu-prices/) and [McDonald's menu prices](/mcdonalds-menu-prices/).
+
+Half-price drinks every afternoon: read the full [Sonic Happy Hour rules and prices](/sonic-happy-hour/).

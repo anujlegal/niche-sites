@@ -67,4 +67,6 @@ Choose a message and make it yours: add the place you met, a trip you took or a 
 
 
 
+More love messages: [anniversary wishes for husband](/anniversary-wishes-for-husband/) and [Valentine's Day messages for wife](/valentines-day-messages-for-wife/).
+
 <script src="/copy.js" defer></script>

@@ -96,3 +96,5 @@ Valentine's Day 2027 falls on Sunday, February 14. Pick a message below, copy it
 - **Finish with the future.** A plan, a trip or simply more time together.
 
 More Valentine's ideas: [Valentine's Day messages](/valentines-day-messages/), [Valentine's Day messages for husband](/valentines-day-messages-for-husband/), [Galentine's Day messages for friends](/galentines-day-messages/) and, for dinner plans, [Valentine's Day dinner ideas](https://dinnerideas.click/valentines-day-dinner-ideas/).
+
+Writing for her instead? See [Valentine's Day messages for girlfriend](/valentines-day-messages-for-girlfriend/).

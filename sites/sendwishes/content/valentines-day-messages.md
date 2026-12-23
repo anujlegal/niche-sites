@@ -104,3 +104,5 @@ You don't need to be a poet. Choose a line that sounds like something you would 
 For more ideas, see [Valentine's Day messages for husband](/valentines-day-messages-for-husband/), [Valentine's Day messages for wife](/valentines-day-messages-for-wife/), [anniversary wishes for wife](/anniversary-wishes-for-wife/), [birthday wishes for husband](/birthday-wishes-for-husband/) and [good morning messages](/good-morning-messages/).
 
 Writing for your boyfriend? See [Valentine's Day messages for boyfriend](/valentines-day-messages-for-boyfriend/).
+
+Writing for your girlfriend? See [Valentine's Day messages for girlfriend](/valentines-day-messages-for-girlfriend/).

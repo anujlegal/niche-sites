@@ -100,3 +100,5 @@ Homemade tenders beat the frozen kind and take about the same time. A panko and 
 ## What to serve with chicken tenders
 
 Fries or potato wedges (cook them first and keep them warm), corn on the cob, coleslaw or a simple green salad. For a full air fryer dinner, see [air fryer chicken breast](/air-fryer-chicken-breast/) for the plain version, or try [air fryer chicken wings](/air-fryer-chicken-wings/) and [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/) for game night.
+
+Same crispy coating, Italian style: [air fryer chicken parmesan](/air-fryer-chicken-parmesan/).

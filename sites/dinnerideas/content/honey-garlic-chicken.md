@@ -95,3 +95,5 @@ Try [crispy air fryer chicken thighs](/air-fryer-chicken-thighs/), [air fryer ch
 Prefer seafood? The same sauce makes a 20-minute [honey garlic shrimp](/honey-garlic-shrimp/). For a side, try [chicken fried rice](/chicken-fried-rice/).
 
 Same glaze, faster dinner: try [honey garlic salmon](/honey-garlic-salmon/).
+
+Prefer savoury? Try [garlic butter chicken bites](/garlic-butter-chicken-bites/), ready in 20 minutes.

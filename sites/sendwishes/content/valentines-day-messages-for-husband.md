@@ -93,3 +93,5 @@ Valentine's Day 2027 falls on Sunday, February 14. Whether you've been married o
 - Keep a card to four or five lines. Short and honest beats long and generic.
 
 Writing more cards this season? See our [Valentine's Day messages](/valentines-day-messages/) for everyone, [Valentine's Day messages for wife](/valentines-day-messages-for-wife/), [Galentine's Day messages for friends](/galentines-day-messages/), [anniversary wishes for wife](/anniversary-wishes-for-wife/) and [birthday wishes for husband](/birthday-wishes-for-husband/).
+
+Celebrating your wedding day too? See [anniversary wishes for husband](/anniversary-wishes-for-husband/).

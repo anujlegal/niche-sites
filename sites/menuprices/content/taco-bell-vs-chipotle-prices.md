@@ -86,3 +86,5 @@ Taco Bell and Chipotle both sell burritos and tacos, but they sit at opposite en
 Taco Bell, for almost any order. At the Kansas City store a Crunchy Taco, a Bean Burrito and a large drink came to $8.37, less than one Chipotle chicken burrito in any of the four cities. Chipotle makes sense when you want one large, fresh meal with your choice of fillings, or a bowl you can split. To spend less at Chipotle, pick chicken or sofritas and skip paid extras like guacamole.
 
 Full menus: [Taco Bell menu prices](/taco-bell-menu-prices/) and [Chipotle menu prices](/chipotle-menu-prices/). See also [Del Taco menu prices](/del-taco-menu-prices/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/) and this week's [fast food deals](/fast-food-deals-this-week/).
+
+For the cheapest Taco Bell meal with a drink, see [Taco Bell Luxe Box prices](/taco-bell-luxe-box-prices/).

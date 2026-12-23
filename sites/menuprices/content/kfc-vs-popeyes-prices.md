@@ -84,3 +84,5 @@ Popeyes gives you 10 pieces of chicken against KFC's 8 tenders. KFC gives you tw
 Popeyes is cheaper for most single meals and for tenders. KFC is the pick for a cheap snack (the $3.49 Go Bucket), for dark meat (the $11 bucket) and for a family that wants two sides with its $20 deal. Open both apps before you order: deals change often and many are app or in-store only.
 
 Full menus: [KFC menu prices](/kfc-menu-prices/) and [Popeyes menu prices](/popeyes-menu-prices/). Compare more chicken chains in [fast food family meal prices](/fast-food-family-meal-prices/), [Chick-fil-A vs Popeyes prices](/chick-fil-a-vs-popeyes-prices/) and this week's [fast food deals](/fast-food-deals-this-week/).
+
+On a weekday, KFC's [$10 Bucket of the Day](/kfc-bucket-of-the-day/) can beat both chains' regular tender prices.

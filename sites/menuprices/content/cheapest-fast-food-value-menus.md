@@ -103,3 +103,5 @@ These pizza deals were reported by Brand Eating in December 2026. For full menus
 3. Look at this week's short-term offers too: our [fast food deals this week](/fast-food-deals-this-week/) page is updated weekly.
 
 Full menus: [McDonald's menu prices](/mcdonalds-menu-prices/), [Taco Bell menu prices](/taco-bell-menu-prices/) and [Burger King menu prices](/burger-king-menu-prices/).
+
+Cheap drinks: [Sonic Happy Hour](/sonic-happy-hour/) halves drink and slush prices from 2 to 4 PM. Cheap meals with a drink: [Taco Bell Luxe Box prices](/taco-bell-luxe-box-prices/).

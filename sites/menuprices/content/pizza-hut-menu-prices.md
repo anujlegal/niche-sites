@@ -92,3 +92,5 @@ Pizza Hut also runs a $7 Deal Lover's menu in the app and for carryout. Taxes, f
 At menu price the two are close. With deals, Domino's $7.99 carryout pizza is usually cheaper for one large pizza, while Pizza Hut's Big Dinner Box adds wings for the same $19.99 starting price as Domino's Perfect Combo. Full comparison: [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/).
 
 Related: [Domino's menu prices](/dominos-menu-prices/), [Papa John's menu prices](/papa-johns-menu-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
+
+Every current offer, including the $7 Deal Lover's Menu, is on our [Pizza Hut deals](/pizza-hut-deals/) page.

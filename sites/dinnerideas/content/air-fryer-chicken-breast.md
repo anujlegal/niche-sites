@@ -102,3 +102,5 @@ Air fryers vary, so these are guides. The chicken is safe when the thickest part
 - **Seasoning:** swap the spice mix for 2 tsp Cajun seasoning, or lemon pepper and dried thyme.
 - **Serve with:** rice and a quick salad, or toss sliced chicken through pasta.
 - For crisp skin and juicier meat with less attention, try [air fryer chicken thighs](/air-fryer-chicken-thighs/). For a fish night, make [air fryer salmon bites](/air-fryer-salmon-bites/). On a budget? [Air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/) cost less and are hard to overcook. Want a crunchy coating? Cut the breasts into strips and make [air fryer chicken tenders](/air-fryer-chicken-tenders/), or serve it with the sauce from [honey garlic chicken](/honey-garlic-chicken/).
+
+For a crispy, cheesy version, make [air fryer chicken parmesan](/air-fryer-chicken-parmesan/), or cut the breast into [garlic butter chicken bites](/garlic-butter-chicken-bites/).

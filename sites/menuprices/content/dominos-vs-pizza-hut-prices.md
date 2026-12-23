@@ -74,3 +74,5 @@ Pizza Hut also launched a Throwback Value Menu on July 14, 2026 for a limited ti
 - **Lunch for one:** Pizza Hut's $3 Tuesday Personal Pan Pizza or $4.99 Melt on Mondays.
 
 Full menus: [Domino's menu prices](/dominos-menu-prices/) and [Pizza Hut menu prices](/pizza-hut-menu-prices/). Also see [Papa John's](/papa-johns-menu-prices/), [Little Caesars](/little-caesars-menu-prices/) and this week's [fast food deals](/fast-food-deals-this-week/).
+
+Pizza Hut's current boxes and $7 menu are on [Pizza Hut deals today](/pizza-hut-deals/).
