@@ -72,3 +72,5 @@ Usually, yes. Popeyes sandwiches start about 80 cents lower than Chick-fil-A's, 
 Related: [KFC bucket prices](/kfc-menu-prices/), [Bojangles menu prices](/bojangles-menu-prices/), [fast food family meal prices](/fast-food-family-meal-prices/), [Chick-fil-A menu prices](/chick-fil-a-menu-prices/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/) and [fast food deals this week](/fast-food-deals-this-week/).
 
 Compare Popeyes with KFC in [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/).
+
+Want Nashville-style heat instead? See [Dave's Hot Chicken menu prices](/daves-hot-chicken-menu-prices/).

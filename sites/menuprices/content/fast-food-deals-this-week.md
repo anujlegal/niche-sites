@@ -178,3 +178,5 @@ Every Pizza Hut offer is on [Pizza Hut deals today](/pizza-hut-deals/). Which ch
 Looking for the cheapest everyday options instead of short-term deals? See [cheapest fast food value menus](/cheapest-fast-food-value-menus/) and [McDonald's menu prices](/mcdonalds-menu-prices/).
 
 Price comparisons: [KFC vs Popeyes](/kfc-vs-popeyes-prices/), [Wendy's vs McDonald's](/wendys-vs-mcdonalds-prices/), [Burger King vs McDonald's](/burger-king-vs-mcdonalds-prices/) and [Taco Bell vs Chipotle](/taco-bell-vs-chipotle-prices/).
+
+Pizza deals in full: [Domino's deals](/dominos-deals/) and [Pizza Hut deals](/pizza-hut-deals/). Racing for breakfast? Check [McDonald's breakfast hours](/mcdonalds-breakfast-hours/).

@@ -3,9 +3,9 @@ image: /images/air-fryer-pork-chops.webp
 imageAlt: 'Air fryer pork chops: a thick chop with a browned paprika crust beside green beans and a lemon wedge'
 imageW: 1200
 imageH: 675
-title: 'Air Fryer Pork Chops: Juicy in 12 Minutes, No Breading'
+title: 'Air Fryer Pork Chops: Juicy in 12 Minutes at 400°F (No Breading)'
 listTitle: Air fryer pork chops
-description: 'Air fryer pork chops that stay juicy: 1-inch boneless chops at 400°F for 10 to 12 minutes, with a time chart by thickness and the safe temperature.'
+description: 'Juicy air fryer pork chops with no breading: 1-inch boneless chops at 400°F for 10 to 12 minutes, a time chart by thickness, glaze ideas and the safe temp.'
 category: Air fryer
 type: recipe
 date: '2026-12-18'
@@ -43,6 +43,10 @@ faq:
   a: They were probably thin or left in too long. Buy 1-inch chops and start checking the temperature 2 minutes before the time is up.
 - q: Can I bread them instead?
   a: Yes. Dip the chops in flour, beaten egg and panko, spray them with oil, and cook at 375°F (190°C) for 12 to 14 minutes, turning once.
+- q: Can I glaze air fryer pork chops?
+  a: Yes, but add sticky glazes like honey garlic only at the end, after the chops reach 145°F (63°C), or the sugar burns in the air fryer. Our honey garlic pork chops recipe has a 2-minute glaze you can spoon over.
+- q: Why are my air fryer pork chops dry?
+  a: Usually they were thin or cooked past 145°F. Choose chops about 1 inch thick, start checking 2 minutes early and rest them for 3 minutes before cutting.
 sources:
 - title: 'FoodSafety.gov: Cook to a safe minimum internal temperature (checked Dec 2026)'
   url: https://www.foodsafety.gov/print/pdf/node/10
@@ -50,6 +54,7 @@ sources:
   url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
 - title: 'USDA FSIS: Keep Food Safe, food safety basics (checked Dec 2026)'
   url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe
+updated: '2026-12-25'
 ---
 
 Pork chops go from juicy to dry in a couple of minutes, so the thermometer matters more than the recipe. The sweet paprika rub gives you a brown crust without any breading.
@@ -109,4 +114,6 @@ Refrigerate leftovers within 2 hours and eat them within 3 to 4 days. Reheat in 
 
 ## More air fryer dinners
 
-Try [air fryer chicken breast](/air-fryer-chicken-breast/), [air fryer chicken thighs](/air-fryer-chicken-thighs/) or [air fryer salmon bites](/air-fryer-salmon-bites/).
+Want a sticky glaze? Make [honey garlic pork chops](/honey-garlic-pork-chops/), ready in 25 minutes.
+
+Try [air fryer chicken breast](/air-fryer-chicken-breast/), [air fryer frozen chicken breast](/air-fryer-frozen-chicken-breast/), [air fryer meatballs](/air-fryer-meatballs/), [air fryer chicken thighs](/air-fryer-chicken-thighs/) or [air fryer salmon bites](/air-fryer-salmon-bites/).

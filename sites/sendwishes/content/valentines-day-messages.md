@@ -3,9 +3,9 @@ image: /images/valentines-day-messages.webp
 imageAlt: 'Valentine''s Day messages: a blank cream card beside red roses and a pink envelope with a red wax seal'
 imageW: 1200
 imageH: 675
-title: 'Valentine''s Day Messages: 48 Sweet, Funny and Short Lines'
+title: 'Valentine''s Day Messages 2027: 48 Short, Sweet and Funny Lines'
 listTitle: Valentine's Day messages
-description: '48 Valentine''s Day messages to copy for 2027: short card lines, romantic notes for him and her, funny texts, new love, long distance, friends and family.'
+description: '48 Valentine''s Day messages for 2027 (Sunday, Feb 14): short card lines, romantic notes for him or her, funny texts, long distance, friends and coworkers.'
 category: Holiday wishes
 answer: 'A good Valentine''s Day message is short, personal and sounds like you. For example: Happy Valentine''s Day to my favourite person. Every ordinary day is better because you''re in it. Add one detail only the two of you would know. Valentine''s Day 2027 falls on Sunday, February 14, so post cards about a week early.'
 faq:
@@ -17,7 +17,12 @@ faq:
   a: Yes. Many people send a note to friends on February 14 or on February 13, often called Galentine's Day. Keep the tone warm and clearly friendly.
 - q: What day is Valentine's Day 2027?
   a: Sunday, February 14, 2027. Restaurants are often busy on the Friday and Saturday before too, so book early if you want a table.
+- q: What day is Valentine's Day 2027?
+  a: Sunday, February 14, 2027. With a weekend date, offices and schools will mostly swap cards on Friday, February 12.
+- q: What do you write in a Valentine's card for a friend or coworker?
+  a: 'Keep it warm and clearly platonic: thank them for something and wish them a lovely day. Our pages of Galentine''s Day messages and Valentine''s messages for coworkers have lines that won''t be misread.'
 date: '2026-12-17'
+updated: '2026-12-25'
 ---
 
 You don't need to be a poet. Choose a line that sounds like something you would say out loud, add a name or a memory, and send it.
@@ -106,3 +111,10 @@ For more ideas, see [Valentine's Day messages for husband](/valentines-day-messa
 Writing for your boyfriend? See [Valentine's Day messages for boyfriend](/valentines-day-messages-for-boyfriend/).
 
 Writing for your girlfriend? See [Valentine's Day messages for girlfriend](/valentines-day-messages-for-girlfriend/).
+
+## Find the right Valentine's message
+
+- For your partner: [husband](/valentines-day-messages-for-husband/), [wife](/valentines-day-messages-for-wife/), [boyfriend](/valentines-day-messages-for-boyfriend/) or [girlfriend](/valentines-day-messages-for-girlfriend/).
+- For friends: [Galentine's Day messages](/galentines-day-messages/).
+- For work: [Valentine's Day messages for coworkers](/valentines-day-messages-for-coworkers/), friendly and work-safe.
+- Planning the evening too? See [Valentine's Day dinner ideas](https://dinnerideas.click/valentines-day-dinner-ideas/) on our sister site.

@@ -71,3 +71,5 @@ Pick the Big Dinner Box if you want wings, and the Triple Treat Box if you want 
 3. Order pickup. Delivery adds fees, and delivery apps usually charge more than the counter.
 
 For regular pizza, wing and side prices, see [Pizza Hut menu prices](/pizza-hut-menu-prices/). Comparing chains? Read [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/), [fast food family meal prices](/fast-food-family-meal-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
+
+Compare with the other big chain's offers: [Domino's deals](/dominos-deals/).

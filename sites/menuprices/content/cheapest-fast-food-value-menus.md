@@ -105,3 +105,5 @@ These pizza deals were reported by Brand Eating in December 2026. For full menus
 Full menus: [McDonald's menu prices](/mcdonalds-menu-prices/), [Taco Bell menu prices](/taco-bell-menu-prices/) and [Burger King menu prices](/burger-king-menu-prices/).
 
 Cheap drinks: [Sonic Happy Hour](/sonic-happy-hour/) halves drink and slush prices from 2 to 4 PM. Cheap meals with a drink: [Taco Bell Luxe Box prices](/taco-bell-luxe-box-prices/).
+
+Timing matters too: [McDonald's breakfast hours](/mcdonalds-breakfast-hours/) explains the 10:30 or 11 a.m. cutoff.

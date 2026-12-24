@@ -100,3 +100,5 @@ Skipping the sides saves a lot. Church's 8 pieces were $14.99 alone against $22.
 More ways to save: [fast food deals this week](/fast-food-deals-this-week/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [KFC bucket prices](/kfc-menu-prices/), [Popeyes menu prices](/popeyes-menu-prices/), [Church's Texas Chicken menu prices](/churchs-texas-chicken-menu-prices/), [Bojangles menu prices](/bojangles-menu-prices/) and [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/).
 
 Head to head: [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/) and [Taco Bell vs Chipotle prices](/taco-bell-vs-chipotle-prices/).
+
+Seafood for a group: [Captain D's menu prices](/captain-ds-menu-prices/) lists 10-piece fish and seafood feast family meals.

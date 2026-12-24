@@ -108,3 +108,5 @@ Someone is leaving the job for good, and the card has just landed on your desk. 
 If it's a group card, write two lines at most so there's space for everyone.
 
 More messages for work: [birthday wishes for boss](/birthday-wishes-for-boss/), [New Year messages for boss](/new-year-messages-for-boss/) and [New Year wishes for coworkers](/new-year-wishes-for-coworkers/).
+
+Colleague moving to a new job instead? Use our [farewell messages for a coworker](/farewell-messages-for-coworker/).

@@ -86,3 +86,5 @@ A short New Year note to a coworker builds goodwill for the whole year ahead. Pi
 3. **Stay professional**: no comments on looks, drinking, religion or politics.
 
 More work messages: [Christmas messages for coworkers and boss](/christmas-messages-for-coworkers-and-boss/), [happy holidays messages for clients](/happy-holidays-messages-for-clients/) and [birthday wishes for boss](/birthday-wishes-for-boss/).
+
+Coming up next: [Valentine's Day messages for coworkers](/valentines-day-messages-for-coworkers/). Saying goodbye to someone? See [farewell messages for a coworker](/farewell-messages-for-coworker/).
