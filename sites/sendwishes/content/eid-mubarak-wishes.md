@@ -120,3 +120,5 @@ English spellings of Arabic phrases vary, so don't worry if a friend writes them
 Send them on the evening the date is announced or on the morning of Eid. Eid al-Fitr 2027 is expected on Tuesday, March 9 or Wednesday, March 10 in the UAE. If you're not sure which day your friend celebrates, ask, or wait until they mention it.
 
 Before then, share our [Ramadan Mubarak wishes](/ramadan-mubarak-wishes/). You may also like [birthday wishes for mom](/birthday-wishes-for-mom/) and [good morning messages](/good-morning-messages/).
+
+Before Eid comes Ramadan: [Ramadan wishes for friends](/ramadan-wishes-for-friends/).

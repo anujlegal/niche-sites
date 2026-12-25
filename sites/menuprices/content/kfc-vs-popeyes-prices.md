@@ -86,3 +86,5 @@ Popeyes is cheaper for most single meals and for tenders. KFC is the pick for a 
 Full menus: [KFC menu prices](/kfc-menu-prices/) and [Popeyes menu prices](/popeyes-menu-prices/). Compare more chicken chains in [fast food family meal prices](/fast-food-family-meal-prices/), [Chick-fil-A vs Popeyes prices](/chick-fil-a-vs-popeyes-prices/) and this week's [fast food deals](/fast-food-deals-this-week/).
 
 On a weekday, KFC's [$10 Bucket of the Day](/kfc-bucket-of-the-day/) can beat both chains' regular tender prices.
+
+Popeyes tender prices by size and deal: [Popeyes tenders price](/popeyes-tenders-price/). This month's offers: [Popeyes deals](/popeyes-deals/).

@@ -104,3 +104,5 @@ Chicken is safe at 165°F (74°C), per FoodSafety.gov. Thighs are tender even a 
 ## More air fryer chicken
 
 For a cheaper cut that is just as easy, try [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/), or glaze your thighs like our [honey garlic chicken](/honey-garlic-chicken/). For leaner meat see [air fryer chicken breast](/air-fryer-chicken-breast/), and for game night [air fryer chicken wings](/air-fryer-chicken-wings/). Want something other than chicken? Try [air fryer meatballs](/air-fryer-meatballs/).
+
+Whole leg quarters take a little longer: [air fryer chicken legs](/air-fryer-chicken-legs/). Want a saucy skillet version? Try [honey mustard chicken](/honey-mustard-chicken/).

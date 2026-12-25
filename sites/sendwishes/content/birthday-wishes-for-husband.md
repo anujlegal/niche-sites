@@ -97,3 +97,5 @@ Your husband hears plenty from the world. On his birthday, he wants to hear it f
 - **Mix sweet and funny.** A playful line followed by a heartfelt one feels natural.
 
 More love and family messages: [anniversary wishes for wife](/anniversary-wishes-for-wife/), [birthday wishes for brother](/birthday-wishes-for-brother/) and [birthday wishes for dad](/birthday-wishes-for-dad/).
+
+Writing for her? See [birthday wishes for wife](/birthday-wishes-for-wife/).

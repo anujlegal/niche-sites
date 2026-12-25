@@ -83,3 +83,5 @@ McDonald's sells its McDouble, McChicken, 4-piece McNuggets and small fries on t
 McDonald's wins for the cheapest full meal, thanks to the $5 McChicken and $6 McDouble Meal Deals. Wendy's is the better buy for a bigger burger combo while the $7.99 Dave's Single and $9.99 Dave's Double Combos last. A Frosty for under about $2.20 is one of the cheapest desserts on either menu.
 
 Full menus: [Wendy's menu prices](/wendys-menu-prices/) and [McDonald's menu prices](/mcdonalds-menu-prices/). See also [Burger King vs McDonald's prices](/burger-king-vs-mcdonalds-prices/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/) and this week's [fast food deals](/fast-food-deals-this-week/).
+
+Wendy's current offers, from the $4 Biggie Bites to app rewards: [Wendy's deals](/wendys-deals/).

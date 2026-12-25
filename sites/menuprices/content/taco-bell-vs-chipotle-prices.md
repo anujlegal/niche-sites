@@ -88,3 +88,5 @@ Taco Bell, for almost any order. At the Kansas City store a Crunchy Taco, a Bean
 Full menus: [Taco Bell menu prices](/taco-bell-menu-prices/) and [Chipotle menu prices](/chipotle-menu-prices/). See also [Del Taco menu prices](/del-taco-menu-prices/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/) and this week's [fast food deals](/fast-food-deals-this-week/).
 
 For the cheapest Taco Bell meal with a drink, see [Taco Bell Luxe Box prices](/taco-bell-luxe-box-prices/).
+
+Taco Bell's current offers: [Taco Bell deals](/taco-bell-deals/).

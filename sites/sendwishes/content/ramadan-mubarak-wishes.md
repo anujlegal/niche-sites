@@ -115,3 +115,5 @@ These are estimates from UAE astronomers. A month lasts 29 or 30 days, and the m
 4. **Keep it respectful.** Avoid jokes about food or weight, and don't ask people whether or why they are not fasting.
 
 When the month ends, send one of our [Eid Mubarak wishes](/eid-mubarak-wishes/). For other messages, see [good morning messages](/good-morning-messages/) and [happy holidays messages for clients](/happy-holidays-messages-for-clients/).
+
+Writing to a friend? See [Ramadan wishes for friends](/ramadan-wishes-for-friends/), including iftar invites and messages from non-Muslim friends.

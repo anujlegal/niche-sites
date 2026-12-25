@@ -70,3 +70,5 @@ The Luxe Boxes are meals; the Luxe Value Menu is single items at $3 or less at T
 3. New Taco Bell Rewards members get a free reward for 14 days after joining, on app pickup orders.
 
 More deals from every chain: [fast food deals this week](/fast-food-deals-this-week/).
+
+All current offers, group packs and the value menu changes on January 7, 2027: [Taco Bell deals](/taco-bell-deals/).

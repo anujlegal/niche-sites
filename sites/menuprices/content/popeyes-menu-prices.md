@@ -74,3 +74,5 @@ Related: [KFC bucket prices](/kfc-menu-prices/), [Bojangles menu prices](/bojang
 Compare Popeyes with KFC in [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/).
 
 Want Nashville-style heat instead? See [Dave's Hot Chicken menu prices](/daves-hot-chicken-menu-prices/).
+
+Current offers: [Popeyes deals](/popeyes-deals/), and every tender size in [Popeyes tenders price](/popeyes-tenders-price/).

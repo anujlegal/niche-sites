@@ -91,3 +91,5 @@ Bright, peppery and ready in 25 minutes with one pan. Slicing the breasts into t
 Short on time? Try [air fryer chicken breast](/air-fryer-chicken-breast/) or sweet-and-sticky [honey garlic chicken](/honey-garlic-chicken/). For a creamy pasta night, make [chicken alfredo](/chicken-alfredo/).
 
 Another fast skillet dinner: [garlic butter chicken bites](/garlic-butter-chicken-bites/).
+
+Another quick skillet dinner: [honey mustard chicken](/honey-mustard-chicken/).

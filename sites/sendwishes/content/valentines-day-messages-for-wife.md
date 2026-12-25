@@ -95,3 +95,5 @@ Valentine's Day 2027 is on Sunday, February 14. These messages are written to be
 More Valentine's ideas: [Valentine's Day messages](/valentines-day-messages/) for everyone, [Valentine's Day messages for husband](/valentines-day-messages-for-husband/), [anniversary wishes for wife](/anniversary-wishes-for-wife/) and [Christmas wishes for wife](/christmas-wishes-for-wife/).
 
 More Valentine's lines: [Valentine's Day messages for boyfriend](/valentines-day-messages-for-boyfriend/).
+
+More for her: [birthday wishes for wife](/birthday-wishes-for-wife/).

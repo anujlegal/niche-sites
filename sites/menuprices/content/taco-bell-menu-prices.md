@@ -84,3 +84,5 @@ Comparing chains? See [Taco Bell vs Chipotle prices](/taco-bell-vs-chipotle-pric
 Related: [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [Chipotle menu prices](/chipotle-menu-prices/), [Del Taco menu prices](/del-taco-menu-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
 
 Box meals and group meals: [Taco Bell Luxe Box prices](/taco-bell-luxe-box-prices/).
+
+Deals, group meals and the new January 2027 value menu: [Taco Bell deals](/taco-bell-deals/).

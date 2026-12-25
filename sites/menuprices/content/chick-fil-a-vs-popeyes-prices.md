@@ -83,3 +83,5 @@ Chick-fil-A and Popeyes fight over the same chicken sandwich order, but they pri
 Popeyes is cheaper for almost every comparable order, and its national deals make the gap bigger. Chick-fil-A wins on a cheap side of waffle fries and is the pick if you value its service and menu more than the price. Before you choose, open each chain's app and compare prices at your nearest restaurants, because both chains let restaurants set their own prices.
 
 Full menus: [Chick-fil-A menu prices](/chick-fil-a-menu-prices/) and [Popeyes menu prices](/popeyes-menu-prices/). Also compare [KFC prices](/kfc-menu-prices/) and this week's [fast food deals](/fast-food-deals-this-week/).
+
+See the latest [Popeyes deals](/popeyes-deals/), including 12 tenders for $12 online.

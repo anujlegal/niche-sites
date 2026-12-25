@@ -93,3 +93,5 @@ From the same 14 Wendy's stores on November 2, 2026:
 Related: [fast food deals this week](/fast-food-deals-this-week/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [Burger King menu prices](/burger-king-menu-prices/), [McDonald's menu prices](/mcdonalds-menu-prices/) and [Culver's menu prices](/culvers-menu-prices/).
 
 Compare Wendy's with McDonald's in [Wendy's vs McDonald's prices](/wendys-vs-mcdonalds-prices/).
+
+Biggie Bag, Dave's combos and app offers: [Wendy's deals](/wendys-deals/).

@@ -99,3 +99,5 @@ Same glaze, faster dinner: try [honey garlic salmon](/honey-garlic-salmon/).
 Prefer savoury? Try [garlic butter chicken bites](/garlic-butter-chicken-bites/), ready in 20 minutes.
 
 Same glaze, different meat: [honey garlic pork chops](/honey-garlic-pork-chops/) in 25 minutes.
+
+Prefer a tangier sauce? Try [honey mustard chicken](/honey-mustard-chicken/), ready in 30 minutes.
