@@ -100,3 +100,5 @@ Taco Bell announced on December 21, 2026 that its Luxe Value Menu changes on Jan
 4. From January 7, try the new value items: three of the ten are under $1.80 at announced prices.
 
 Full menu: [Taco Bell menu prices](/taco-bell-menu-prices/). Comparing chains? See [Taco Bell vs Chipotle prices](/taco-bell-vs-chipotle-prices/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/) and [fast food deals this week](/fast-food-deals-this-week/).
+
+How Taco Bell's prices compare with Taco John's Taco Tuesday and six-packs: [Taco John's vs Taco Bell prices](/taco-johns-vs-taco-bell-prices/).

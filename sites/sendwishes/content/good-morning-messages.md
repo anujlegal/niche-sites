@@ -101,3 +101,5 @@ Some mornings a two-line text is the best part of someone's day. Find a message 
 3. **Don't expect a fast reply.** A morning message is a small gift, not a question they have to answer.
 
 Looking for something for a special day? See [birthday wishes for husband](/birthday-wishes-for-husband/), [anniversary wishes for wife](/anniversary-wishes-for-wife/) and [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/).
+
+End the day with one of our [good night messages](/good-night-messages/).

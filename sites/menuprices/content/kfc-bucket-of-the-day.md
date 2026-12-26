@@ -67,3 +67,5 @@ Not quite. In November 2026 a Louisville store listed the $10 items in its onlin
 ## Bucket of the day vs other chicken deals
 
 For a family, KFC's $20 Weekday Bucket (8 tenders, 2 large sides and 4 biscuits) or Popeyes' $20 family deal may be better value than a chicken-only bucket. See [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/), [fast food family meal prices](/fast-food-family-meal-prices/) and this week's [fast food deals](/fast-food-deals-this-week/).
+
+More KFC offers, including Box Feasts and the $5 tenders combo: [KFC deals](/kfc-deals/).

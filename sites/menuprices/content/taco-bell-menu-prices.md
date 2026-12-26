@@ -86,3 +86,5 @@ Related: [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [Ch
 Box meals and group meals: [Taco Bell Luxe Box prices](/taco-bell-luxe-box-prices/).
 
 Deals, group meals and the new January 2027 value menu: [Taco Bell deals](/taco-bell-deals/).
+
+Taco Bell against a regional rival: [Taco John's vs Taco Bell prices](/taco-johns-vs-taco-bell-prices/) and [Taco John's menu prices](/taco-johns-menu-prices/).

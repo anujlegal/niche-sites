@@ -1,19 +1,26 @@
 ---
-image: "/images/funny-birthday-wishes-for-friends.webp"
-imageAlt: "Friends laughing at a birthday party with party hats and cupcakes"
+image: /images/funny-birthday-wishes-for-friends.webp
+imageAlt: Friends laughing at a birthday party with party hats and cupcakes
 imageW: 1200
 imageH: 670
-title: "Funny Birthday Wishes for Friends: 40 Messages That Actually Land"
-description: "40 funny birthday wishes for friends and best friends: short jokes, sarcastic lines and messages for turning 30, 40 and 50. Copy and send."
+title: 'Funny Birthday Wishes for Friends: 52 Messages That Actually Land'
+description: '52 funny birthday wishes for friends: short jokes, sarcastic texts, best friend roasts and lines for turning 21, 30, 40 and 50. Copy, paste and make them laugh.'
 category: Birthday wishes
 date: 2026-12-01
 featured: true
-answer: "The best funny birthday wish teases your friend gently and then says something kind, for example: Happy birthday to someone who is aging like fine wine. Mostly by getting more expensive to take out. Love you, friend."
+answer: 'The best funny birthday wish teases your friend gently and then says something kind, for example: Happy birthday to someone who is aging like fine wine, mostly by getting more expensive to take out. Love you, friend. Joke only about things they already laugh at, keep it short, and add their name or an inside joke to make it personal.'
 faq:
-  - q: "What is a funny thing to say on a friend's birthday?"
-    a: "Tease something harmless, like their age, their snoozing habits or how long they take to reply, then finish with a genuine line so it still feels like a birthday wish."
-  - q: "How do I keep a funny birthday message from being mean?"
-    a: "Only joke about things your friend already laughs about, and always end with a warm line."
+- q: What is a funny thing to say on a friend's birthday?
+  a: Tease something harmless, like their age, their snoozing habits or how long they take to reply, then finish with a genuine line so it still feels like a birthday wish.
+- q: How do I keep a funny birthday message from being mean?
+  a: Only joke about things your friend already laughs about, and always end with a warm line.
+- q: What is a short funny birthday text?
+  a: 'Try: Happy birthday! This message is your gift. You are welcome. Or: Happy birthday, I checked, and you''re still younger than your playlist.'
+- q: Can I send a funny birthday message to a friend I don't know well?
+  a: Yes, but keep it light and universal, such as cake, candles or getting older. Save roasts and inside jokes for close friends who know you are teasing.
+- q: Should I add a gift or card to a funny message?
+  a: A funny card or a small treat goes well with a joke. Write the funny line first and a short warm sentence underneath so it reads as a real birthday wish.
+updated: '2026-12-27'
 ---
 
 Copy a line, then add your friend's name. The best birthday jokes are gentle: tease, then say something nice.
@@ -71,5 +78,23 @@ Copy a line, then add your friend's name. The best birthday jokes are gentle: te
 <div class="copy"><p>Happy birthday. Let&#x27;s make this year the one we actually go to the gym. Or not. Cake first.</p><button type="button">Copy</button></div>
 
 
+
+
+## More funny birthday wishes for friends
+
+<div class="copy"><p>Happy birthday! I checked, and you&#x27;re still younger than your playlist.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday to the friend who says &#x27;five minutes away&#x27; while still in the shower.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Another year older, and you still can&#x27;t fold a fitted sheet. Some things never change. Happy birthday!</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday! Your gift is in the mail. The mail is me. I&#x27;m bringing snacks.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday. I&#x27;d say act your age, but I don&#x27;t want you to start being boring now.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday to the group chat&#x27;s chief photo critic. Yes, we&#x27;ll retake it.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday! May your phone stay at 100 percent and your inbox stay at zero.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday. Science says people who have more birthdays live longer. Keep it up.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday to someone who still claps when the plane lands. Never change.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday! Let&#x27;s eat cake and pretend it counts as a vegetable because of the strawberries.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday. I&#x27;m not saying you&#x27;re old, but your candles just set off my smoke alarm from across town.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday to the friend who&#x27;s always &#x27;just looking&#x27; and somehow leaves with three bags.</p><button type="button">Copy</button></div>
+
+Want something softer for your closest friend? See [birthday wishes for best friend](/birthday-wishes-for-best-friend/). More for family: [birthday wishes for sister](/birthday-wishes-for-sister/) and [birthday wishes for brother](/birthday-wishes-for-brother/). After the party, send one of our [good night messages](/good-night-messages/).
 
 <script src="/copy.js" defer></script>

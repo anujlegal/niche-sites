@@ -97,3 +97,5 @@ Valentine's Day 2027 is on Sunday, February 14. Choose a message, copy it into a
 - **Write it by hand.** Even one line in your own handwriting feels more personal than a long printed verse.
 
 More Valentine's messages: [Valentine's Day messages](/valentines-day-messages/), [Valentine's messages for boyfriend](/valentines-day-messages-for-boyfriend/), [Valentine's messages for wife](/valentines-day-messages-for-wife/) and [Galentine's Day messages](/galentines-day-messages/). Planning the night? See [Valentine's Day dinner ideas](https://dinnerideas.click/valentines-day-dinner-ideas/).
+
+For every other night of the year: [good night messages](/good-night-messages/).

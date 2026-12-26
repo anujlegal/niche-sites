@@ -95,3 +95,5 @@ A fast, glossy stir fry that beats takeout, made in one wok while the rice cooks
 ## More easy dinners
 
 Try [honey garlic chicken](/honey-garlic-chicken/) for another sticky takeout-style meal, or [sheet pan chicken fajitas](/sheet-pan-chicken-fajitas/) for a hands-off night. Got turkey to use up? It works in this sauce too, see our [leftover turkey recipes](/leftover-turkey-recipes/).
+
+Prefer chicken? Make our [chicken stir fry](/chicken-stir-fry/) in 30 minutes.

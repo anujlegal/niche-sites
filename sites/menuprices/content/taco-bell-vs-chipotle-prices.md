@@ -90,3 +90,5 @@ Full menus: [Taco Bell menu prices](/taco-bell-menu-prices/) and [Chipotle menu 
 For the cheapest Taco Bell meal with a drink, see [Taco Bell Luxe Box prices](/taco-bell-luxe-box-prices/).
 
 Taco Bell's current offers: [Taco Bell deals](/taco-bell-deals/).
+
+Comparing with a cheaper rival instead? See [Taco John's vs Taco Bell prices](/taco-johns-vs-taco-bell-prices/).

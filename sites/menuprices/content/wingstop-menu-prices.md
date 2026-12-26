@@ -79,3 +79,5 @@ Wingstop also tested a "$5 Flavor Cravings" value menu with items at $5 or less 
 - Join Club Wingstop in the app for early access to new flavors and offers.
 - Order on Wingstop.com or the app, where most 2026 deals were exclusive.
 - For other chicken values compare [Popeyes menu prices](/popeyes-menu-prices/), [KFC menu prices](/kfc-menu-prices/) and [Raising Cane's menu prices](/raising-canes-menu-prices/).
+
+Wings and tenders elsewhere: [Slim Chickens menu prices](/slim-chickens-menu-prices/).

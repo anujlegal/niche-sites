@@ -93,3 +93,5 @@ A sister is part best friend, part rival and part second mum. These messages cov
 - **Add a photo** if you are posting on social media.
 
 More family wishes: [birthday wishes for mom](/birthday-wishes-for-mom/), [birthday wishes for dad](/birthday-wishes-for-dad/) and [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/).
+
+For the friend who feels like a sister: [birthday wishes for best friend](/birthday-wishes-for-best-friend/).

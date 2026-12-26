@@ -189,3 +189,5 @@ Looking for the cheapest everyday options instead of short-term deals? See [chea
 Price comparisons: [KFC vs Popeyes](/kfc-vs-popeyes-prices/), [Wendy's vs McDonald's](/wendys-vs-mcdonalds-prices/), [Burger King vs McDonald's](/burger-king-vs-mcdonalds-prices/) and [Taco Bell vs Chipotle](/taco-bell-vs-chipotle-prices/).
 
 Pizza deals in full: [Domino's deals](/dominos-deals/) and [Pizza Hut deals](/pizza-hut-deals/). Racing for breakfast? Check [McDonald's breakfast hours](/mcdonalds-breakfast-hours/).
+
+Chain by chain: [KFC deals](/kfc-deals/), [Popeyes deals](/popeyes-deals/), [Taco Bell deals](/taco-bell-deals/) and [Wendy's deals](/wendys-deals/).

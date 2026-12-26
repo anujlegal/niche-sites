@@ -105,3 +105,5 @@ Prices and participation varied by store for the seafood deals.
 ## How does Del Taco compare?
 
 For other Mexican-style menus, see [Taco Bell menu prices](/taco-bell-menu-prices/) and [Chipotle menu prices](/chipotle-menu-prices/). For another chain with tacos and burgers, see [Jack in the Box menu prices](/jack-in-the-box-menu-prices/).
+
+Another taco chain: [Taco John's menu prices](/taco-johns-menu-prices/), famous for Potato Oles.

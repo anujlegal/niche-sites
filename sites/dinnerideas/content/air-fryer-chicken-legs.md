@@ -109,3 +109,5 @@ Air fryers vary, so treat these as starting points and go by the thermometer. If
 ## What to serve with chicken legs
 
 Roasted potatoes, corn on the cob, a green salad or rice and beans all work. For more air fryer chicken, try [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/), [air fryer chicken thighs](/air-fryer-chicken-thighs/) or [air fryer chicken wings](/air-fryer-chicken-wings/).
+
+Cooking for more people? Roast a [whole chicken in the air fryer](/air-fryer-whole-chicken/) in about an hour.

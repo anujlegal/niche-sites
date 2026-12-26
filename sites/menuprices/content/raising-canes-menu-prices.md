@@ -75,3 +75,5 @@ Each chicken finger is about 130 calories and each 1.5 oz Cane's Sauce about 190
 Gallon jugs of lemonade, sweet tea and unsweet tea are also sold for groups.
 
 Like spicy tenders? Compare [Dave's Hot Chicken menu prices](/daves-hot-chicken-menu-prices/).
+
+Another tenders chain: [Slim Chickens menu prices](/slim-chickens-menu-prices/), with 3 tenders for $5.99 at its Arkansas home store.

@@ -98,3 +98,5 @@ Related: [fast food family meal prices](/fast-food-family-meal-prices/) (KFC vs 
 Which chicken chain is cheaper? See [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/).
 
 Want the cheapest bucket? See the weekday [KFC $10 Bucket of the Day schedule](/kfc-bucket-of-the-day/).
+
+Every current offer in one place, from $3.49 Go Buckets to the 20% off Rewards deal: [KFC deals](/kfc-deals/).

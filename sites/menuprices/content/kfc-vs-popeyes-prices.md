@@ -88,3 +88,5 @@ Full menus: [KFC menu prices](/kfc-menu-prices/) and [Popeyes menu prices](/pope
 On a weekday, KFC's [$10 Bucket of the Day](/kfc-bucket-of-the-day/) can beat both chains' regular tender prices.
 
 Popeyes tender prices by size and deal: [Popeyes tenders price](/popeyes-tenders-price/). This month's offers: [Popeyes deals](/popeyes-deals/).
+
+This month's KFC offers: [KFC deals](/kfc-deals/).

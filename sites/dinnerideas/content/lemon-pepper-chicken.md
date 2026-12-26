@@ -3,9 +3,9 @@ image: /images/lemon-pepper-chicken.webp
 imageAlt: Lemon pepper chicken breasts seared golden in a cast iron skillet with lemon slices and parsley
 imageW: 1200
 imageH: 675
-title: 'Lemon Pepper Chicken in 25 Minutes: Juicy Skillet Recipe'
+title: 'Lemon Pepper Chicken: Juicy 25-Minute Skillet Recipe'
 listTitle: Lemon pepper chicken
-description: 'Easy lemon pepper chicken in 25 minutes: thin chicken breasts seared in one skillet with lemon zest, cracked black pepper and a quick butter pan sauce.'
+description: 'Easy lemon pepper chicken in 25 minutes: thin chicken cutlets seared with lemon zest and cracked pepper in a butter pan sauce, plus air fryer and oven versions.'
 category: 30-minute dinners
 type: recipe
 date: 2026-12-07
@@ -43,6 +43,12 @@ faq:
   a: Yes. Use about 1 tbsp of a lemon pepper blend in place of the zest, pepper and salt, then taste the sauce before adding more salt because many blends are salty.
 - q: Can I make lemon pepper chicken with thighs?
   a: Boneless thighs work well and stay juicy. Cook them for 5 to 6 minutes per side, still to 165°F (74°C).
+- q: Can I make lemon pepper chicken in the air fryer?
+  a: Yes. Season the cutlets the same way, spray lightly with oil and air fry at 380°F (195°C) for 10 to 12 minutes, flipping halfway, until they reach 165°F (74°C). Make the butter and lemon sauce in a small pan while they cook.
+- q: How do I bake lemon pepper chicken?
+  a: Bake the seasoned cutlets on an oiled sheet pan at 425°F (220°C) for 15 to 18 minutes, until they reach 165°F (74°C), then spoon over the warm butter, lemon juice and broth.
+- q: What goes well with lemon pepper chicken?
+  a: Rice, buttered pasta or roasted potatoes soak up the sauce. Add green beans, asparagus or a simple salad to finish the plate.
 - q: How long does leftover lemon pepper chicken keep?
   a: Refrigerate it within 2 hours and eat within 3 to 4 days. Reheat until steaming hot, or slice it cold into salads and wraps.
 sources:
@@ -50,6 +56,7 @@ sources:
   url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
 - title: 'USDA FSIS: Leftovers and food safety (checked Dec 2026)'
   url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+updated: '2026-12-27'
 ---
 
 Bright, peppery and ready in 25 minutes with one pan. Slicing the breasts into thin cutlets is the trick: they cook fast and stay juicy.
@@ -93,3 +100,5 @@ Short on time? Try [air fryer chicken breast](/air-fryer-chicken-breast/) or swe
 Another fast skillet dinner: [garlic butter chicken bites](/garlic-butter-chicken-bites/).
 
 Another quick skillet dinner: [honey mustard chicken](/honey-mustard-chicken/).
+
+More 30-minute chicken: [chicken stir fry](/chicken-stir-fry/) with vegetables, or the oven-free [air fryer whole chicken](/air-fryer-whole-chicken/) for a Sunday roast.
