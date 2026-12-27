@@ -78,3 +78,5 @@ The DoorDash listings also show wings, subs, sides such as cheese bread, salads,
 ## How does Marco's compare?
 
 For other pizza chains, see [Domino's menu prices](/dominos-menu-prices/), [Papa John's menu prices](/papa-johns-menu-prices/), [Little Caesars menu prices](/little-caesars-menu-prices/) and [Papa Murphy's menu prices](/papa-murphys-menu-prices/).
+
+Another Flavored Crust option: [Hungry Howie's menu prices](/hungry-howies-menu-prices/). Want the lowest price? See [cheapest pizza deals](/cheapest-pizza-deals/).

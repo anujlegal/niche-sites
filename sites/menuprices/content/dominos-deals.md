@@ -80,3 +80,5 @@ Across 59 Domino's stores checked, some items had one national price and others 
 - Choose carryout when you can: the $7.99 deal is carryout only and there is no delivery fee.
 
 Related: [Pizza Hut deals](/pizza-hut-deals/), [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/), [Little Caesars menu prices](/little-caesars-menu-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
+
+How do these stack up against other chains? See [cheapest pizza deals](/cheapest-pizza-deals/) and [Hungry Howie's menu prices](/hungry-howies-menu-prices/).

@@ -118,3 +118,5 @@ Writing for your girlfriend? See [Valentine's Day messages for girlfriend](/vale
 - For friends: [Galentine's Day messages](/galentines-day-messages/).
 - For work: [Valentine's Day messages for coworkers](/valentines-day-messages-for-coworkers/), friendly and work-safe.
 - Planning the evening too? See [Valentine's Day dinner ideas](https://dinnerideas.click/valentines-day-dinner-ideas/) on our sister site.
+
+For friends: [Valentine's Day messages for friends](/valentines-day-messages-for-friends/).

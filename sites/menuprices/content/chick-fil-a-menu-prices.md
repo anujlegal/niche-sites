@@ -63,3 +63,5 @@ Served until 10:30 a.m. at most restaurants.
 For the exact price at your restaurant, start an order in the Chick-fil-A app.
 
 Related: [Chick-fil-A vs Popeyes prices](/chick-fil-a-vs-popeyes-prices/), [Popeyes menu prices](/popeyes-menu-prices/), [KFC bucket prices](/kfc-menu-prices/) and [Raising Cane's menu prices](/raising-canes-menu-prices/).
+
+Chick-fil-A is open on New Year's Eve and New Year's Day 2027 (not Sundays this year). Other chains' holiday hours: [fast food open on New Year's Day](/fast-food-open-new-years-day/).

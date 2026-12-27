@@ -102,3 +102,5 @@ Larger pieces take longer. Cut one open or use a thermometer to check.
 Rice, buttered pasta, mashed potatoes or roasted green beans soak up the garlic butter. For a low-carb plate, serve over cauliflower rice or a big salad.
 
 More quick chicken dinners: [air fryer chicken thighs](/air-fryer-chicken-thighs/), [air fryer chicken breast](/air-fryer-chicken-breast/) and [air fryer chicken parmesan](/air-fryer-chicken-parmesan/).
+
+Same garlic butter, different meat: [air fryer steak bites](/air-fryer-steak-bites/).

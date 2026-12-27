@@ -3,12 +3,13 @@ image: /images/air-fryer-chicken-wings.webp
 imageAlt: Crispy air fryer chicken wings tossed in buffalo sauce on a platter with celery sticks and a small bowl of dip
 imageW: 1200
 imageH: 675
-title: Crispy Air Fryer Chicken Wings in 25 Minutes
+title: 'Air Fryer Chicken Wings: Extra Crispy in 25 Minutes at 400°F'
 listTitle: Air fryer chicken wings
-description: Crispy air fryer chicken wings in about 25 minutes at 400°F (200°C), with a baking powder trick for crackly skin, times for fresh and frozen wings and 3 sauces.
+description: 'Air fryer chicken wings, extra crispy in 22 to 26 minutes at 400°F: the baking powder trick, fresh and frozen times, how many fit per batch and 3 easy sauces.'
 category: Air fryer
 type: recipe
 date: '2026-12-22'
+updated: '2026-12-28'
 answer: Pat 2 lb (900 g) of wing pieces dry, toss with baking powder, salt and garlic powder, and air fry at 400°F (200°C) for 22 to 26 minutes in a single layer, shaking or turning halfway, until crisp and at least 165°F (74°C) inside. Toss in sauce and serve straight away.
 recipe:
   yield: '4'
@@ -43,6 +44,12 @@ faq:
   a: Yes. Cook frozen wings at 380°F (190°C) for about 10 minutes, separate them and pat off any water, season, then cook at 400°F (200°C) for 15 to 20 minutes more until crisp and at least 165°F (74°C) inside.
 - q: How do I store and reheat leftover wings?
   a: Refrigerate within 2 hours and eat within 3 to 4 days. Reheat in the air fryer at 375°F (190°C) for 5 to 7 minutes until hot all the way through; the skin crisps again.
+- q: How many wings fit in an air fryer at once?
+  a: A 5 to 6 quart basket holds about 1 lb (450 g), roughly 10 to 12 wing pieces, in a single layer. For 2 lb, cook two batches and keep the first warm in a 200°F (95°C) oven.
+- q: Should I flip wings in the air fryer?
+  a: Yes. Turn them with tongs or shake the basket halfway through so both sides blister and brown evenly.
+- q: What temperature should chicken wings reach?
+  a: At least 165°F (74°C), the safe minimum for poultry on FoodSafety.gov's chart. Wings stay juicy well above that, so many cooks take them to 175 to 185°F (79 to 85°C).
 sources:
 - title: 'FoodSafety.gov: Safe minimum internal temperatures chart (checked Dec 2026)'
   url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
@@ -103,4 +110,4 @@ Toss the wings in sauce only after cooking. Sauce added earlier burns and soften
 - Don't overcrowd the basket. Wings that touch steam instead of crisping.
 - Wings are dark meat, so they stay juicy even when cooked past 165°F (74°C). Many cooks take them to 175 to 185°F (79 to 85°C) for tender meat.
 
-Planning a game-day spread? See our [Super Bowl dinner ideas](/super-bowl-dinner-ideas/). More air fryer chicken: [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/), [air fryer chicken tenders](/air-fryer-chicken-tenders/) and [air fryer chicken thighs](/air-fryer-chicken-thighs/). For a sticky glaze, try the sauce from our [honey garlic chicken](/honey-garlic-chicken/).
+Planning a game-day spread? See our [Super Bowl dinner ideas](/super-bowl-dinner-ideas/) and add a platter of [air fryer steak bites](/air-fryer-steak-bites/). Cooking for a crowd on New Year's Eve? Wings fit right into our [New Year's Eve dinner ideas](/new-years-eve-dinner-ideas/). More air fryer chicken: [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/), [air fryer chicken tenders](/air-fryer-chicken-tenders/) and [air fryer chicken thighs](/air-fryer-chicken-thighs/). For a sticky glaze, try the sauce from our [honey garlic chicken](/honey-garlic-chicken/), or roast a [whole chicken in the air fryer](/air-fryer-whole-chicken/) for a bigger meal.

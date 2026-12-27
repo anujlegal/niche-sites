@@ -78,3 +78,5 @@ The listings show calzones, salads and sides, and desserts and drinks such as Ch
 ## How does Papa Murphy's compare?
 
 See [Marco's Pizza menu prices](/marcos-pizza-menu-prices/), [Little Caesars menu prices](/little-caesars-menu-prices/) for a cheap ready-to-eat pizza, or [Pizza Hut menu prices](/pizza-hut-menu-prices/).
+
+Comparing pizza chains? See [Hungry Howie's menu prices](/hungry-howies-menu-prices/) and [cheapest pizza deals](/cheapest-pizza-deals/).

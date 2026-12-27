@@ -89,3 +89,5 @@ Big news deserves more than a thumbs-up emoji. Pick the message that fits the mo
 - **Add a wish for what's next**, such as a great first week or a happy home.
 
 For more occasions, see our [retirement wishes](/retirement-wishes/), [good morning messages](/good-morning-messages/) and [Valentine's Day messages](/valentines-day-messages/).
+
+Celebrating years at work? See [work anniversary messages](/work-anniversary-messages/).

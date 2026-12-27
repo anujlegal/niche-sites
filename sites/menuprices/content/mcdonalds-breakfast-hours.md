@@ -77,3 +77,5 @@ Everything on the breakfast menu, including the Egg McMuffin, Sausage McMuffin, 
 - Breakfast deals in the app change often; see [McDonald's menu prices](/mcdonalds-menu-prices/) and [fast food deals this week](/fast-food-deals-this-week/) for the latest.
 
 Related: [McDonald's menu prices](/mcdonalds-menu-prices/), [Wendy's vs McDonald's prices](/wendys-vs-mcdonalds-prices/), [Burger King vs McDonald's prices](/burger-king-vs-mcdonalds-prices/) and [cheapest fast food value menus](/cheapest-fast-food-value-menus/).
+
+Cheaper breakfast: the $2 app sandwich and $4 Breakfast Meal Deal are on [McDonald's deals](/mcdonalds-deals/). Holiday hours: [fast food open on New Year's Day](/fast-food-open-new-years-day/).

@@ -117,3 +117,5 @@ Refrigerate leftovers within 2 hours and eat them within 3 to 4 days. Reheat in 
 Want a sticky glaze? Make [honey garlic pork chops](/honey-garlic-pork-chops/), ready in 25 minutes.
 
 Try [air fryer chicken breast](/air-fryer-chicken-breast/), [air fryer frozen chicken breast](/air-fryer-frozen-chicken-breast/), [air fryer meatballs](/air-fryer-meatballs/), [air fryer chicken thighs](/air-fryer-chicken-thighs/) or [air fryer salmon bites](/air-fryer-salmon-bites/).
+
+Cooking a whole tenderloin instead? See [air fryer pork tenderloin](/air-fryer-pork-tenderloin/), or try [air fryer steak bites](/air-fryer-steak-bites/).

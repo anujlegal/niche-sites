@@ -95,3 +95,5 @@ Compare McDonald's with its rivals: [Burger King vs McDonald's prices](/burger-k
 Related: [fast food deals this week](/fast-food-deals-this-week/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [Burger King menu prices](/burger-king-menu-prices/) and [Wendy's menu prices](/wendys-menu-prices/).
 
 Want breakfast? See [McDonald's breakfast hours](/mcdonalds-breakfast-hours/) for when breakfast ends and lunch starts.
+
+All current offers, app deals and end dates are on [McDonald's deals](/mcdonalds-deals/). Heading out on January 1? See [fast food open on New Year's Day](/fast-food-open-new-years-day/).

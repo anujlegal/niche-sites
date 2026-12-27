@@ -110,3 +110,5 @@ Flowers and dinner plans are for tomorrow. Today is for the friends who answer a
 Be gentle with friends who find this week difficult. A quiet "thinking of you" is better than a joke about being single.
 
 More messages to send: [Valentine's Day messages](/valentines-day-messages/), [Valentine's Day messages for husband](/valentines-day-messages-for-husband/), [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/) and [birthday wishes for sister](/birthday-wishes-for-sister/).
+
+Writing to friends of any gender on February 14? See [Valentine's Day messages for friends](/valentines-day-messages-for-friends/).

@@ -3,11 +3,11 @@ image: /images/fast-food-deals-this-week.webp
 imageAlt: 'Fast food deals this week: a burger combo, fried chicken, a pizza box and fries spread on a table'
 imageW: 1200
 imageH: 675
-title: 'Fast Food Deals This Week: Dec 26 to Jan 1, 2027 (Updated)'
+title: 'Fast Food Deals This Week: Dec 28 to Jan 3, 2027 (Updated)'
 listTitle: Fast food deals this week
-description: 'Fast food deals this week (Dec 26, 2026 to Jan 1, 2027): Popeyes 12 for $12, Taco Bell $5 Luxe Box, Wendy''s $7.99 combo, KFC $10 buckets and more.'
+description: 'Fast food deals this week (Dec 28, 2026 to Jan 3, 2027): Wingstop 30 wings for $30, McDonald''s $5 meal, Popeyes 12 for $12, Taco Bell $5 box and more.'
 category: Deals and comparisons
-answer: The best fast food deals this week (Dec 26, 2026 to Jan 1, 2027) are Popeyes' 12 wings or tenders for $12 online, McDonald's $5 McChicken Meal Deal, Wendy's $7.99 Dave's Single Combo, Taco Bell's $5 Classic Luxe Box, KFC's weekday $10 Bucket of the Day and Pizza Hut's $7 Deal Lover's Menu. Hours may be shorter on January 1. Prices vary by location.
+answer: The best fast food deals this week (Dec 28, 2026 to Jan 3, 2027) are Wingstop's 30 wings for $30 on Dec 31 and Jan 3, Popeyes' 12 wings or tenders for $12 online, McDonald's $5 McChicken Meal Deal, Wendy's $7.99 Dave's Single Combo, Taco Bell's $5 Classic Luxe Box and KFC's weekday $10 Bucket of the Day. Hours may be shorter on January 1. Prices vary by location.
 faq:
 - q: What is the best fast food deal right now?
   a: 'For one person, McDonald''s $5 McChicken Meal Deal gives the most food for the money: a McChicken, 4-piece McNuggets, small fries and a small drink. For a family, Popeyes'' $20 Family Style Meal Deal feeds about four.'
@@ -16,9 +16,11 @@ faq:
 - q: Do fast food deals work on DoorDash or Uber Eats?
   a: Usually not. McDonald's says its meal deals are not valid for delivery, and Wendy's says prices may be higher for delivery. Order in the chain's own app or at the counter.
 - q: Are fast food restaurants open on New Year's Day?
-  a: Most big chains open on January 1, 2027, but each restaurant sets its own holiday hours and some open late or close early. Check your store's hours in the chain's app before you go.
+  a: Most big chains open on Friday, January 1, 2027. Chick-fil-A says its US restaurants are open on New Year's Eve and New Year's Day unless the holiday is a Sunday, and Wingstop keeps regular hours. Each restaurant sets its own hours, so check the chain's app.
 - q: What fast food deals end this week?
-  a: Church's Texas 3 pc Feast and Shake Shack's Sunday Chicken Shack offer were reported to end on December 27, and Pizza Hut's Triple Treat Box on December 28. Popeyes' free Monday wings for Rewards members run through January 4, 2027, and Wendy's $2 off Biggie Bag delivery through January 3.
+  a: Pizza Hut's Triple Treat Box was reported to end on December 28. Subway's and Panera's gift card bonuses end December 31, Wingstop's 30 wings for $30 and Wendy's $2 off Biggie Bag delivery end January 3, and Popeyes' free Monday wings for Rewards members run through January 4, 2027.
+- q: Do McDonald's free fries still work in 2027?
+  a: Yes. McDonald's deals page on December 27, 2026 showed the weekly free medium fries with a $1 purchase and the $2 breakfast sandwich for Rewards members extended to March 31, 2027.
 - q: Which deals work every weekday?
   a: KFC's $10 Bucket of the Day runs Monday to Friday with a different bucket each day, and Sonic's half-price drinks and slushes run from 2 to 4 PM. McDonald's Meal Deals and Taco Bell's Luxe Boxes are available all week.
 - q: How often is this page updated?
@@ -26,7 +28,7 @@ faq:
 sources:
 - title: 'Wendy''s: $9.99 Dave''s Double Combo press release (Dec 17, 2026)'
   url: https://s1.q4cdn.com/202642389/files/doc_news/Wendys-Doubles-Down-on-Fresh-Beef-and-Exceptional-Value-with-New-9-99-Daves-Double-Combo-2026.pdf
-- title: 'McDonald''s: McValue and app deals page (checked Dec 20, 2026)'
+- title: 'McDonald''s: McValue and app deals page (checked Dec 27, 2026, via MenuXP)'
   url: https://www.mcdonalds.com/us/en-us/deals.html
 - title: 'McDonald''s: Under $3 Menu and $4 Breakfast Meal Deal press release (Apr 2, 2026)'
   url: https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdolands-usa-introduces-mcvalue.html
@@ -50,8 +52,12 @@ sources:
   url: https://www.menuxp.com/blog/kfc-deals
 - title: 'MenuXP: Wendy''s deals and app offers (updated Dec 19, 2026)'
   url: https://www.menuxp.com/blog/wendys-deals
-- title: 'Timeless Dishes via NewsBreak: Church''s deals through Dec 27 (Dec 4, 2026)'
-  url: https://www.newsbreak.com/timeless-dishes-377396610/5047643488464-church-s-texas-chicken-sells-a-3-piece-feast-for-4-49-and-6-wings-for-5-99-through-dec-27
+- title: 'QSR Magazine: Wingstop 30 wings for $30 on Christmas Eve and New Year''s Eve (Dec 16, 2026)'
+  url: https://www.qsrmagazine.com/news/wingstop-to-offer-30-wings-for-30-on-christmas-eve-and-new-years-eve/
+- title: 'Chick-fil-A: Are Chick-fil-A restaurants open on New Year''s Day? (updated Oct 8, 2026)'
+  url: https://www.chick-fil-a.com/customer-support/who-we-are/our-restaurants/are-chick-fil-a-restaurants-open-on-new-years-day
+- title: 'MenuXP: McDonald''s value menu, deals page checked Dec 27, 2026'
+  url: https://www.menuxp.com/blog/mcdonalds-value-menu
 - title: 'Fast Food Brief: fast food deals today (reviewed Dec 18, 2026)'
   url: https://fastfoodbrief.com/
 - title: 'Brand Eating: current fast food menu promotions (updated Dec 16, 2026)'
@@ -63,15 +69,16 @@ sources:
 - title: 'Taco Bell newsroom: Luxe Value Menu changes from January 7, 2027 (Dec 21, 2026)'
   url: https://www.tacobell.com/newsroom/luxe-value-menu-experiences
 date: 2026-12-21
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
-These are the fast food deals running in the week of December 26, 2026 to January 1, 2027, refreshed on December 26. Some restaurants keep shorter hours on New Year's Eve and New Year's Day, so check your store's hours in its app. Deals marked **confirmed** come from the chain's own website or press release. Deals marked **reported** were listed by the deal tracker Brand Eating, so check them in the chain's app before you go. Prices and participation vary by restaurant, and none of this is sponsored.
+These are the fast food deals running in the week of December 28, 2026 to January 3, 2027, refreshed on December 28. Many restaurants keep shorter hours on New Year's Eve and New Year's Day: see [which fast food places are open on New Year's Day](/fast-food-open-new-years-day/). Deals marked **confirmed** come from the chain's own website or press release. Deals marked **reported** were listed by the deal tracker Brand Eating, so check them in the chain's app before you go. Prices and participation vary by restaurant, and none of this is sponsored.
 
 ## This week's best deals at a glance
 
 | Chain | Deal | Price | Status |
 | --- | --- | --- | --- |
+| Wingstop | 30 classic or boneless wings, up to 3 flavors, Dec 31 and Jan 3 | $30 ($36 in AK and HI) | Reported by QSR, Dec 16 |
 | KFC | $10 Bucket of the Day (different bucket each weekday) | $10 ($11 Tuesday at stores checked) | Confirmed |
 | Taco Bell | Classic Luxe Box | $5 | Confirmed |
 | Pizza Hut | $7 Deal Lover's Menu | $7 each, 2 or more | Confirmed on pizzahut.com Nov 22 |
@@ -79,15 +86,13 @@ These are the fast food deals running in the week of December 26, 2026 to Januar
 | Popeyes | 12 wings or 12 tenders, online and app | $12 | Confirmed on popeyes.com Dec 19 |
 | Wendy's | Dave's Single Combo | $7.99 | Confirmed on wendys.com Dec 19 |
 | Wendy's | Dave's Double Combo | $9.99 | Confirmed, from Dec 17 |
-| McDonald's | McChicken Meal Deal | $5 | Confirmed |
+| McDonald's | McChicken Meal Deal | $5 | Confirmed Dec 27 |
 | McDonald's | McDouble Meal Deal | $6 | Confirmed |
 | McDonald's | Breakfast Meal Deal | $4 | Confirmed |
 | Popeyes | Family Style Meal Deal | $20 | Confirmed, from Nov 23 |
 | Taco Bell | Luxe Value Menu (new lineup Jan 7, $1.29 to $2.99) | $1.19 to $2.99 | Confirmed |
 | Taco Bell | Naked Chicken Chalupa and a medium drink | $3 | Reported |
 | Domino's | Carryout 1-topping pizza or 8-pc wings | $7.99 ($8.99 in some areas) | Reported |
-| Church's | Texas 3 pc Feast | $4.49 | Reported, last day Dec 27 |
-| Shake Shack | Free Chicken Shack with a $10+ kiosk or app order, Sundays | Free | Reported, through Dec 27 |
 
 ## Wendy's deals
 
@@ -109,7 +114,7 @@ See our [Burger King menu prices](/burger-king-menu-prices/) for regular Whopper
 
 ## McDonald's deals
 
-From McDonald's deals page, checked December 20, 2026:
+From McDonald's deals page, checked December 27, 2026 (more on [McDonald's deals](/mcdonalds-deals/)):
 
 | Deal | What you get | Price |
 | --- | --- | --- |
@@ -132,12 +137,11 @@ Every offer and tender price: [Popeyes deals](/popeyes-deals/) and [Popeyes tend
 
 Compare Popeyes with its closest rival in [Chick-fil-A vs Popeyes prices](/chick-fil-a-vs-popeyes-prices/).
 
-## KFC and Church's deals
+## KFC deals
 
 - **KFC $10 Bucket of the Day:** 24 nuggets on Monday and Friday, drums and thighs on Tuesday, 10 wings on Wednesday and 8 tenders on Thursday. Full schedule and prices: [KFC Bucket of the Day](/kfc-bucket-of-the-day/).
 - **KFC $20 Weekday Bucket:** 8 tenders, 2 large sides, 4 biscuits and 4 sauces, in store and in the app, not on DoorDash or Uber Eats.
 - **KFC Go Buckets:** $3.49, and $7, $9 and $11 Box Feasts, listed on kfc.com in December 2026.
-- **Church's Texas Chicken (reported, through Dec 27):** Texas 3 pc Feast for $4.49, 6 wings from $5.99 and a 10 piece Family Meal from $19.99. Full menu: [Church's Texas Chicken menu prices](/churchs-texas-chicken-menu-prices/).
 
 Feeding a family? Compare them all in [fast food family meal prices](/fast-food-family-meal-prices/).
 
@@ -162,10 +166,13 @@ Feeding a family? Compare them all in [fast food family meal prices](/fast-food-
 | Pizza Hut | 1-topping Personal Pan Pizza, carryout, Tuesdays | $3 | Reported |
 | Pizza Hut | Melt Mondays | $4.99 | Reported |
 | Pizza Hut | Big Dinner Box | from $19.99 | Confirmed (pizzahut.com, Nov 22) |
-| Pizza Hut | Holiday Triple Treat Box: 2 medium 1-topping pizzas, 5 breadsticks, 10 cinnamon sticks | $21.99 | Reported through Dec 28 |
 | Little Caesars | Mix-N-Match | $5.99 | Reported |
 
-Every Pizza Hut offer is on [Pizza Hut deals today](/pizza-hut-deals/). Which chain is cheaper? See [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/).
+Every Pizza Hut offer is on [Pizza Hut deals today](/pizza-hut-deals/). Which chain is cheaper? See [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/) and [cheapest pizza deals](/cheapest-pizza-deals/).
+
+## Wingstop deal (reported)
+
+Wingstop's **30 wings for $30** runs every Thursday and Sunday through January 3, 2027, so the last two days are December 31 and January 3. Choose classic or boneless wings in up to three flavors at participating US stores, in store, for carryout or for delivery ordered on Wingstop.com or the app; it is $36 in Alaska and Hawaii. QSR Magazine also reported that Wingstop keeps regular hours on New Year's Eve and New Year's Day. Regular prices: [Wingstop menu prices](/wingstop-menu-prices/).
 
 ## Other deals this week (reported)
 

@@ -106,3 +106,5 @@ Every chop should reach 145°F (63°C) and rest 3 minutes. Times are a guide; yo
 ## What to serve with honey garlic pork chops
 
 Steamed rice to catch the sauce, roasted or steamed green beans, or fried rice like our [chicken fried rice](/chicken-fried-rice/) made without the chicken. Prefer a plain chop? Try our [air fryer pork chops](/air-fryer-pork-chops/).
+
+The same glaze works on a roast: [air fryer pork tenderloin](/air-fryer-pork-tenderloin/).

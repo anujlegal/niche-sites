@@ -73,3 +73,5 @@ Pick the Big Dinner Box if you want wings, and the Triple Treat Box if you want 
 For regular pizza, wing and side prices, see [Pizza Hut menu prices](/pizza-hut-menu-prices/). Comparing chains? Read [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/), [fast food family meal prices](/fast-food-family-meal-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
 
 Compare with the other big chain's offers: [Domino's deals](/dominos-deals/).
+
+Compare every big chain's lowest price on [cheapest pizza deals](/cheapest-pizza-deals/).
