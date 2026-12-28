@@ -111,3 +111,5 @@ Larger birds cook at a slightly lower temperature so the skin doesn't burn befor
 ## What to serve with air fryer whole chicken
 
 Mashed potatoes, roasted carrots, a green salad or rice all work. Short on time? Cook pieces instead: [air fryer chicken legs](/air-fryer-chicken-legs/), [air fryer chicken thighs](/air-fryer-chicken-thighs/) or [air fryer chicken breast](/air-fryer-chicken-breast/) take 15 to 35 minutes.
+
+Another easy air fryer roast: [air fryer turkey breast](/air-fryer-turkey-breast/).

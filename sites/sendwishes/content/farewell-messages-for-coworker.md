@@ -89,3 +89,5 @@ Saying goodbye to a coworker is easier with the right words. Pick a message, cop
 - **Match the card.** A shared card needs one or two lines; a personal note can be longer.
 
 More work messages: [retirement wishes](/retirement-wishes/), [congratulations messages](/congratulations-messages/) and [New Year wishes for coworkers](/new-year-wishes-for-coworkers/). Saying goodbye around the holidays? See [Christmas messages for coworkers and your boss](/christmas-messages-for-coworkers-and-boss/).
+
+Leaving yourself? Say thanks with our [thank you messages for coworkers](/thank-you-messages-for-coworkers/).

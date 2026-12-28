@@ -88,3 +88,5 @@ A work anniversary is an easy chance to say thank you. Here are original work an
 - **Sign it together.** A team card with a line from everyone means a lot.
 
 More for work: [congratulations messages](/congratulations-messages/), [farewell messages for a coworker](/farewell-messages-for-coworker/), [retirement wishes](/retirement-wishes/) and [birthday wishes for boss](/birthday-wishes-for-boss/).
+
+Want to thank a colleague? See [thank you messages for coworkers](/thank-you-messages-for-coworkers/).

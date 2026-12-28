@@ -70,3 +70,5 @@ A meal adds fries and a drink.
 Related: [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [McDonald's menu prices](/mcdonalds-menu-prices/) and [Wendy's menu prices](/wendys-menu-prices/).
 
 Whopper or Big Mac? See [Burger King vs McDonald's prices](/burger-king-vs-mcdonalds-prices/).
+
+Whopper or Baconator? Compare them in [Wendy's vs Burger King prices](/wendys-vs-burger-king-prices/).

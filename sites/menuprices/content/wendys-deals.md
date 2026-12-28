@@ -79,3 +79,5 @@ Offers rotate, so open the Offers tab before you order. The Dave's combos can't 
 - **Frosty fans:** Wendy's sold $3 Frosty Key Tags this season that give a free Classic Jr. Frosty with any purchase through December 31, 2027.
 
 See every regular price in [Wendy's menu prices](/wendys-menu-prices/), compare with McDonald's in [Wendy's vs McDonald's prices](/wendys-vs-mcdonalds-prices/), and find deals at other chains in [fast food deals this week](/fast-food-deals-this-week/) and [cheapest fast food value menus](/cheapest-fast-food-value-menus/).
+
+Compare Wendy's with other chains: [fast food nugget prices](/fast-food-nugget-prices/) and [Wendy's vs Burger King prices](/wendys-vs-burger-king-prices/).

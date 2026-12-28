@@ -101,3 +101,5 @@ Prefer savoury? Try [garlic butter chicken bites](/garlic-butter-chicken-bites/)
 Same glaze, different meat: [honey garlic pork chops](/honey-garlic-pork-chops/) in 25 minutes.
 
 Prefer a tangier sauce? Try [honey mustard chicken](/honey-mustard-chicken/), ready in 30 minutes.
+
+Prefer white meat? Try [honey garlic chicken breast](/honey-garlic-chicken-breast/), made with thin cutlets in 25 minutes.

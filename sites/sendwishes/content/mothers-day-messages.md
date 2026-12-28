@@ -100,3 +100,5 @@ Whether you're writing a card for Mothering Sunday in March or Mother's Day in M
 A small photo of the two of you, a plan for a day out together, or a promise you'll keep (cooking Sunday dinner, a long phone call) makes the message feel personal.
 
 You might also like our [birthday wishes for mom](/birthday-wishes-for-mom/), [Easter wishes](/easter-wishes/) and [thank you messages for teachers](/thank-you-messages-for-teachers/).
+
+Valentine's Day comes first: see [Valentine's Day messages for mom](/valentines-day-messages-for-mom/).

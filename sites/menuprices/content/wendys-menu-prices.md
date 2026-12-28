@@ -95,3 +95,5 @@ Related: [fast food deals this week](/fast-food-deals-this-week/), [cheapest fas
 Compare Wendy's with McDonald's in [Wendy's vs McDonald's prices](/wendys-vs-mcdonalds-prices/).
 
 Biggie Bag, Dave's combos and app offers: [Wendy's deals](/wendys-deals/).
+
+How does Wendy's compare with the Whopper? See [Wendy's vs Burger King prices](/wendys-vs-burger-king-prices/).

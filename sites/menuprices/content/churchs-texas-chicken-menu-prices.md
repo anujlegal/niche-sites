@@ -109,3 +109,5 @@ The October wing prices are higher than the holiday deal prices above, so order 
 - Church's Real Rewards members get app-only offers, so check the app before ordering.
 
 More chicken chains: [Popeyes menu prices](/popeyes-menu-prices/), [Bojangles menu prices](/bojangles-menu-prices/), [KFC menu prices](/kfc-menu-prices/) and [fast food family meal prices](/fast-food-family-meal-prices/).
+
+Compare Church's with its biggest rival in [Popeyes vs Church's prices](/popeyes-vs-churchs-prices/), or see where its $2.49 sandwich ranks in [fast food chicken sandwich prices](/fast-food-chicken-sandwich-prices/).

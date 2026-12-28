@@ -110,3 +110,5 @@ Pick a message below, tap **Copy**, and add one personal detail before you send 
 Writing more family cards? See [birthday wishes for daughter](/birthday-wishes-for-daughter/), [birthday wishes for son](/birthday-wishes-for-son/), [birthday wishes for dad](/birthday-wishes-for-dad/) and [birthday wishes for sister](/birthday-wishes-for-sister/). Planning ahead for spring? See our [Mother's Day messages](/mothers-day-messages/).
 
 <script src="/copy.js" defer></script>
+
+For February 14, see [Valentine's Day messages for mom](/valentines-day-messages-for-mom/).

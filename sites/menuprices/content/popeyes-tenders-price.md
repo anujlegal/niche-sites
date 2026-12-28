@@ -72,3 +72,5 @@ At regular prices, bigger orders cost less per tender: $2.66 each in a 3-piece, 
 ## Popeyes tenders vs other chains
 
 Popeyes tenders usually cost less per piece than KFC's tenders bucket, and Chick-fil-A has no tender deal like $5 Faves. Compare them in [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/) and [Chick-fil-A vs Popeyes prices](/chick-fil-a-vs-popeyes-prices/), or see the whole menu in [Popeyes menu prices](/popeyes-menu-prices/). Want strips from a chicken-finger specialist? See [Raising Cane's menu prices](/raising-canes-menu-prices/).
+
+How do Popeyes tenders compare with Church's? See [Popeyes vs Church's prices](/popeyes-vs-churchs-prices/) and [fast food nugget prices](/fast-food-nugget-prices/).

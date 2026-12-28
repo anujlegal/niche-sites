@@ -3,12 +3,13 @@ image: "/images/chicken-alfredo.webp"
 imageAlt: "Chicken alfredo fettuccine in a white bowl topped with sliced chicken, parmesan and parsley"
 imageW: 1200
 imageH: 675
-title: "Easy Chicken Alfredo in 30 Minutes from Scratch"
+title: "Easy Chicken Alfredo: Creamy Homemade Recipe in 30 Minutes"
 listTitle: "Chicken alfredo"
-description: "Easy homemade chicken alfredo in 30 minutes: golden pan-seared chicken and fettuccine in a creamy garlic parmesan sauce, no jar needed. Serves 4."
+description: "Easy chicken alfredo from scratch in 30 minutes: seared chicken breast and fettuccine in a garlic parmesan cream sauce, plus milk swap, air fryer tip and storage."
 category: "30-minute dinners"
 type: recipe
 date: 2026-12-05
+updated: 2026-12-29
 answer: "Sear seasoned chicken breasts for 5 to 7 minutes per side until they reach 165°F, then rest and slice. In the same pan melt butter with garlic, add heavy cream, simmer 3 to 4 minutes, and stir in grated parmesan off the heat. Toss with cooked fettuccine and a splash of pasta water, then top with the chicken."
 recipe:
   yield: '4'
@@ -40,6 +41,10 @@ recipe:
 sources:
   - title: "FoodSafety.gov: Safe minimum internal temperatures chart (checked Dec 2026)"
     url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - title: "FoodSafety.gov: Cold food storage chart (checked Dec 2026)"
+    url: "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+  - title: "USDA FSIS: Leftovers and food safety (checked Dec 2026)"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
 faq:
   - q: "Why is my alfredo sauce grainy?"
     a: "The cheese got too hot or was pre-shredded with anti-caking powder. Take the pan off the heat before adding finely grated parmesan from a block, and loosen with warm pasta water."
@@ -49,6 +54,10 @@ faq:
     a: "Reheat it gently in a pan over low heat with a splash of milk, stirring, until piping hot. Refrigerate leftovers within 2 hours and eat within 3 to 4 days."
   - q: "What vegetables go with chicken alfredo?"
     a: "Steamed broccoli is the classic. Peas, spinach and sauteed mushrooms can be stirred straight into the sauce."
+  - q: "Can I use chicken thighs or leftover chicken?"
+    a: "Yes. Boneless thighs need about 6 to 7 minutes per side to reach 165°F (74°C). Cooked leftover chicken or turkey can go straight into the finished sauce to warm through."
+  - q: "Can I freeze chicken alfredo?"
+    a: "Cream sauces can split when frozen and thawed, so it is best eaten fresh or within 3 to 4 days from the fridge. If you do freeze it, reheat slowly with milk and stir well."
 ---
 
 Real alfredo is just butter, cream and parmesan, and it takes less time than heating up a jar.
@@ -87,4 +96,4 @@ Real alfredo is just butter, cream and parmesan, and it takes less time than hea
 
 ## More easy pasta and chicken dinners
 
-Try the [one-pot creamy tomato pasta](/one-pot-creamy-tomato-pasta/) or [honey garlic chicken](/honey-garlic-chicken/). Leftover turkey works here too, see our [leftover turkey recipes](/leftover-turkey-recipes/).
+Try the [one-pot creamy tomato pasta](/one-pot-creamy-tomato-pasta/), [baked ziti](/baked-ziti/), [honey garlic chicken breast](/honey-garlic-chicken-breast/) or [garlic butter chicken bites](/garlic-butter-chicken-bites/). Leftover turkey works here too, see our [leftover turkey recipes](/leftover-turkey-recipes/).

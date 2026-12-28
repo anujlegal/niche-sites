@@ -108,3 +108,5 @@ Get leftovers into the fridge within 2 hours of cooking. Divide them into small,
 - Strip the carcass on the day and keep light and dark meat together; mixed meat stays juicier in recipes.
 - Boil the bones with an onion, a carrot and water for 2 hours to make stock for the soup.
 - Planning the big meal? See our [Christmas dinner ideas](/christmas-dinner-ideas/) with a turkey timetable.
+
+Cooking a smaller roast? See [air fryer turkey breast](/air-fryer-turkey-breast/).

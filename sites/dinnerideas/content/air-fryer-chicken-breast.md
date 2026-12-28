@@ -106,3 +106,5 @@ Air fryers vary, so these are guides. The chicken is safe when the thickest part
 For a crispy, cheesy version, make [air fryer chicken parmesan](/air-fryer-chicken-parmesan/), or cut the breast into [garlic butter chicken bites](/garlic-butter-chicken-bites/).
 
 Chicken still frozen? Follow our [air fryer frozen chicken breast](/air-fryer-frozen-chicken-breast/) times, no thawing needed.
+
+Want a sticky glaze? See [honey garlic chicken breast](/honey-garlic-chicken-breast/). For a bigger roast, try [air fryer turkey breast](/air-fryer-turkey-breast/).
