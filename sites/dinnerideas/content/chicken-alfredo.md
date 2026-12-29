@@ -97,3 +97,5 @@ Real alfredo is just butter, cream and parmesan, and it takes less time than hea
 ## More easy pasta and chicken dinners
 
 Try the [one-pot creamy tomato pasta](/one-pot-creamy-tomato-pasta/), [baked ziti](/baked-ziti/), [honey garlic chicken breast](/honey-garlic-chicken-breast/) or [garlic butter chicken bites](/garlic-butter-chicken-bites/). Leftover turkey works here too, see our [leftover turkey recipes](/leftover-turkey-recipes/).
+
+Another creamy chicken dinner: [Tuscan chicken](/tuscan-chicken/) with sun-dried tomatoes and spinach, in 30 minutes.

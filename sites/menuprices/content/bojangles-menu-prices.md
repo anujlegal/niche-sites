@@ -124,3 +124,5 @@ Kids' meals come with a biscuit, a fixin' and a milk.
 - Order in the Bojangles app to see your store's price before you pay.
 
 Compare other chicken chains: [Popeyes menu prices](/popeyes-menu-prices/), [KFC menu prices](/kfc-menu-prices/), [Church's Texas Chicken menu prices](/churchs-texas-chicken-menu-prices/) and [fast food family meal prices](/fast-food-family-meal-prices/).
+
+Comparing breakfast biscuits? See [Waffle House menu prices](/waffle-house-menu-prices/) and [fast food breakfast prices](/fast-food-breakfast-prices/).

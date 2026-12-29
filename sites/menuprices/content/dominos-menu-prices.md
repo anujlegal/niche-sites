@@ -87,3 +87,5 @@ These national deals were on dominos.com/deals on December 19, 2026. Some stores
 Full details, savings and which items cost the same at every store are on our [Domino's deals](/dominos-deals/) page.
 
 Related: [Domino's deals](/dominos-deals/), [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/), [Pizza Hut deals](/pizza-hut-deals/), [Little Caesars menu prices](/little-caesars-menu-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
+
+How does Domino's compare with Papa Johns? See [Domino's vs Papa Johns prices](/dominos-vs-papa-johns-prices/).

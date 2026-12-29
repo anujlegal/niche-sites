@@ -3,12 +3,13 @@ image: /images/air-fryer-chicken-tenders.webp
 imageAlt: Golden breaded air fryer chicken tenders on a board with honey mustard and ketchup dipping sauces
 imageW: 1200
 imageH: 675
-title: 'Crispy Air Fryer Chicken Tenders: 20-Minute Dinner'
+title: 'Air Fryer Chicken Tenders: Crispy in 10 to 12 Minutes at 400°F'
 listTitle: Air fryer chicken tenders
-description: 'Crispy breaded air fryer chicken tenders in 20 minutes: a panko and parmesan crust, air fried at 400°F (200°C) for 10 to 12 minutes, with dips and easy sides.'
+description: 'Air fryer chicken tenders with a crisp panko and parmesan crust: 10 to 12 minutes at 400°F (200°C), plus times for plain and frozen tenders and easy dips.'
 category: Air fryer
 type: recipe
 date: '2026-12-22'
+updated: '2026-12-30'
 answer: Dip 1 1/2 lb (680 g) chicken tenders in flour, beaten egg and seasoned panko, spray with oil and air fry at 400°F (200°C) for 10 to 12 minutes, turning halfway, until golden and at least 165°F (74°C) inside. Dinner takes about 20 minutes from start to finish.
 recipe:
   yield: '4'
@@ -44,6 +45,12 @@ faq:
   a: Pat the chicken dry, shake off extra flour, and press the panko on firmly. Don't move the tenders for the first 5 minutes, and turn them gently with tongs.
 - q: Can I make these without eggs?
   a: Yes. Brush the floured tenders with a thin layer of mayonnaise or plain yogurt instead of egg, then coat in the panko mix. The crust is a little softer but still crisp.
+- q: What temperature do you air fry chicken tenders?
+  a: '400°F (200°C) gives the crispiest crust. If your air fryer runs hot and the crumbs brown before the chicken reaches 165°F (74°C), drop to 380°F (195°C) and add 2 minutes.'
+- q: Can I make chicken tenders from chicken breast?
+  a: Yes. Cut boneless breasts into strips about 3/4 inch (2 cm) thick so they cook in the same 10 to 12 minutes as store-bought tenderloins.
+- q: Do I need to flip chicken tenders in the air fryer?
+  a: Yes, once, halfway through. Spray the second side with oil after turning so both sides brown evenly.
 - q: How do I store and reheat leftover tenders?
   a: Refrigerate within 2 hours and eat within 3 to 4 days. Reheat in the air fryer at 375°F (190°C) for 4 to 5 minutes until hot all the way through; a microwave makes the crust soggy.
 sources:
@@ -104,3 +111,5 @@ Fries or potato wedges (cook them first and keep them warm), corn on the cob, co
 Same crispy coating, Italian style: [air fryer chicken parmesan](/air-fryer-chicken-parmesan/).
 
 Cooking from the freezer? See [air fryer frozen chicken breast](/air-fryer-frozen-chicken-breast/).
+
+More easy chicken dinners: [air fryer stuffed chicken breast](/air-fryer-stuffed-chicken-breast/), [honey mustard chicken](/honey-mustard-chicken/) (great as a dip, too) and [garlic butter chicken bites](/garlic-butter-chicken-bites/).

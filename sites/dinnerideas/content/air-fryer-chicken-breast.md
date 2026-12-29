@@ -108,3 +108,5 @@ For a crispy, cheesy version, make [air fryer chicken parmesan](/air-fryer-chick
 Chicken still frozen? Follow our [air fryer frozen chicken breast](/air-fryer-frozen-chicken-breast/) times, no thawing needed.
 
 Want a sticky glaze? See [honey garlic chicken breast](/honey-garlic-chicken-breast/). For a bigger roast, try [air fryer turkey breast](/air-fryer-turkey-breast/).
+
+Want a filling? Try [air fryer stuffed chicken breast](/air-fryer-stuffed-chicken-breast/) with spinach and cream cheese.

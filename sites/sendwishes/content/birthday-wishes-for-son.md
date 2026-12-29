@@ -102,3 +102,5 @@ Whether he's turning 5, 15 or 35, these birthday wishes for your son are ready t
 - **Sign it the way he knows you.** Mom, Dad, or the nickname only you use.
 
 More birthday messages: [birthday wishes for daughter](/birthday-wishes-for-daughter/), [birthday wishes for dad](/birthday-wishes-for-dad/), [birthday wishes for mom](/birthday-wishes-for-mom/) and [birthday wishes for brother](/birthday-wishes-for-brother/).
+
+For February 14, see [Valentine's Day messages for kids](/valentines-day-messages-for-kids/), with notes for sons and daughters.

@@ -92,3 +92,5 @@ Saying thank you at work costs nothing and makes people far more willing to help
 - **Return the favour.** Offering help next time is the best thank you of all.
 
 More for work: [work anniversary messages](/work-anniversary-messages/), [farewell messages for a coworker](/farewell-messages-for-coworker/), [congratulations messages](/congratulations-messages/) and [thank you messages for teachers](/thank-you-messages-for-teachers/).
+
+Someone new on the team? See [welcome messages for a new employee](/welcome-messages-for-new-employee/).

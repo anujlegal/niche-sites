@@ -104,3 +104,5 @@ Rice, buttered pasta, mashed potatoes or roasted green beans soak up the garlic 
 More quick chicken dinners: [air fryer chicken thighs](/air-fryer-chicken-thighs/), [air fryer chicken breast](/air-fryer-chicken-breast/) and [air fryer chicken parmesan](/air-fryer-chicken-parmesan/).
 
 Same garlic butter, different meat: [air fryer steak bites](/air-fryer-steak-bites/).
+
+More quick chicken: [Tuscan chicken](/tuscan-chicken/) and [air fryer stuffed chicken breast](/air-fryer-stuffed-chicken-breast/).

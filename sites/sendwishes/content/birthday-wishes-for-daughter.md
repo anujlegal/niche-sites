@@ -98,3 +98,5 @@ Whether she's turning five or thirty-five, your daughter will keep the words you
 More family birthday wishes: [birthday wishes for mom](/birthday-wishes-for-mom/), [birthday wishes for sister](/birthday-wishes-for-sister/), [birthday wishes for dad](/birthday-wishes-for-dad/) and [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/).
 
 Writing for your son too? See [birthday wishes for son](/birthday-wishes-for-son/).
+
+For February 14, see [Valentine's Day messages for kids](/valentines-day-messages-for-kids/), with notes for daughters and sons.

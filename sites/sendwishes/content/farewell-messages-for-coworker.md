@@ -91,3 +91,5 @@ Saying goodbye to a coworker is easier with the right words. Pick a message, cop
 More work messages: [retirement wishes](/retirement-wishes/), [congratulations messages](/congratulations-messages/) and [New Year wishes for coworkers](/new-year-wishes-for-coworkers/). Saying goodbye around the holidays? See [Christmas messages for coworkers and your boss](/christmas-messages-for-coworkers-and-boss/).
 
 Leaving yourself? Say thanks with our [thank you messages for coworkers](/thank-you-messages-for-coworkers/).
+
+Welcoming their replacement? Try our [welcome messages for a new employee](/welcome-messages-for-new-employee/).

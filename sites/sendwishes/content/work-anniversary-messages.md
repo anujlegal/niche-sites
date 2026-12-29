@@ -90,3 +90,5 @@ A work anniversary is an easy chance to say thank you. Here are original work an
 More for work: [congratulations messages](/congratulations-messages/), [farewell messages for a coworker](/farewell-messages-for-coworker/), [retirement wishes](/retirement-wishes/) and [birthday wishes for boss](/birthday-wishes-for-boss/).
 
 Want to thank a colleague? See [thank you messages for coworkers](/thank-you-messages-for-coworkers/).
+
+Greeting a new hire instead? See [welcome messages for a new employee](/welcome-messages-for-new-employee/).

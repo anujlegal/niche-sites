@@ -107,3 +107,5 @@ Full menus: [McDonald's menu prices](/mcdonalds-menu-prices/), [Taco Bell menu p
 Cheap drinks: [Sonic Happy Hour](/sonic-happy-hour/) halves drink and slush prices from 2 to 4 PM. Cheap meals with a drink: [Taco Bell Luxe Box prices](/taco-bell-luxe-box-prices/).
 
 Timing matters too: [McDonald's breakfast hours](/mcdonalds-breakfast-hours/) explains the 10:30 or 11 a.m. cutoff.
+
+Looking for the cheapest breakfast? See [fast food breakfast prices](/fast-food-breakfast-prices/).

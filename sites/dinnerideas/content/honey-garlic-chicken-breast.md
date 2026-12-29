@@ -106,3 +106,5 @@ Prefer thighs? Our original [honey garlic chicken](/honey-garlic-chicken/) uses 
 ## What to serve with honey garlic chicken breast
 
 Serve it over rice or noodles with steamed broccoli or green beans. For more quick chicken dinners try [air fryer chicken breast](/air-fryer-chicken-breast/), [honey mustard chicken](/honey-mustard-chicken/), [garlic butter chicken bites](/garlic-butter-chicken-bites/) or [chicken stir fry](/chicken-stir-fry/).
+
+Prefer a creamy sauce? Try [Tuscan chicken](/tuscan-chicken/), made with the same thin cutlets.
