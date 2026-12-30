@@ -1,6 +1,6 @@
 ---
 image: /images/valentines-day-messages-for-friends.webp
-imageAlt: 'Valentine''s Day messages for friends: stand-in photo showing two pink envelopes with pink tulips, heart-shaped cookies and coffee cups'
+imageAlt: 'Valentine''s Day messages for friends: pink and red Valentine cookies and small gift bags on a table'
 imageW: 1200
 imageH: 675
 title: 'Valentine''s Day Messages for Friends: 40 Sweet and Funny Notes'

@@ -1,6 +1,6 @@
 ---
 image: /images/wendys-vs-burger-king-prices.webp
-imageAlt: 'Wendy''s vs Burger King prices: stand-in photo showing two cheeseburger combo meals with fries and soft drinks side by side on a table'
+imageAlt: 'Wendy''s vs Burger King prices: two different cheeseburgers side by side (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Wendy''s vs Burger King Prices 2026: Baconator vs Whopper'

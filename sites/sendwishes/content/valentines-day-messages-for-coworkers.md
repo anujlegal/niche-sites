@@ -1,6 +1,6 @@
 ---
 image: /images/valentines-day-messages-for-coworkers.webp
-imageAlt: 'Valentine''s Day messages for coworkers: pink envelopes, heart-shaped cookies, tulips and cups of coffee on a white table'
+imageAlt: 'Valentine''s Day messages for coworkers: a small heart box of chocolates and a blank card beside a laptop on an office desk'
 imageW: 1200
 imageH: 675
 title: 'Valentine''s Day Messages for Coworkers: 41 Friendly, Work-Safe Lines'

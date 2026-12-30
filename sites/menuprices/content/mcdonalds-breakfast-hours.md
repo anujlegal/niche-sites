@@ -1,31 +1,31 @@
 ---
-image: "/images/mcdonalds-breakfast-hours.webp"
-imageAlt: "McDonald's breakfast hours: a burger with fries and a cola, the lunch menu that replaces breakfast at 10:30 or 11 a.m. (illustrative photo)"
+image: /images/mcdonalds-breakfast-hours.webp
+imageAlt: 'McDonald''s breakfast hours: an egg muffin sandwich, hash brown and coffee on a tray (generic photo)'
 imageW: 1200
 imageH: 675
-title: "McDonald's Breakfast Hours 2026: What Time Breakfast Ends"
-listTitle: "McDonald's breakfast hours"
-description: "What time McDonald's breakfast ends (10:30 or 11 a.m.), when it starts, when lunch begins, whether all-day breakfast is back and how holiday hours work."
-category: "Deals and comparisons"
-answer: "Most McDonald's restaurants in the US serve breakfast from opening until 10:30 a.m. or 11:00 a.m. local time, and lunch starts as soon as breakfast ends. Each franchisee chooses its own cutoff, so check your store in the McDonald's app. Most stores open at 5 or 6 a.m., and there is no national all-day breakfast."
+title: 'McDonald''s Breakfast Hours 2026: What Time Breakfast Ends'
+listTitle: McDonald's breakfast hours
+description: What time McDonald's breakfast ends (10:30 or 11 a.m.), when it starts, when lunch begins, whether all-day breakfast is back and how holiday hours work.
+category: Deals and comparisons
+answer: Most McDonald's restaurants in the US serve breakfast from opening until 10:30 a.m. or 11:00 a.m. local time, and lunch starts as soon as breakfast ends. Each franchisee chooses its own cutoff, so check your store in the McDonald's app. Most stores open at 5 or 6 a.m., and there is no national all-day breakfast.
 faq:
-  - q: "What time does McDonald's stop serving breakfast?"
-    a: "At most US stores, 10:30 a.m. or 11:00 a.m. local time. McDonald's breakfast FAQ gives both times because each restaurant picks its own. Your store's hours in the McDonald's app show the exact time."
-  - q: "What time does McDonald's breakfast start?"
-    a: "When the restaurant opens. Of the stores in McDonald's locator in October 2026, 6,271 opened at 5 a.m. on Mondays and 3,210 at 6 a.m. Some open at 4 or 4:30 a.m."
-  - q: "Does McDonald's still serve breakfast all day?"
-    a: "Not as a national menu. All Day Breakfast launched on October 6, 2015, but McDonald's later let local restaurants choose what to serve and when, and its current FAQ gives a 10:30 or 11:00 a.m. cutoff."
-  - q: "Can I get hash browns at lunch?"
-    a: "No. Hash browns are on the breakfast menu only, so they disappear when breakfast ends at your store."
-  - q: "Is McDonald's open on Christmas Day?"
-    a: "Many McDonald's restaurants opened on Christmas Day in 2025, but each franchisee sets its own holiday hours. Check the store's hours in the app or on the locator before you go."
+- q: What time does McDonald's stop serving breakfast?
+  a: At most US stores, 10:30 a.m. or 11:00 a.m. local time. McDonald's breakfast FAQ gives both times because each restaurant picks its own. Your store's hours in the McDonald's app show the exact time.
+- q: What time does McDonald's breakfast start?
+  a: When the restaurant opens. Of the stores in McDonald's locator in October 2026, 6,271 opened at 5 a.m. on Mondays and 3,210 at 6 a.m. Some open at 4 or 4:30 a.m.
+- q: Does McDonald's still serve breakfast all day?
+  a: Not as a national menu. All Day Breakfast launched on October 6, 2015, but McDonald's later let local restaurants choose what to serve and when, and its current FAQ gives a 10:30 or 11:00 a.m. cutoff.
+- q: Can I get hash browns at lunch?
+  a: No. Hash browns are on the breakfast menu only, so they disappear when breakfast ends at your store.
+- q: Is McDonald's open on Christmas Day?
+  a: Many McDonald's restaurants opened on Christmas Day in 2025, but each franchisee sets its own holiday hours. Check the store's hours in the app or on the locator before you go.
 sources:
-  - title: "MenuXP: McDonald's breakfast hours, citing the McDonald's breakfast FAQ (checked Nov 17, 2026) and 13,818 US stores from the McDonald's locator (Oct 2026), updated Nov 26, 2026"
-    url: "https://www.menuxp.com/blog/mcdonalds-hours"
-  - title: "McDonald's Corporation: Let there be breakfast, McDonald's serving All Day Breakfast starting Oct. 6 (2015)"
-    url: "https://corporate.mcdonalds.com/corpmcd/our-stories/article/all_day_breakfast.html"
-  - title: "McDonald's Corporation: Refreshing the All Day Breakfast you crave (May 14, 2019)"
-    url: "https://corporate.mcdonalds.com/corpmcd/en-us/our-stories/article/ourstories.breakfast_refresh.html"
+- title: 'MenuXP: McDonald''s breakfast hours, citing the McDonald''s breakfast FAQ (checked Nov 17, 2026) and 13,818 US stores from the McDonald''s locator (Oct 2026), updated Nov 26, 2026'
+  url: https://www.menuxp.com/blog/mcdonalds-hours
+- title: 'McDonald''s Corporation: Let there be breakfast, McDonald''s serving All Day Breakfast starting Oct. 6 (2015)'
+  url: https://corporate.mcdonalds.com/corpmcd/our-stories/article/all_day_breakfast.html
+- title: 'McDonald''s Corporation: Refreshing the All Day Breakfast you crave (May 14, 2019)'
+  url: https://corporate.mcdonalds.com/corpmcd/en-us/our-stories/article/ourstories.breakfast_refresh.html
 date: 2026-12-25
 ---
 

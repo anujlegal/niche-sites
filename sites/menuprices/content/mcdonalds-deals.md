@@ -1,6 +1,6 @@
 ---
 image: /images/mcdonalds-deals.webp
-imageAlt: 'McDonald''s deals: stand-in photo showing a burger with fries and a soda, McDonald''s style order for a menu prices guide'
+imageAlt: 'McDonald''s deals: a burger, fries and a soda on a tray (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'McDonald''s Deals Today: $5 Meal Deal, $2 Breakfast and Free Fries'

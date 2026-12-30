@@ -1,6 +1,6 @@
 ---
 image: /images/air-fryer-frozen-chicken-breast.webp
-imageAlt: 'Air fryer frozen chicken breast: golden seasoned chicken breasts sliced on a white board with lemon wedges'
+imageAlt: 'Air fryer frozen chicken breast: golden air fried chicken breast sliced on a wooden board beside an air fryer basket'
 imageW: 1200
 imageH: 675
 title: 'Air Fryer Frozen Chicken Breast: No Thawing, Juicy in 30 Min'

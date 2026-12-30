@@ -1,29 +1,29 @@
 ---
-image: "/images/captain-ds-menu-prices.webp"
-imageAlt: "Captain D's menu prices: a basket of fried fish fillets, shrimp, hush puppies, coleslaw and a lemon wedge (illustrative photo)"
+image: /images/captain-ds-menu-prices.webp
+imageAlt: 'Captain D''s menu prices: battered fish fillets with fries and hushpuppies in a basket (generic photo)'
 imageW: 1200
 imageH: 675
-title: "Captain D's Menu Prices 2026: Fish Meals, Shrimp and Family Meals"
-listTitle: "Captain D's"
-description: "Captain D's menu prices from its own online menu (Dec 2026): 2-piece fish meal $8.99, shrimp meals, the $5.99 Sampler, sides, kids' meals and family meals."
-category: "Seafood chains"
-answer: "At the Captain D's in Tucker, Georgia, a 2-piece batter-dipped fish meal costs $8.99, a 3-piece fish meal $10.59, the Southern Style White Fish Meal and The Sampler $5.99 each, a 15-piece butterfly shrimp meal $10.29 and a 10-piece fish family meal $32.99 (Captain D's online menu, checked December 11, 2026). Prices vary by location."
+title: 'Captain D''s Menu Prices 2026: Fish Meals, Shrimp and Family Meals'
+listTitle: Captain D's
+description: 'Captain D''s menu prices from its own online menu (Dec 2026): 2-piece fish meal $8.99, shrimp meals, the $5.99 Sampler, sides, kids'' meals and family meals.'
+category: Seafood chains
+answer: At the Captain D's in Tucker, Georgia, a 2-piece batter-dipped fish meal costs $8.99, a 3-piece fish meal $10.59, the Southern Style White Fish Meal and The Sampler $5.99 each, a 15-piece butterfly shrimp meal $10.29 and a 10-piece fish family meal $32.99 (Captain D's online menu, checked December 11, 2026). Prices vary by location.
 faq:
-  - q: "How much is a 2-piece fish meal at Captain D's?"
-    a: "The 2 Piece Batter Dipped Fish Meal was $8.99 at the Tucker, Georgia store in December 2026. The same store listed a 2 Pc Fish Dinner at $7.49 and 2 Pc Fish & Fries at $5.99 as online deals."
-  - q: "What is the cheapest meal at Captain D's?"
-    a: "The online-only 1 Piece Fish and Fries at $5.49, followed by four $5.99 items: 2 Pc Fish & Fries, The Sampler, the Southern Style White Fish Meal and the Giant Fish Sandwich. Kids' meals were $5.79 to $5.99."
-  - q: "How much is a Captain D's family meal?"
-    a: "The 10 Piece Fish Family Meal and 14 Piece Chicken Family Meal were $32.99 each, and the Seafood Feast and Family Sampler Meal were $42.99 each at the Tucker, Georgia store."
-  - q: "How much are hush puppies and sides at Captain D's?"
-    a: "Six hush puppies were $4.29. Fries, coleslaw, green beans and broccoli were $3.69 each, and mac and cheese, fried okra, corn on the cob and a baked potato $4.69."
-  - q: "Are Captain D's prices the same at every restaurant?"
-    a: "No. These prices come from one Georgia store's online menu, and other locations, especially franchised ones, can charge more or less. Check the Captain D's app or website for your store."
+- q: How much is a 2-piece fish meal at Captain D's?
+  a: The 2 Piece Batter Dipped Fish Meal was $8.99 at the Tucker, Georgia store in December 2026. The same store listed a 2 Pc Fish Dinner at $7.49 and 2 Pc Fish & Fries at $5.99 as online deals.
+- q: What is the cheapest meal at Captain D's?
+  a: 'The online-only 1 Piece Fish and Fries at $5.49, followed by four $5.99 items: 2 Pc Fish & Fries, The Sampler, the Southern Style White Fish Meal and the Giant Fish Sandwich. Kids'' meals were $5.79 to $5.99.'
+- q: How much is a Captain D's family meal?
+  a: The 10 Piece Fish Family Meal and 14 Piece Chicken Family Meal were $32.99 each, and the Seafood Feast and Family Sampler Meal were $42.99 each at the Tucker, Georgia store.
+- q: How much are hush puppies and sides at Captain D's?
+  a: Six hush puppies were $4.29. Fries, coleslaw, green beans and broccoli were $3.69 each, and mac and cheese, fried okra, corn on the cob and a baked potato $4.69.
+- q: Are Captain D's prices the same at every restaurant?
+  a: No. These prices come from one Georgia store's online menu, and other locations, especially franchised ones, can charge more or less. Check the Captain D's app or website for your store.
 sources:
-  - title: "MenuXP: Captain D's menu with prices, read from captainds.com for the Tucker, GA store (checked Dec 11, 2026)"
-    url: "https://www.menuxp.com/captain-ds-seafood-menu"
-  - title: "MenuXP: how prices are checked (official prices are read from the restaurant's own site)"
-    url: "https://www.menuxp.com/about"
+- title: 'MenuXP: Captain D''s menu with prices, read from captainds.com for the Tucker, GA store (checked Dec 11, 2026)'
+  url: https://www.menuxp.com/captain-ds-seafood-menu
+- title: 'MenuXP: how prices are checked (official prices are read from the restaurant''s own site)'
+  url: https://www.menuxp.com/about
 date: 2026-12-25
 ---
 
@@ -131,3 +131,5 @@ The online deals were cheaper than the regular meals on the same menu, so orderi
 - For a group, compare a family meal with separate meals: the 10-piece fish family meal was $32.99 against $8.99 for each 2-piece meal.
 
 Related: [Long John Silver's menu prices](/long-john-silvers-menu-prices/), [Popeyes menu prices](/popeyes-menu-prices/), [fast food family meal prices](/fast-food-family-meal-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
+
+How does Captain D's compare with its biggest rival? See [Captain D's vs Long John Silver's prices](/captain-ds-vs-long-john-silvers-prices/).

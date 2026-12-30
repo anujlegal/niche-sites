@@ -1,6 +1,6 @@
 ---
 image: /images/thank-you-messages-for-coworkers.webp
-imageAlt: 'Thank you messages for coworkers: stand-in photo showing a blank white card with gold confetti, yellow flowers and a glass of sparkling wine'
+imageAlt: 'Thank you messages for coworkers: a box of pastries and a blank thank you card on an office table'
 imageW: 1200
 imageH: 675
 title: 'Thank You Messages for Coworkers: 41 Notes for Help and Teamwork'

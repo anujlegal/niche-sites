@@ -1,8 +1,8 @@
 ---
 image: /images/slim-chickens-menu-prices.webp
-imageAlt: 'Slim Chickens menu prices: fried chicken tenders and fries in a checkered basket with coleslaw and dipping sauce (stand-in photo)'
+imageAlt: 'Slim Chickens menu prices: chicken tenders with crinkle fries, coleslaw and Texas toast (generic photo)'
 imageW: 1200
-imageH: 670
+imageH: 675
 title: 'Slim Chickens Menu Prices 2026: Tenders, Wings and Family Meals'
 listTitle: Slim Chickens
 description: 'Slim Chickens menu prices from its own online menu (Oct 2026): 3 tenders $5.99, 6 wings $8.99, chicken and waffles $9.69, kids meals, shakes and family packs.'

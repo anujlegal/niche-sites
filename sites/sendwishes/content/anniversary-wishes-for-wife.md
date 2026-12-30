@@ -72,3 +72,5 @@ More love messages: [anniversary wishes for husband](/anniversary-wishes-for-hus
 <script src="/copy.js" defer></script>
 
 Her birthday coming up? See [birthday wishes for wife](/birthday-wishes-for-wife/).
+
+Celebrating Mom and Dad? See [anniversary wishes for parents](/anniversary-wishes-for-parents/).

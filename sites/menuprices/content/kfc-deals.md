@@ -1,6 +1,6 @@
 ---
 image: /images/kfc-deals.webp
-imageAlt: 'KFC deals: a bucket of crispy fried chicken pieces with dipping sauces on a table (stand-in photo)'
+imageAlt: 'KFC deals: a family meal of fried chicken with mashed potatoes and biscuits (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'KFC Deals Today: $3.49 Go Buckets, Box Feasts and $10 Buckets'

@@ -1,6 +1,6 @@
 ---
 image: /images/air-fryer-steak-bites.webp
-imageAlt: 'Air fryer steak bites: stand-in photo showing a beef stir fry with broccoli, red pepper and snap peas in a wok next to a bowl of rice'
+imageAlt: 'Air fryer steak bites: garlic butter steak bites in a bowl with parsley'
 imageW: 1200
 imageH: 675
 title: 'Air Fryer Steak Bites: Garlic Butter Steak in 10 Minutes'

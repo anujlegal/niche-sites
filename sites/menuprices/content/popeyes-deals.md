@@ -1,6 +1,6 @@
 ---
 image: /images/popeyes-deals.webp
-imageAlt: 'Popeyes deals: spicy fried chicken, tenders, cajun fries and a biscuit on a tray (illustrative photo)'
+imageAlt: 'Popeyes deals: Cajun-style fried chicken with a biscuit and red beans and rice (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Popeyes Deals Today: $5 Faves, 12 for $12 and $20 Family Meal'

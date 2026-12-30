@@ -141,3 +141,5 @@ Extra sauces were $0.35 each and Wisconsin Cheddar Cheese Sauce $0.89.
 Culver's started in Sauk City in 1984 and now has more than 1,000 restaurants in 26 states, so prices in big cities and on the coasts may be higher than in Wisconsin.
 
 Related: [Freddy's menu prices](/freddys-menu-prices/), [Steak 'n Shake menu prices](/steak-n-shake-menu-prices/), [Dairy Queen menu prices](/dairy-queen-menu-prices/) and [cheapest fast food value menus](/cheapest-fast-food-value-menus/).
+
+How do Culver's kids' meals compare? See [fast food kids meal prices](/fast-food-kids-meal-prices/).

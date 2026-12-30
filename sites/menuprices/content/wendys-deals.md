@@ -1,6 +1,6 @@
 ---
 image: /images/wendys-deals.webp
-imageAlt: 'Wendy''s deals: two cheeseburger combo meals with fries and soft drinks side by side on a table (illustrative photo)'
+imageAlt: 'Wendy''s deals: a square cheeseburger with fries and a chocolate frozen dessert (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Wendy''s Deals Today: $7.99 Dave''s Combo, Biggie Bag and App Offers'

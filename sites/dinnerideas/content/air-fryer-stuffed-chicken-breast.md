@@ -1,6 +1,6 @@
 ---
 image: /images/air-fryer-stuffed-chicken-breast.webp
-imageAlt: 'Air fryer stuffed chicken breast: stand-in photo showing juicy air fryer chicken breast sliced on a board with lemon wedges'
+imageAlt: 'Air fryer stuffed chicken breast: a stuffed chicken breast cut open to show a spinach and cream cheese filling'
 imageW: 1200
 imageH: 675
 title: 'Air Fryer Stuffed Chicken Breast: Spinach and Cream Cheese'

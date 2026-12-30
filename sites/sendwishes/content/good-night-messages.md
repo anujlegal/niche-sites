@@ -1,6 +1,6 @@
 ---
 image: /images/good-night-messages.webp
-imageAlt: 'Good night messages: a cup of tea on a wooden tray on a bed beside a small vase of flowers'
+imageAlt: 'Good night messages: a bedside table at night with a warm lamp, a phone and a cup of tea'
 imageW: 1200
 imageH: 675
 title: 'Good Night Messages: 45 Sweet, Funny and Short Texts'

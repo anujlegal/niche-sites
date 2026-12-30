@@ -1,6 +1,6 @@
 ---
 image: /images/air-fryer-pork-tenderloin.webp
-imageAlt: 'Air fryer pork tenderloin: stand-in photo showing a thick chop with a browned paprika crust beside green beans and a lemon wedge'
+imageAlt: 'Air fryer pork tenderloin: sliced pork tenderloin with a browned spice crust on a cutting board'
 imageW: 1200
 imageH: 675
 title: 'Air Fryer Pork Tenderloin: Juicy and Ready in 30 Minutes'

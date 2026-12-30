@@ -97,3 +97,5 @@ Whether it's your first anniversary or your 30th, these messages are ready to co
 - **Look forward.** Mention a trip, a project or simply growing old together.
 
 More anniversary and love messages: [anniversary wishes for wife](/anniversary-wishes-for-wife/), [Valentine's messages for husband](/valentines-day-messages-for-husband/) and [birthday wishes for husband](/birthday-wishes-for-husband/).
+
+Celebrating Mom and Dad? See [anniversary wishes for parents](/anniversary-wishes-for-parents/).

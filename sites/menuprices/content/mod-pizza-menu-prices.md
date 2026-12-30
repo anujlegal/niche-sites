@@ -1,6 +1,6 @@
 ---
 image: /images/mod-pizza-menu-prices.webp
-imageAlt: 'MOD Pizza menu prices: stand-in photo showing a large pepperoni pizza in an open box with garlic breadsticks and dipping sauce'
+imageAlt: 'MOD Pizza menu prices: a thin crust personal pizza on a metal tray (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'MOD Pizza Menu Prices 2026: Pizzas from $8.29, Salads, Kids'

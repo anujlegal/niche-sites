@@ -1,6 +1,6 @@
 ---
 image: /images/popeyes-tenders-price.webp
-imageAlt: 'Popeyes tenders price: piles of fried chicken tenders and pieces with biscuits and mashed potatoes (illustrative photo)'
+imageAlt: 'Popeyes tenders price: crispy fried chicken tenders with dipping sauces in a basket (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Popeyes Tenders Price 2026: 3, 5 and 12 Piece, Combos and Deals'

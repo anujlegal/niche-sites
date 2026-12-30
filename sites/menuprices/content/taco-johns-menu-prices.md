@@ -1,6 +1,6 @@
 ---
 image: /images/taco-johns-menu-prices.webp
-imageAlt: "Taco John's menu prices: two soft tacos with shredded meat, lettuce and cheese beside crinkle fries (stand-in photo)"
+imageAlt: 'Taco John''s menu prices: crispy potato rounds next to hard shell tacos (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Taco John''s Menu Prices 2026: Tacos, Potato Oles and $3 Deals'

@@ -127,3 +127,5 @@ At shared locations you'll also see A&W food. DoorDash listed a Papa Burger at $
 For more fried fish and chicken, see [Popeyes menu prices](/popeyes-menu-prices/) and [KFC menu prices](/kfc-menu-prices/). The [Arby's menu prices](/arbys-menu-prices/) page covers its Fish 'n Cheddar season too.
 
 Another Southern seafood chain: [Captain D's menu prices](/captain-ds-menu-prices/), with 2-piece fish meals and $5.99 deals.
+
+Compare the two seafood chains in [Captain D's vs Long John Silver's prices](/captain-ds-vs-long-john-silvers-prices/).

@@ -1,6 +1,6 @@
 ---
 image: /images/hungry-howies-menu-prices.webp
-imageAlt: 'Hungry Howie''s menu prices: stand-in photo showing a large pepperoni pizza with crispy cupped pepperoni in an open box with garlic dipping sauce'
+imageAlt: 'Hungry Howie''s menu prices: a pizza with a seasoned garlic butter crust (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Hungry Howie''s Menu Prices 2026: Pizza, Subs, Wings and Bread'

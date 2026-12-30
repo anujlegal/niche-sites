@@ -1,6 +1,6 @@
 ---
 image: /images/dominos-vs-papa-johns-prices.webp
-imageAlt: 'Domino''s vs Papa Johns prices: stand-in photo showing two pepperoni pizzas in open delivery boxes with wings and breadsticks'
+imageAlt: 'Domino''s vs Papa Johns prices: two large pizzas side by side (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Domino''s vs Papa Johns Prices: Which Pizza Is Cheaper?'
@@ -82,3 +82,5 @@ Papa Johns' deals come from a deals site, not from Papa Johns itself, so check t
 More comparisons: [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/), [cheapest pizza deals](/cheapest-pizza-deals/), [Domino's menu prices](/dominos-menu-prices/), [Papa Johns menu prices](/papa-johns-menu-prices/) and [MOD Pizza menu prices](/mod-pizza-menu-prices/).
 
 Domino's and Papa Johns are not affiliated with this site. Brand names are used only to describe their menus.
+
+Wings at every chain, with the price per wing: [fast food wings prices](/fast-food-wings-prices/).

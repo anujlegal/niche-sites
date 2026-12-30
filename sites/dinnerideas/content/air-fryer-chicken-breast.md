@@ -110,3 +110,5 @@ Chicken still frozen? Follow our [air fryer frozen chicken breast](/air-fryer-fr
 Want a sticky glaze? See [honey garlic chicken breast](/honey-garlic-chicken-breast/). For a bigger roast, try [air fryer turkey breast](/air-fryer-turkey-breast/).
 
 Want a filling? Try [air fryer stuffed chicken breast](/air-fryer-stuffed-chicken-breast/) with spinach and cream cheese.
+
+Prefer dark meat? Try [air fryer boneless chicken thighs](/air-fryer-boneless-chicken-thighs/), which stay juicy in about 15 minutes.

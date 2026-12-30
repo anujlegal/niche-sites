@@ -1,6 +1,6 @@
 ---
 image: /images/popeyes-vs-churchs-prices.webp
-imageAlt: 'Popeyes vs Church''s prices: stand-in photo showing crispy fried chicken pieces with biscuits, okra and jalapeno peppers'
+imageAlt: 'Popeyes vs Church''s prices: two plates of fried chicken with biscuits side by side (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Popeyes vs Church''s Prices 2026: Tenders, Wings and Meals'
@@ -89,3 +89,5 @@ Popeyes and Church's Texas Chicken both sell Southern fried chicken, tenders, wi
 At regular prices Church's is cheaper on almost every item we could compare. Popeyes wins only when you use its deals: $5 Faves tenders, 12 tenders or wings for $12, and the $20 Family Style Meal Deal. If you have both nearby, check the Popeyes app for offers first, then compare with Church's menu.
 
 Full menus: [Popeyes menu prices](/popeyes-menu-prices/), [Popeyes tenders price](/popeyes-tenders-price/) and [Church's Texas Chicken menu prices](/churchs-texas-chicken-menu-prices/). More chicken comparisons: [KFC vs Popeyes](/kfc-vs-popeyes-prices/), [Chick-fil-A vs Popeyes](/chick-fil-a-vs-popeyes-prices/) and [fast food chicken sandwich prices](/fast-food-chicken-sandwich-prices/). Current offers: [Popeyes deals](/popeyes-deals/).
+
+Next matchup: [Popeyes vs Bojangles prices](/popeyes-vs-bojangles-prices/).

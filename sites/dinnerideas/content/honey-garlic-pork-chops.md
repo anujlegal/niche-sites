@@ -1,6 +1,6 @@
 ---
 image: /images/honey-garlic-pork-chops.webp
-imageAlt: 'Honey garlic pork chops: a seared pork chop with green beans and a lemon wedge on a white plate'
+imageAlt: 'Honey garlic pork chops: glossy honey garlic pork chops in a cast iron skillet with sesame and green onions'
 imageW: 1200
 imageH: 675
 title: 'Honey Garlic Pork Chops: 25-Minute Skillet Dinner'

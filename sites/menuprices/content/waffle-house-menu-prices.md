@@ -1,6 +1,6 @@
 ---
 image: /images/waffle-house-menu-prices.webp
-imageAlt: 'Waffle House menu prices: stand-in photo showing a crispy chicken biscuit sandwich beside a cheeseburger and fries on a wooden table'
+imageAlt: 'Waffle House menu prices: a diner plate with a waffle, scrambled eggs, bacon and hash browns (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Waffle House Menu Prices 2026: Waffles, Hashbrowns and Melts'

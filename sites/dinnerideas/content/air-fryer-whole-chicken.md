@@ -1,6 +1,6 @@
 ---
 image: /images/air-fryer-whole-chicken.webp
-imageAlt: 'Air fryer whole chicken: a golden roast bird on a platter with potatoes, carrots and green beans (stand-in photo)'
+imageAlt: 'Air fryer whole chicken: a whole chicken with crisp golden skin on a carving board with herbs'
 imageW: 1200
 imageH: 675
 title: 'Air Fryer Whole Chicken: Crispy Roast Chicken in About an Hour'

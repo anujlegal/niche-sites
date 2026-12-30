@@ -1,6 +1,6 @@
 ---
 image: /images/fast-food-chicken-sandwich-prices.webp
-imageAlt: 'Fast food chicken sandwich prices: stand-in photo showing two fried chicken sandwiches with pickles side by side with waffle fries'
+imageAlt: 'Fast food chicken sandwich prices: three fried chicken sandwiches with pickles on brioche buns (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Fast Food Chicken Sandwich Prices 2026: 9 Chains Compared'

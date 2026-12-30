@@ -78,3 +78,5 @@ Want Nashville-style heat instead? See [Dave's Hot Chicken menu prices](/daves-h
 Current offers: [Popeyes deals](/popeyes-deals/), and every tender size in [Popeyes tenders price](/popeyes-tenders-price/).
 
 More comparisons: [fast food chicken sandwich prices](/fast-food-chicken-sandwich-prices/) and [Popeyes vs Church's prices](/popeyes-vs-churchs-prices/).
+
+Popeyes against a Southern rival: [Popeyes vs Bojangles prices](/popeyes-vs-bojangles-prices/).

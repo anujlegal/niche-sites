@@ -3,9 +3,9 @@ image: /images/honey-garlic-chicken.webp
 imageAlt: Honey garlic chicken thighs in a skillet with sesame seeds and spring onions over rice
 imageW: 1200
 imageH: 675
-title: 'Honey Garlic Chicken: Sticky 30-Minute Skillet Recipe'
+title: 'Honey Garlic Chicken: Easy 30-Minute Recipe (Skillet or Air Fryer)'
 listTitle: Honey garlic chicken
-description: 'Sticky honey garlic chicken in 30 minutes: boneless thighs in a honey, soy and garlic sauce in one skillet, plus an air fryer version and easy sides.'
+description: 'Easy honey garlic chicken in 30 minutes: juicy boneless thighs in a sticky honey, soy and garlic sauce. Skillet method plus air fryer and oven times.'
 category: 30-minute dinners
 type: recipe
 date: '2026-12-04'
@@ -42,8 +42,12 @@ sources:
 faq:
 - q: Can I make honey garlic chicken in the air fryer?
   a: Yes. Air fry seasoned boneless thighs at 380°F (190°C) for 12 to 14 minutes, turning once, until they reach 165°F (74°C). Simmer the sauce in a small pan until sticky and toss the chicken in it.
+- q: Can I bake honey garlic chicken in the oven?
+  a: Yes. Bake seasoned boneless thighs on a lined tray at 400°F (200°C) for 20 to 25 minutes until they reach 165°F (74°C), simmer the sauce in a small pan for 3 to 4 minutes until syrupy, then toss the chicken in it.
 - q: Can I use chicken breast instead of thighs?
   a: Yes. Cut 2 large breasts into bite-size pieces, brown them for 5 to 6 minutes in total, and simmer in the sauce for only 2 to 3 minutes so they stay tender.
+- q: Can I use frozen chicken thighs?
+  a: Thaw them first in the fridge overnight for the skillet method, because frozen thighs release water and won't brown. Pat them dry before cooking.
 - q: Why is my honey garlic sauce too thin?
   a: Simmer it a few minutes longer; honey thickens as it reduces. For a fast fix, stir 1 tsp cornstarch into 1 tbsp cold water and add it to the simmering sauce.
 - q: How do I store and reheat honey garlic chicken?
@@ -52,7 +56,7 @@ faq:
   a: Only if you use tamari or a soy sauce labelled gluten free, since regular soy sauce contains wheat.
 - q: What goes well with honey garlic chicken?
   a: Steamed rice or fried rice, plus broccoli, green beans or snap peas. Noodles tossed with a little sesame oil also work.
-updated: '2026-12-21'
+updated: '2026-12-31'
 ---
 
 Five pantry ingredients turn plain chicken thighs into a sticky, sweet and savoury dinner that tastes like takeout.
@@ -88,6 +92,16 @@ Five pantry ingredients turn plain chicken thighs into a sticky, sweet and savou
 - Add a pinch of chilli flakes or 1 tsp sriracha to the sauce for heat.
 - Steam broccoli or green beans while the chicken cooks for a full meal in one go.
 
+## Honey garlic chicken three ways
+
+| Method | Temperature | Time |
+| --- | --- | --- |
+| Skillet (this recipe) | Medium high heat | 5 to 6 minutes per side, then 4 to 5 minutes in the sauce |
+| Air fryer | 400°F (200°C) | 12 to 14 minutes, turned halfway, then toss in the simmered sauce |
+| Oven | 400°F (200°C) | 20 to 25 minutes, then toss in the simmered sauce |
+
+Whichever way you cook it, the chicken is done at 165°F (74°C) in the thickest part. For the air fryer timings in detail see [air fryer boneless chicken thighs](/air-fryer-boneless-chicken-thighs/).
+
 ## More easy chicken dinners
 
 Try [crispy air fryer chicken thighs](/air-fryer-chicken-thighs/), [air fryer chicken drumsticks](/air-fryer-chicken-drumsticks/) with the same honey garlic glaze, [juicy air fryer chicken breast](/air-fryer-chicken-breast/) or [sheet pan chicken fajitas](/sheet-pan-chicken-fajitas/).
@@ -103,3 +117,5 @@ Same glaze, different meat: [honey garlic pork chops](/honey-garlic-pork-chops/)
 Prefer a tangier sauce? Try [honey mustard chicken](/honey-mustard-chicken/), ready in 30 minutes.
 
 Prefer white meat? Try [honey garlic chicken breast](/honey-garlic-chicken-breast/), made with thin cutlets in 25 minutes.
+
+Like a sticky glaze? Try [chicken teriyaki](/chicken-teriyaki/), which uses the same quick pan method with soy, honey, mirin and ginger.

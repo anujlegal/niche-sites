@@ -1,6 +1,6 @@
 ---
 image: /images/air-fryer-turkey-breast.webp
-imageAlt: 'Air fryer turkey breast: stand-in photo showing turkey pot pie, turkey soup and a turkey cranberry sandwich on a kitchen table'
+imageAlt: 'Air fryer turkey breast: sliced roast turkey breast on a platter with rosemary and cranberries'
 imageW: 1200
 imageH: 675
 title: 'Air Fryer Turkey Breast: Juicy Boneless Roast with Crisp Skin'

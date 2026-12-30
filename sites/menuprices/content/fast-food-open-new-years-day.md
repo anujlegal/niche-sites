@@ -1,6 +1,6 @@
 ---
 image: /images/fast-food-open-new-years-day.webp
-imageAlt: 'Fast food open on New Year''s Day: stand-in photo showing a burger combo, fried chicken, a pizza box and fries spread on a table'
+imageAlt: 'Fast food open on New Year''s Day: takeout burgers and fries with party streamers (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Fast Food Open on New Year''s Day 2027: Chick-fil-A, McDonald''s and More'

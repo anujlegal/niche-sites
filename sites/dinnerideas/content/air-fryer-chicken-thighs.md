@@ -108,3 +108,5 @@ For a cheaper cut that is just as easy, try [air fryer chicken drumsticks](/air-
 Whole leg quarters take a little longer: [air fryer chicken legs](/air-fryer-chicken-legs/). Want a saucy skillet version? Try [honey mustard chicken](/honey-mustard-chicken/).
 
 Feeding a family? Try an [air fryer whole chicken](/air-fryer-whole-chicken/).
+
+Using boneless, skinless thighs? Follow [air fryer boneless chicken thighs](/air-fryer-boneless-chicken-thighs/): about 12 to 14 minutes at 400°F.

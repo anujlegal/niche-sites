@@ -1,6 +1,6 @@
 ---
 image: /images/air-fryer-chicken-legs.webp
-imageAlt: 'Air fryer chicken legs: crispy golden chicken leg pieces on a platter with lemon wedges and parsley (illustrative photo)'
+imageAlt: 'Air fryer chicken legs: crispy air fryer chicken legs on a white platter with lemon wedges'
 imageW: 1200
 imageH: 675
 title: 'Air Fryer Chicken Legs: Crispy Leg Quarters in 35 Minutes'

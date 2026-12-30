@@ -1,6 +1,6 @@
 ---
 image: /images/honey-mustard-chicken.webp
-imageAlt: 'Honey mustard chicken: glazed chicken thighs in a skillet with sesame seeds and spring onions over rice (illustrative photo)'
+imageAlt: 'Honey mustard chicken: honey mustard chicken thighs in a baking dish with creamy sauce and thyme'
 imageW: 1200
 imageH: 675
 title: 'Honey Mustard Chicken: Easy 30-Minute Skillet Dinner'

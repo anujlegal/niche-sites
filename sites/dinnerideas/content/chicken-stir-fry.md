@@ -1,6 +1,6 @@
 ---
 image: /images/chicken-stir-fry.webp
-imageAlt: 'Chicken stir fry: a stir fry with broccoli, red pepper and snap peas in a wok beside a bowl of rice (stand-in photo)'
+imageAlt: 'Chicken stir fry: chicken stir fry with broccoli, red pepper and snap peas in a wok'
 imageW: 1200
 imageH: 675
 title: Easy Chicken Stir Fry in 30 Minutes with Vegetables

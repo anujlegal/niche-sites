@@ -1,6 +1,6 @@
 ---
 image: /images/welcome-messages-for-new-employee.webp
-imageAlt: 'Welcome messages for a new employee: stand-in photo showing a blank white card with gold confetti, yellow flowers and a glass of sparkling wine'
+imageAlt: 'Welcome messages for a new employee: a welcome notebook, a mug, a plant and a blank card on a new employee''s desk'
 imageW: 1200
 imageH: 675
 title: 'Welcome Messages for a New Employee: 41 Warm Notes for Day One'

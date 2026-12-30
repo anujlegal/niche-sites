@@ -1,8 +1,8 @@
 ---
 image: /images/fast-food-nugget-prices.webp
-imageAlt: 'Fast food nugget prices: stand-in photo showing a chicken fingers box with crinkle fries, toast, coleslaw and dipping sauce'
+imageAlt: 'Fast food nugget prices: chicken nuggets with bowls of dipping sauces (generic photo)'
 imageW: 1200
-imageH: 670
+imageH: 675
 title: 'Fast Food Nugget Prices 2026: Cheapest Per Nugget by Chain'
 listTitle: Nugget prices
 description: 'Fast food nugget prices in 2026 compared: KFC 24 nuggets for $10, Wendy''s 4 and 10 piece, McDonald''s McNuggets deals, Chick-fil-A, Burger King and Church''s.'

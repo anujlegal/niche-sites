@@ -1,6 +1,6 @@
 ---
 image: /images/tuscan-chicken.webp
-imageAlt: 'Tuscan chicken: stand-in photo showing creamy chicken fettuccine in a white bowl topped with sliced chicken, parmesan and parsley'
+imageAlt: 'Tuscan chicken: creamy Tuscan chicken in a skillet with sun-dried tomatoes, spinach and Parmesan'
 imageW: 1200
 imageH: 675
 title: 'Tuscan Chicken: Creamy One-Pan Dinner in 30 Minutes'

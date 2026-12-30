@@ -1,6 +1,6 @@
 ---
 image: /images/ramadan-wishes-for-friends.webp
-imageAlt: 'Ramadan wishes for friends: a glowing brass lantern, a bowl of dates and a blank card on a wooden table at dusk'
+imageAlt: 'Ramadan wishes for friends: dates, a glowing brass lantern and tea glasses on a Ramadan evening table'
 imageW: 1200
 imageH: 675
 title: 'Ramadan Wishes for Friends 2027: 41 Warm Messages to Send'

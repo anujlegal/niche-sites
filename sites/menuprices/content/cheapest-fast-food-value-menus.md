@@ -109,3 +109,5 @@ Cheap drinks: [Sonic Happy Hour](/sonic-happy-hour/) halves drink and slush pric
 Timing matters too: [McDonald's breakfast hours](/mcdonalds-breakfast-hours/) explains the 10:30 or 11 a.m. cutoff.
 
 Looking for the cheapest breakfast? See [fast food breakfast prices](/fast-food-breakfast-prices/).
+
+Cheapest meals for children: [fast food kids meal prices](/fast-food-kids-meal-prices/).

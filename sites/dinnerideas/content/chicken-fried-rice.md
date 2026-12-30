@@ -95,3 +95,5 @@ The best use for leftover rice. Cold rice, a very hot pan and not too much sauce
 More fast dinners: [beef stir fry](/beef-stir-fry/), [honey garlic chicken](/honey-garlic-chicken/) or [teriyaki salmon](/teriyaki-salmon/).
 
 Another quick wok dinner: [chicken stir fry](/chicken-stir-fry/) with broccoli, peppers and snap peas.
+
+Serve it with [chicken teriyaki](/chicken-teriyaki/) or [honey garlic chicken](/honey-garlic-chicken/) for a takeout-style night in.

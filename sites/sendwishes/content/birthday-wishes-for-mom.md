@@ -112,3 +112,5 @@ Writing more family cards? See [birthday wishes for daughter](/birthday-wishes-f
 <script src="/copy.js" defer></script>
 
 For February 14, see [Valentine's Day messages for mom](/valentines-day-messages-for-mom/).
+
+For your parents' big day together, see [anniversary wishes for parents](/anniversary-wishes-for-parents/).

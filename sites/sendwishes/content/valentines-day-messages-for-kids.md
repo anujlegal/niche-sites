@@ -1,6 +1,6 @@
 ---
 image: /images/valentines-day-messages-for-kids.webp
-imageAlt: 'Valentine''s Day messages for kids: stand-in photo showing a blank cream card beside red roses and a pink envelope with a red wax seal'
+imageAlt: 'Valentine''s Day messages for kids: homemade paper heart Valentine cards with crayons on a wooden table'
 imageW: 1200
 imageH: 675
 title: 'Valentine''s Day Messages for Kids: 41 Notes from Mom and Dad'

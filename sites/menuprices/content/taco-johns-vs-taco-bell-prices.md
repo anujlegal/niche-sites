@@ -1,6 +1,6 @@
 ---
 image: /images/taco-johns-vs-taco-bell-prices.webp
-imageAlt: "Taco John's vs Taco Bell prices: crispy tacos, a foil-wrapped burrito and a rice bowl on a table (stand-in photo)"
+imageAlt: 'Taco John''s vs Taco Bell prices: two sets of tacos and burritos side by side (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Taco John''s vs Taco Bell Prices: Tacos, Burritos and Combos'

@@ -1,6 +1,6 @@
 ---
 image: /images/cheapest-pizza-deals.webp
-imageAlt: 'Cheapest pizza deals: stand-in photo showing two pepperoni pizzas in open delivery boxes with wings and breadsticks'
+imageAlt: 'Cheapest pizza deals: cheese and pepperoni pizza slices on a table (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Cheapest Pizza Deals: Domino''s, Pizza Hut, Little Caesars Compared'

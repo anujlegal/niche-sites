@@ -1,6 +1,6 @@
 ---
 image: /images/work-anniversary-messages.webp
-imageAlt: 'Work anniversary messages: stand-in photo showing a blank white card with gold confetti, yellow flowers and a glass of sparkling wine'
+imageAlt: 'Work anniversary messages: a small cake, confetti and a blank card on an office desk'
 imageW: 1200
 imageH: 675
 title: 'Work Anniversary Messages: 40 Wishes for Coworkers and Teams'

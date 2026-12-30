@@ -102,3 +102,5 @@ More ways to save: [fast food deals this week](/fast-food-deals-this-week/), [ch
 Head to head: [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/) and [Taco Bell vs Chipotle prices](/taco-bell-vs-chipotle-prices/).
 
 Seafood for a group: [Captain D's menu prices](/captain-ds-menu-prices/) lists 10-piece fish and seafood feast family meals.
+
+Ordering for one child? Compare [fast food kids meal prices](/fast-food-kids-meal-prices/).

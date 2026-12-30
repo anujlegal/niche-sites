@@ -1,6 +1,6 @@
 ---
 image: /images/farewell-messages-for-coworker.webp
-imageAlt: 'Farewell messages for a coworker: a blank card on a desk with yellow flowers and a small cake'
+imageAlt: 'Farewell messages for a coworker: a potted plant, a wrapped present and a blank card on an office desk'
 imageW: 1200
 imageH: 675
 title: 'Farewell Messages for Coworkers: 41 Goodbye Card Ideas'

@@ -1,6 +1,6 @@
 ---
 image: /images/honey-garlic-chicken-breast.webp
-imageAlt: 'Honey garlic chicken breast: stand-in photo showing Honey garlic chicken thighs in a skillet with sesame seeds and spring onions over rice'
+imageAlt: 'Honey garlic chicken breast: sliced honey garlic chicken breast over white rice with sesame seeds and scallions'
 imageW: 1200
 imageH: 675
 title: 'Honey Garlic Chicken Breast: Sticky Skillet Dinner in 25 Minutes'

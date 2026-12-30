@@ -1,29 +1,29 @@
 ---
-image: "/images/dominos-deals.webp"
-imageAlt: "Domino's deals: two pepperoni pizzas in open delivery boxes (illustrative photo)"
+image: /images/dominos-deals.webp
+imageAlt: 'Domino''s deals: two pepperoni pizzas in plain open boxes (generic photo)'
 imageW: 1200
 imageH: 675
-title: "Domino's Deals Today: $6.99 Mix and Match, $7.99 Carryout (Dec 2026)"
-listTitle: "Domino's deals"
-description: "Domino's deals for December 2026 from dominos.com: $6.99 Mix and Match, $7.99 weeklong carryout, $9.99 medium specialty pizzas and the $19.99 Perfect Combo."
-category: "Deals and comparisons"
-answer: "Domino's national deals in December 2026 are the $6.99 Mix and Match (choose 2 or more), $7.99 Weeklong Carryout for a large 1-topping pizza or 8-piece wings, $9.99 medium specialty pizzas (2 or more), the $19.99 Perfect Combo and a $5.99 intro offer on the new Domino pizza (dominos.com/deals, checked December 19, 2026). Prices are higher at some stores."
+title: 'Domino''s Deals Today: $6.99 Mix and Match, $7.99 Carryout (Dec 2026)'
+listTitle: Domino's deals
+description: 'Domino''s deals for December 2026 from dominos.com: $6.99 Mix and Match, $7.99 weeklong carryout, $9.99 medium specialty pizzas and the $19.99 Perfect Combo.'
+category: Deals and comparisons
+answer: Domino's national deals in December 2026 are the $6.99 Mix and Match (choose 2 or more), $7.99 Weeklong Carryout for a large 1-topping pizza or 8-piece wings, $9.99 medium specialty pizzas (2 or more), the $19.99 Perfect Combo and a $5.99 intro offer on the new Domino pizza (dominos.com/deals, checked December 19, 2026). Prices are higher at some stores.
 faq:
-  - q: "What is the Domino's $6.99 deal?"
-    a: "Mix and Match: choose two or more eligible items for $6.99 each, for delivery or carryout. The eligible list varies by store and includes the Domino, a personal Detroit-style pizza launched nationwide on August 31, 2026."
-  - q: "Is the Domino's $7.99 carryout deal every day?"
-    a: "Yes. The Weeklong Carryout deal is $7.99 each every day for carryout only: a large 1-topping pizza on any crust, 8-piece wings, 8-piece boneless chicken or a 3-topping Domino."
-  - q: "What comes in the Domino's Perfect Combo?"
-    a: "Two medium 1-topping pizzas (or two 1-topping Dominos) and two 16-piece Bread Bites in Parmesan, garlic or cinnamon, for $19.99."
-  - q: "How much do you save with Domino's deals?"
-    a: "At an Ann Arbor, Michigan store a medium specialty pizza was $17.99 at menu price in October 2026, so the $9.99 deal saves $8 a pizza. A large cheese pizza was $14.99 there against $7.99 for the carryout deal."
-  - q: "Can you combine Domino's deals?"
-    a: "Domino's deals page does not say whether deals can be combined, so check the total at checkout. Local stores also have their own coupons, which can beat the national deals."
+- q: What is the Domino's $6.99 deal?
+  a: 'Mix and Match: choose two or more eligible items for $6.99 each, for delivery or carryout. The eligible list varies by store and includes the Domino, a personal Detroit-style pizza launched nationwide on August 31, 2026.'
+- q: Is the Domino's $7.99 carryout deal every day?
+  a: 'Yes. The Weeklong Carryout deal is $7.99 each every day for carryout only: a large 1-topping pizza on any crust, 8-piece wings, 8-piece boneless chicken or a 3-topping Domino.'
+- q: What comes in the Domino's Perfect Combo?
+  a: Two medium 1-topping pizzas (or two 1-topping Dominos) and two 16-piece Bread Bites in Parmesan, garlic or cinnamon, for $19.99.
+- q: How much do you save with Domino's deals?
+  a: At an Ann Arbor, Michigan store a medium specialty pizza was $17.99 at menu price in October 2026, so the $9.99 deal saves $8 a pizza. A large cheese pizza was $14.99 there against $7.99 for the carryout deal.
+- q: Can you combine Domino's deals?
+  a: Domino's deals page does not say whether deals can be combined, so check the total at checkout. Local stores also have their own coupons, which can beat the national deals.
 sources:
-  - title: "MenuXP: Domino's deals today, read from dominos.com/deals on Dec 19, 2026, with regular prices from an Ann Arbor, MI store (Oct 30, 2026) and 59 stores"
-    url: "https://www.menuxp.com/blog/dominos-deals"
-  - title: "Domino's investor relations: Domino launch (Aug 2026)"
-    url: "https://ir.dominos.com/node/24841"
+- title: 'MenuXP: Domino''s deals today, read from dominos.com/deals on Dec 19, 2026, with regular prices from an Ann Arbor, MI store (Oct 30, 2026) and 59 stores'
+  url: https://www.menuxp.com/blog/dominos-deals
+- title: 'Domino''s investor relations: Domino launch (Aug 2026)'
+  url: https://ir.dominos.com/node/24841
 date: 2026-12-25
 ---
 

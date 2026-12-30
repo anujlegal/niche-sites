@@ -81,3 +81,5 @@ Wingstop also tested a "$5 Flavor Cravings" value menu with items at $5 or less 
 - For other chicken values compare [Popeyes menu prices](/popeyes-menu-prices/), [KFC menu prices](/kfc-menu-prices/) and [Raising Cane's menu prices](/raising-canes-menu-prices/).
 
 Wings and tenders elsewhere: [Slim Chickens menu prices](/slim-chickens-menu-prices/).
+
+How does Wingstop compare with pizza and chicken chains? See [fast food wings prices](/fast-food-wings-prices/), with the price per wing.

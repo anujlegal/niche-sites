@@ -1,29 +1,29 @@
 ---
-image: "/images/daves-hot-chicken-menu-prices.webp"
-imageAlt: "Dave's Hot Chicken menu prices: fried chicken tenders with fries, slaw and dipping sauce in a paper basket (illustrative photo)"
+image: /images/daves-hot-chicken-menu-prices.webp
+imageAlt: 'Dave''s Hot Chicken menu prices: spicy red hot chicken tenders on white bread with pickles and fries (generic photo)'
 imageW: 1200
-imageH: 670
-title: "Dave's Hot Chicken Menu Prices 2026: Tenders, Sliders and Hot Boxes"
-listTitle: "Dave's Hot Chicken"
-description: "Dave's Hot Chicken menu prices from its own online menu (Oct 2026): 2-tender meal $12.99, slider meals, Bites, Hot Boxes, sides, shakes and drinks."
-category: "Chicken chains"
-answer: "At Dave's Hot Chicken on North Western Avenue in Los Angeles, the #1 (2 tenders with fries) costs $12.99, the #2 (2 sliders with fries) $14.99, the #3 (1 tender and 1 slider with fries) $13.99 and the #4 (1 slider with fries) $9.99. A single slider is $6.99 and a tender $4.99 (Dave's online menu, checked October 30, 2026). Prices vary by location."
+imageH: 675
+title: 'Dave''s Hot Chicken Menu Prices 2026: Tenders, Sliders and Hot Boxes'
+listTitle: Dave's Hot Chicken
+description: 'Dave''s Hot Chicken menu prices from its own online menu (Oct 2026): 2-tender meal $12.99, slider meals, Bites, Hot Boxes, sides, shakes and drinks.'
+category: Chicken chains
+answer: 'At Dave''s Hot Chicken on North Western Avenue in Los Angeles, the #1 (2 tenders with fries) costs $12.99, the #2 (2 sliders with fries) $14.99, the #3 (1 tender and 1 slider with fries) $13.99 and the #4 (1 slider with fries) $9.99. A single slider is $6.99 and a tender $4.99 (Dave''s online menu, checked October 30, 2026). Prices vary by location.'
 faq:
-  - q: "How much is a 2-tender meal at Dave's Hot Chicken?"
-    a: "The Dave's #1, two tenders with fries, was $12.99 at the Los Angeles store in October 2026. A single tender on its own was $4.99."
-  - q: "How much is a slider at Dave's Hot Chicken?"
-    a: "A single slider was $6.99 and the #4, one slider with fries, $9.99. Two sliders with fries (the #2) were $14.99, and the XL Slider with fries $13.99."
-  - q: "What is the cheapest thing at Dave's Hot Chicken?"
-    a: "Apart from sauces and add-ons, the cheapest items were the 1-piece Hot Mozz at $2.99, a soft drink at $2.89 and fries at $3.99. The cheapest full items were $7.99: Mini Sliders, 10-piece Dave's Bites and the Hot Honey Slider."
-  - q: "How much is a Dave's Hot Chicken Hot Box?"
-    a: "A Hot Box of Dave's Bites was $30, of tenders $50 and of sliders $70. A Hot Box of Minis was $40 and a Cauli Slider Hot Box $90."
-  - q: "Are Dave's Hot Chicken prices the same everywhere?"
-    a: "No. These prices are from one Los Angeles restaurant, and Dave's locations, many of them franchised, can charge more or less. Check the Dave's Hot Chicken app or website for your store."
+- q: How much is a 2-tender meal at Dave's Hot Chicken?
+  a: 'The Dave''s #1, two tenders with fries, was $12.99 at the Los Angeles store in October 2026. A single tender on its own was $4.99.'
+- q: How much is a slider at Dave's Hot Chicken?
+  a: 'A single slider was $6.99 and the #4, one slider with fries, $9.99. Two sliders with fries (the #2) were $14.99, and the XL Slider with fries $13.99.'
+- q: What is the cheapest thing at Dave's Hot Chicken?
+  a: 'Apart from sauces and add-ons, the cheapest items were the 1-piece Hot Mozz at $2.99, a soft drink at $2.89 and fries at $3.99. The cheapest full items were $7.99: Mini Sliders, 10-piece Dave''s Bites and the Hot Honey Slider.'
+- q: How much is a Dave's Hot Chicken Hot Box?
+  a: A Hot Box of Dave's Bites was $30, of tenders $50 and of sliders $70. A Hot Box of Minis was $40 and a Cauli Slider Hot Box $90.
+- q: Are Dave's Hot Chicken prices the same everywhere?
+  a: No. These prices are from one Los Angeles restaurant, and Dave's locations, many of them franchised, can charge more or less. Check the Dave's Hot Chicken app or website for your store.
 sources:
-  - title: "MenuXP: Dave's Hot Chicken menu with prices, read from daveshotchicken.com for 970 N Western Ave, Los Angeles (checked Oct 30, 2026)"
-    url: "https://www.menuxp.com/daves-hot-chicken-menu"
-  - title: "MenuXP: how prices are checked (official prices are read from the restaurant's own site)"
-    url: "https://www.menuxp.com/about"
+- title: 'MenuXP: Dave''s Hot Chicken menu with prices, read from daveshotchicken.com for 970 N Western Ave, Los Angeles (checked Oct 30, 2026)'
+  url: https://www.menuxp.com/daves-hot-chicken-menu
+- title: 'MenuXP: how prices are checked (official prices are read from the restaurant''s own site)'
+  url: https://www.menuxp.com/about
 date: 2026-12-25
 ---
 

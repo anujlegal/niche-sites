@@ -1,6 +1,6 @@
 ---
 image: /images/taco-bell-deals.webp
-imageAlt: 'Taco Bell deals: a combo box with a beef burrito, crunchy taco, cinnamon twists and a fountain drink on a tray (illustrative photo)'
+imageAlt: 'Taco Bell deals: tacos, a burrito and nachos on a table (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Taco Bell Deals: $5 Luxe Box, Value Menu and New Jan 7 Items'

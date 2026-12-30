@@ -1,6 +1,6 @@
 ---
 image: /images/birthday-wishes-for-best-friend.webp
-imageAlt: 'Birthday wishes for best friend: cupcakes, flowers, balloons and a blank card on a party table'
+imageAlt: 'Birthday wishes for best friend: a birthday party table with balloons, cupcakes and two glasses raised in a toast'
 imageW: 1200
 imageH: 675
 title: 'Birthday Wishes for Best Friend: 40 Heartfelt and Funny Messages'

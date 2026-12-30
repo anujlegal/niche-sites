@@ -1,6 +1,6 @@
 ---
 image: /images/fast-food-breakfast-prices.webp
-imageAlt: 'Fast food breakfast prices: stand-in photo showing an iced coffee with a box of donuts and a breakfast sandwich'
+imageAlt: 'Fast food breakfast prices: a biscuit sandwich, breakfast burrito, hash browns and coffee (generic photo)'
 imageW: 1200
 imageH: 675
 title: 'Fast Food Breakfast Prices 2026: Cheapest Breakfast at 7 Chains'

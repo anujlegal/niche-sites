@@ -1,6 +1,6 @@
 ---
 image: /images/valentines-day-messages-for-mom.webp
-imageAlt: 'Valentine''s Day messages for mom: stand-in photo showing a bouquet of pink tulips and daffodils, a blank folded card and a cup of tea on a sunny breakfast table'
+imageAlt: 'Valentine''s Day messages for mom: pink tulips, a blank card and a teacup on a kitchen table'
 imageW: 1200
 imageH: 675
 title: 'Valentine''s Day Messages for Mom: 41 Sweet Notes for Your Mother'

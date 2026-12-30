@@ -1,6 +1,6 @@
 ---
 image: /images/birthday-wishes-for-wife.webp
-imageAlt: 'Birthday wishes for wife: a small birthday cake with candles, red roses, a gift and a blank card in warm evening light'
+imageAlt: 'Birthday wishes for wife: a birthday breakfast tray with flowers, a small cake with a candle and a blank card'
 imageW: 1200
 imageH: 675
 title: 'Birthday Wishes for Wife: 40 Romantic, Funny and Sweet Messages'

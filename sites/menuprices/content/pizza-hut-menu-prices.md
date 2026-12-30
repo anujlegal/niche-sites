@@ -94,3 +94,5 @@ At menu price the two are close. With deals, Domino's $7.99 carryout pizza is us
 Related: [Domino's menu prices](/dominos-menu-prices/), [Papa John's menu prices](/papa-johns-menu-prices/) and [fast food deals this week](/fast-food-deals-this-week/).
 
 Every current offer, including the $7 Deal Lover's Menu, is on our [Pizza Hut deals](/pizza-hut-deals/) page.
+
+Compare Pizza Hut wings with Domino's, Papa Johns, KFC and Popeyes in [fast food wings prices](/fast-food-wings-prices/).
