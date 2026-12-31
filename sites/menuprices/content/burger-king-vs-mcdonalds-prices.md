@@ -91,3 +91,5 @@ At McDonald's the McDouble and McChicken are on the Under $3 menu, priced by eac
 For the burger alone it is a tie, and on a Wednesday a Royal Perks member gets the Whopper far cheaper. For a full meal McDonald's usually wins, with Big Mac Meals that undercut Whopper meals and $5 and $6 Meal Deals with no Burger King equivalent in our sources. Check both apps at your nearest stores before you choose.
 
 Full menus: [Burger King menu prices](/burger-king-menu-prices/) and [McDonald's menu prices](/mcdonalds-menu-prices/). Compare more in [Wendy's vs McDonald's prices](/wendys-vs-mcdonalds-prices/), [cheapest fast food value menus](/cheapest-fast-food-value-menus/) and this week's [fast food deals](/fast-food-deals-this-week/).
+
+This week's Burger King offers, from the $5 Duo to Whopper Wednesday: [Burger King deals](/burger-king-deals/).

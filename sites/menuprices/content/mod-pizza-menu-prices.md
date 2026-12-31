@@ -79,3 +79,5 @@ Every signature pizza was the same price at each size: The MOD, The Honor Roll, 
 Comparing pizza chains? See [cheapest pizza deals](/cheapest-pizza-deals/), [Domino's menu prices](/dominos-menu-prices/), [Domino's vs Papa Johns prices](/dominos-vs-papa-johns-prices/) and [Hungry Howie's menu prices](/hungry-howies-menu-prices/).
 
 MOD Pizza is not affiliated with this site. Item names are used only to describe the menu.
+
+Another West Coast pizza chain: [Round Table Pizza menu prices](/round-table-pizza-menu-prices/).

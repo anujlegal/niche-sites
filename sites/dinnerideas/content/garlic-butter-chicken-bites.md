@@ -106,3 +106,5 @@ More quick chicken dinners: [air fryer chicken thighs](/air-fryer-chicken-thighs
 Same garlic butter, different meat: [air fryer steak bites](/air-fryer-steak-bites/).
 
 More quick chicken: [Tuscan chicken](/tuscan-chicken/) and [air fryer stuffed chicken breast](/air-fryer-stuffed-chicken-breast/).
+
+Sweet and sticky version: [air fryer honey garlic chicken bites](/air-fryer-honey-garlic-chicken-bites/).

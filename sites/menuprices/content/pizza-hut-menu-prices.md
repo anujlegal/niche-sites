@@ -96,3 +96,5 @@ Related: [Domino's menu prices](/dominos-menu-prices/), [Papa John's menu prices
 Every current offer, including the $7 Deal Lover's Menu, is on our [Pizza Hut deals](/pizza-hut-deals/) page.
 
 Compare Pizza Hut wings with Domino's, Papa Johns, KFC and Popeyes in [fast food wings prices](/fast-food-wings-prices/).
+
+Compare with Papa Johns in [Pizza Hut vs Papa Johns prices](/pizza-hut-vs-papa-johns-prices/).

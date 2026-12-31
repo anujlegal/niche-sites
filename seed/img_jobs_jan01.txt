@@ -1,0 +1,8 @@
+menuprices round-table-pizza-menu-prices abe27dac-41fb-4bce-adf8-a346b47ec22c
+menuprices burger-king-deals 7195b0a7-0d64-4175-8ef3-9fbd017d67b5
+menuprices kfc-vs-bojangles-prices e2242598-fab6-4842-92ad-b5ef6b553c66
+menuprices pizza-hut-vs-papa-johns-prices a6c4a575-277c-4b11-983d-cfbf225a9eea
+sendwishes valentines-day-messages-for-dad 99d021f6-b52e-4f6c-b350-61aa8341a171
+sendwishes birthday-wishes-for-grandma 1366623b-157e-41ce-a6a7-5477920e411f
+dinnerideas air-fryer-honey-garlic-chicken-bites 4f3fa885-d2ee-40b1-b01a-6d8690ba00cd
+dinnerideas air-fryer-chicken-thighs-and-potatoes d254c75c-0c78-4120-9620-ba9e720dedaf

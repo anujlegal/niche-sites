@@ -83,3 +83,5 @@ Deals save about half: a Domino's large 1-topping costs $7.99 on carryout agains
 Full menus: [Domino's deals](/dominos-deals/), [Pizza Hut deals](/pizza-hut-deals/), [Little Caesars menu prices](/little-caesars-menu-prices/), [Papa Johns menu prices](/papa-johns-menu-prices/), [Hungry Howie's menu prices](/hungry-howies-menu-prices/) and [Domino's vs Pizza Hut prices](/dominos-vs-pizza-hut-prices/).
 
 More pizza prices: [Domino's vs Papa Johns prices](/dominos-vs-papa-johns-prices/) and [MOD Pizza menu prices](/mod-pizza-menu-prices/).
+
+On the West Coast? Round Table's $29.99 large 1-topping bundle is in [Round Table Pizza menu prices](/round-table-pizza-menu-prices/).

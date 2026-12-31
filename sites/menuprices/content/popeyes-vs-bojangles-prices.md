@@ -87,3 +87,5 @@ Popeyes prices are from its online menu for one Louisville, Kentucky store, read
 - **Biscuits on their own:** Bojangles, from $1.39.
 
 More chicken comparisons: [Chick-fil-A vs Popeyes prices](/chick-fil-a-vs-popeyes-prices/), [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/), [Popeyes vs Church's prices](/popeyes-vs-churchs-prices/) and [Popeyes tenders price](/popeyes-tenders-price/).
+
+Bojangles against KFC: [KFC vs Bojangles prices](/kfc-vs-bojangles-prices/).

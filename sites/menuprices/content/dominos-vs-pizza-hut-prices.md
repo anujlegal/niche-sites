@@ -78,3 +78,5 @@ Full menus: [Domino's menu prices](/dominos-menu-prices/) and [Pizza Hut menu pr
 Pizza Hut's current boxes and $7 menu are on [Pizza Hut deals today](/pizza-hut-deals/).
 
 Next matchup: [Domino's vs Papa Johns prices](/dominos-vs-papa-johns-prices/).
+
+Third option: [Pizza Hut vs Papa Johns prices](/pizza-hut-vs-papa-johns-prices/).

@@ -100,3 +100,5 @@ Which chicken chain is cheaper? See [KFC vs Popeyes prices](/kfc-vs-popeyes-pric
 Want the cheapest bucket? See the weekday [KFC $10 Bucket of the Day schedule](/kfc-bucket-of-the-day/).
 
 Every current offer in one place, from $3.49 Go Buckets to the 20% off Rewards deal: [KFC deals](/kfc-deals/).
+
+Comparing Southern chicken chains? See [KFC vs Bojangles prices](/kfc-vs-bojangles-prices/).

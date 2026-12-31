@@ -1,23 +1,28 @@
 ---
-image: "/images/birthday-wishes-for-dad.webp"
-imageAlt: "Birthday wishes for dad: a birthday cake with lit candles next to a blank card, a wrapped gift and a coffee mug"
+image: /images/birthday-wishes-for-dad.webp
+imageAlt: 'Birthday wishes for dad: a birthday cake with lit candles next to a blank card, a wrapped gift and a coffee mug'
 imageW: 1200
 imageH: 675
-title: "Birthday Wishes for Dad: 50 Messages from Son and Daughter"
-listTitle: "Birthday wishes for dad"
-description: "50 birthday wishes for dad: short card messages, heartfelt thank-yous, funny dad jokes, wishes from a son or daughter, and messages for milestone birthdays."
-category: "Birthday wishes"
-answer: "A good birthday wish for your dad thanks him for something real and wishes him a great year. For example: Happy birthday, Dad. Thank you for always being there, for every lift, every bit of advice and every bad joke. I hope this year gives you everything you have given us."
+title: 'Birthday Wishes for Dad: 56 Heartfelt and Funny Messages'
+listTitle: Birthday wishes for dad
+description: '56 birthday wishes for dad: short card lines, funny dad jokes, heartfelt thank-yous, wishes from a son or daughter, from far away and for a 60th or 70th.'
+category: Birthday wishes
+answer: 'A good birthday wish for your dad thanks him for something real and wishes him a great year. For example: Happy birthday, Dad. Thank you for always being there, for every lift, every bit of advice and every bad joke. I hope this year gives you everything you have given us.'
 faq:
-  - q: "What should I write in my dad's birthday card?"
-    a: "Start with happy birthday, then name one thing you are grateful for, such as a lesson he taught you or a memory you share. Finish with a wish for his year and sign off with love."
-  - q: "How do I write a funny birthday message for my dad?"
-    a: "Tease him about something he is known for, like his dad jokes, his music or the thermostat, then end with a warm line so it still feels loving."
-  - q: "What is a short birthday wish for dad?"
-    a: "Happy birthday, Dad. Thanks for everything, always. Short wishes work well for texts and social media posts."
-  - q: "What do you write for a dad's 60th or 70th birthday?"
-    a: "Celebrate the years and what he has done with them: Happy 60th, Dad. Sixty years of hard work, good advice and better stories. Here is to many more."
+- q: What should I write in my dad's birthday card?
+  a: Start with happy birthday, then name one thing you are grateful for, such as a lesson he taught you or a memory you share. Finish with a wish for his year and sign off with love.
+- q: How do I write a funny birthday message for my dad?
+  a: Tease him about something he is known for, like his dad jokes, his music or the thermostat, then end with a warm line so it still feels loving.
+- q: What is a short birthday wish for dad?
+  a: Happy birthday, Dad. Thanks for everything, always. Short wishes work well for texts and social media posts.
+- q: What do you write for a dad's 60th or 70th birthday?
+  a: 'Celebrate the years and what he has done with them: Happy 60th, Dad. Sixty years of hard work, good advice and better stories. Here is to many more.'
+- q: How do I wish my dad happy birthday if I live far away?
+  a: Call or video call on the day, and post a card a week ahead so it arrives in time. A short voice note or a photo from the grandkids makes a long-distance message feel closer.
+- q: What can I write in a birthday card for my stepdad?
+  a: 'Thank him for choosing to be there: Happy birthday to the man who didn''t have to be my dad but chose to be anyway. Keep it warm and specific to what he does for you.'
 date: 2026-12-05
+updated: '2027-01-01'
 ---
 
 Dads rarely ask for much on their birthday, so a few honest words go a long way. Here are messages you can copy as they are or make your own.
@@ -93,6 +98,15 @@ Dads rarely ask for much on their birthday, so a few honest words go a long way.
 <div class="copy"><p>May God bless you with health, peace and joy in the year ahead. Happy birthday, Dad.</p><button type="button">Copy</button></div>
 <div class="copy"><p>Praying that this new year of your life is filled with God&#x27;s grace and many happy days.</p><button type="button">Copy</button></div>
 
+## More birthday wishes for dad
+
+<div class="copy"><p>Happy birthday, Dad. You fixed my bike, my homework and my heart more times than I can count. Thank you.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday to the man who still calls to check I got home safe. I love you, Dad.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Dad, you make getting older look like an upgrade. Happy birthday!</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday from far away, Dad. I&#x27;m raising a cup of coffee to you and saving you a hug for next time.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy birthday to my dad and my favourite person to call for advice I&#x27;ll pretend I didn&#x27;t need.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Wishing you a year of good health, lazy weekends and your team winning. Happy birthday, Dad.</p><button type="button">Copy</button></div>
+
 ## Tips for writing a birthday message for dad
 
 - **Name one real thing:** a trip, a lesson, a phrase he always says.
@@ -102,3 +116,5 @@ Dads rarely ask for much on their birthday, so a few honest words go a long way.
 Writing for the rest of the family? See [birthday wishes for daughter](/birthday-wishes-for-daughter/), [birthday wishes for mom](/birthday-wishes-for-mom/), [birthday wishes for sister](/birthday-wishes-for-sister/) and [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/).
 
 More family birthday messages: [birthday wishes for son](/birthday-wishes-for-son/).
+
+For other days of the year: [Valentine's Day messages for dad](/valentines-day-messages-for-dad/) and [birthday wishes for grandma](/birthday-wishes-for-grandma/). Celebrating your parents together? Try [anniversary wishes for parents](/anniversary-wishes-for-parents/).

@@ -98,3 +98,5 @@ Only cities that appear in both samples are shown. Even within one city, two sto
 For a single burger, Burger King is cheaper, and on a Wednesday a Royal Perks member pays $3.98 for a Whopper. For a full meal, Wendy's is cheaper while the $7.99 Dave's Single Combo runs. For the smallest spend, Burger King's $5 Duo and Wendy's $4 Biggie Bites are both close to $5.
 
 Full menus: [Wendy's menu prices](/wendys-menu-prices/) and [Burger King menu prices](/burger-king-menu-prices/). Compare both with McDonald's in [Wendy's vs McDonald's](/wendys-vs-mcdonalds-prices/) and [Burger King vs McDonald's](/burger-king-vs-mcdonalds-prices/), see [Wendy's deals](/wendys-deals/) or check this week's [fast food deals](/fast-food-deals-this-week/).
+
+Every current Burger King offer: [Burger King deals](/burger-king-deals/).

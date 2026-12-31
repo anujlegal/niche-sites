@@ -222,3 +222,5 @@ Price comparisons: [Popeyes vs Bojangles](/popeyes-vs-bojangles-prices/), [KFC v
 Pizza deals in full: [Domino's deals](/dominos-deals/) and [Pizza Hut deals](/pizza-hut-deals/). Racing for breakfast? Check [McDonald's breakfast hours](/mcdonalds-breakfast-hours/).
 
 Chain by chain: [KFC deals](/kfc-deals/), [Popeyes deals](/popeyes-deals/), [Taco Bell deals](/taco-bell-deals/) and [Wendy's deals](/wendys-deals/).
+
+More detail on each chain: [Burger King deals](/burger-king-deals/).

@@ -114,3 +114,5 @@ Writing more family cards? See [birthday wishes for daughter](/birthday-wishes-f
 For February 14, see [Valentine's Day messages for mom](/valentines-day-messages-for-mom/).
 
 For your parents' big day together, see [anniversary wishes for parents](/anniversary-wishes-for-parents/).
+
+For the grandmother of the family: [birthday wishes for grandma](/birthday-wishes-for-grandma/).

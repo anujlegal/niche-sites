@@ -124,3 +124,5 @@ For friends: [Valentine's Day messages for friends](/valentines-day-messages-for
 Writing to your children? See [Valentine's Day messages for kids](/valentines-day-messages-for-kids/).
 
 Apart this year? See [long distance Valentine's Day messages](/valentines-day-messages-long-distance/).
+
+For a father: [Valentine's Day messages for dad](/valentines-day-messages-for-dad/).

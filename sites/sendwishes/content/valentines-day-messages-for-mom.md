@@ -92,3 +92,5 @@ Valentine's Day is a good excuse to tell your mother what you don't say often en
 - **Plan ahead.** Mother's Day follows on March 7 in the UK and May 9 in the US in 2027.
 
 More love notes: [Valentine's Day messages](/valentines-day-messages/), [Valentine's Day messages for friends](/valentines-day-messages-for-friends/), [birthday wishes for mom](/birthday-wishes-for-mom/) and [Mother's Day messages](/mothers-day-messages/). Cooking for her? See [Valentine's Day dinner ideas](https://dinnerideas.click/valentines-day-dinner-ideas/) on our sister site.
+
+Writing one for your father too? See [Valentine's Day messages for dad](/valentines-day-messages-for-dad/).

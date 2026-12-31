@@ -1,32 +1,54 @@
 ---
-image: "/images/burger-king-menu-prices.webp"
-imageAlt: "Flame-grilled burger with onion rings, Burger King Whopper style order"
+image: /images/burger-king-menu-prices.webp
+imageAlt: Flame-grilled burger with onion rings, Burger King Whopper style order
 imageW: 1200
 imageH: 675
-title: "Burger King Menu Prices 2026: Whopper, Meals and Cheapest Cities"
-listTitle: "Burger King"
-description: "Burger King menu prices in 2026 from its own online menu in 60 US cities: Whopper, Double Whopper, Whopper Jr. and meal prices, plus where a Whopper is cheapest."
-category: "Burger chains"
+title: 'Burger King Menu Prices 2027: Whopper, Meals and $5 Duo'
+listTitle: Burger King
+description: 'Burger King menu prices from its own online menu: Whopper $5.29 to $8.19 (Dec 2026), Whopper meals, Whopper Jr., nuggets, the $5 Duo, $7 Trio and cheapest cities.'
+category: Burger chains
 featured: false
-answer: "A Whopper costs $5.29 to $8.49 in the US and $6.19 at a typical store, based on Burger King's own online menu in 60 cities (November 2026). A medium Whopper meal is typically $10.99. Royal Perks members can get a Whopper for $3.98 on Wednesdays at participating stores."
+answer: A Whopper cost $5.29 to $8.19 on Burger King's own online menu at 60 US stores on December 27, 2026; in November a typical store charged $6.19 and $10.99 for a medium Whopper meal. The $5 Duo, $7 Trio and $3.98 Whopper on Wednesdays for Royal Perks members are the cheapest ways to order. Prices vary by location.
 faq:
-  - q: "How much is a Whopper in 2026?"
-    a: "$5.29 to $8.49 depending on the store, and $6.19 at a typical store, from Burger King's online menu in 60 US cities."
-  - q: "Where is a Whopper cheapest?"
-    a: "In the sample, Tulsa, Oklahoma ($5.29), Shreveport, Louisiana and Raleigh, North Carolina ($5.59). San Jose, California was highest at $8.49."
-  - q: "How much is a Whopper meal?"
-    a: "Typically $9.99 small, $10.99 medium and $11.69 large. Across stores a medium runs $9.39 to $13.79."
-  - q: "What is Whopper Wednesday?"
-    a: "On Wednesdays, Royal Perks members can get a Whopper for $3.98 in the BK app at participating stores. Check the Offers tab before you order."
+- q: How much is a Whopper at Burger King right now?
+  a: $5.29 to $8.19 at the 60 stores checked on December 27, 2026, from Burger King's own online menu. In November the typical store charged $6.19, and San Jose, California was as high as $8.49.
+- q: Where is a Whopper cheapest?
+  a: In the November sample, Tulsa, Oklahoma ($5.29), then Shreveport, Louisiana and Raleigh, North Carolina ($5.59). San Jose, California was highest at $8.49.
+- q: How much is a Whopper meal?
+  a: Typically $9.99 small, $10.99 medium and $11.69 large. Across stores a medium runs $9.39 to $13.79.
+- q: What is Whopper Wednesday?
+  a: On Wednesdays, Royal Perks members can get a Whopper for $3.98 in the BK app at participating stores. It is not offered in Alaska, Hawaii or US territories.
+- q: What is in Burger King's $5 Duo?
+  a: 'Any 2 of: Whopper Jr., Bacon Cheeseburger, Original Chicken Sandwich, 8-piece Chicken Fries, medium fries, a medium soft drink or a large Freezee King. It was $5 at most stores checked in December 2026 and up to $6 at some; the $7 Trio gives you 3.'
+- q: How much are Burger King chicken nuggets?
+  a: 10 pieces were $3.99 to $4.99 at the 60 stores checked on December 27, 2026.
 sources:
-  - title: "MenuXP: Whopper price and Whopper Wednesday (Dec 2026)"
-    url: "https://www.menuxp.com/blog/whopper-price"
-  - title: "Mashed: What a Whopper cost in 2000 vs 2026"
-    url: "https://www.mashed.com/2243596/burger-king-whopper-cost-2000-vs-2026/"
+- title: 'MenuXP: Burger King specials, Burger King''s online menu read for one store in each of 60 US price groups (updated Dec 27, 2026)'
+  url: https://www.menuxp.com/blog/burger-king-deals
+- title: 'MenuXP: Whopper price and Whopper Wednesday (Dec 2026)'
+  url: https://www.menuxp.com/blog/whopper-price
+- title: 'Mashed: What a Whopper cost in 2000 vs 2026'
+  url: https://www.mashed.com/2243596/burger-king-whopper-cost-2000-vs-2026/
 date: 2026-12-02
+updated: '2027-01-01'
 ---
 
-Burger King stores set their own prices. These numbers come from Burger King's own online menu, read by MenuXP for one store in each of 60 US cities between August and November 16, 2026.
+Burger King stores set their own prices. These numbers come from Burger King's own online menu, read by MenuXP for one store in each of 60 US cities between August and November 16, 2026, and re-checked at 60 price groups on December 27, 2026 (latest prices in the first table).
+
+## Latest prices (December 27, 2026)
+
+| Item | Range at 60 stores |
+| --- | --- |
+| Whopper | $5.29 to $8.19 |
+| Whopper Jr. | $2.89 to $4.79 |
+| 10 pc Chicken Nuggets | $3.99 to $4.99 |
+| Royal Crispy Wrap | $2.99 to $3.99 |
+| $5 Duo (any 2 items) | $5 to $6 |
+| $7 Trio (any 3 items) | $7 to $8 |
+| Cinnamon Apple Pie | $0.99 to $2.79 |
+| Chocolate Chip Cookie | $0.50 to $1.29 |
+
+Holiday bundles were also on the menu: the Holiday Burger Bundle (2 Whopper Jr., 2 cheeseburgers, 2 medium fries) was $16.99 at all 55 stores that listed it. Every current offer: [Burger King deals](/burger-king-deals/).
 
 ## Whopper prices
 
@@ -72,3 +94,5 @@ Related: [cheapest fast food value menus](/cheapest-fast-food-value-menus/), [Mc
 Whopper or Big Mac? See [Burger King vs McDonald's prices](/burger-king-vs-mcdonalds-prices/).
 
 Whopper or Baconator? Compare them in [Wendy's vs Burger King prices](/wendys-vs-burger-king-prices/).
+
+Pizza instead? Compare [Pizza Hut vs Papa Johns prices](/pizza-hut-vs-papa-johns-prices/).

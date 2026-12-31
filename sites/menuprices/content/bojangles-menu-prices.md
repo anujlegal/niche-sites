@@ -128,3 +128,5 @@ Compare other chicken chains: [Popeyes menu prices](/popeyes-menu-prices/), [KFC
 Comparing breakfast biscuits? See [Waffle House menu prices](/waffle-house-menu-prices/) and [fast food breakfast prices](/fast-food-breakfast-prices/).
 
 How does Bojangles compare with Popeyes? See [Popeyes vs Bojangles prices](/popeyes-vs-bojangles-prices/).
+
+How Bojangles stacks up against KFC: [KFC vs Bojangles prices](/kfc-vs-bojangles-prices/).

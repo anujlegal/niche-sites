@@ -119,3 +119,5 @@ Prefer a tangier sauce? Try [honey mustard chicken](/honey-mustard-chicken/), re
 Prefer white meat? Try [honey garlic chicken breast](/honey-garlic-chicken-breast/), made with thin cutlets in 25 minutes.
 
 Like a sticky glaze? Try [chicken teriyaki](/chicken-teriyaki/), which uses the same quick pan method with soy, honey, mirin and ginger.
+
+Bite-size and air fried: [air fryer honey garlic chicken bites](/air-fryer-honey-garlic-chicken-bites/).

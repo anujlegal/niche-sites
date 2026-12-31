@@ -110,3 +110,5 @@ Whole leg quarters take a little longer: [air fryer chicken legs](/air-fryer-chi
 Feeding a family? Try an [air fryer whole chicken](/air-fryer-whole-chicken/).
 
 Using boneless, skinless thighs? Follow [air fryer boneless chicken thighs](/air-fryer-boneless-chicken-thighs/): about 12 to 14 minutes at 400°F.
+
+Whole dinner in one basket: [air fryer chicken thighs and potatoes](/air-fryer-chicken-thighs-and-potatoes/).

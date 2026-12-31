@@ -114,3 +114,5 @@ In November 2026 Eat Drink Deals reported this offer: sign up for Papa Johns tex
 - Use Papa Pairings for small orders instead of buying two full pizzas.
 - Join Papa Rewards and check the app's Specials tab before you order.
 - Compare other chains: [Domino's vs Papa Johns prices](/dominos-vs-papa-johns-prices/), [cheapest pizza deals](/cheapest-pizza-deals/), [MOD Pizza menu prices](/mod-pizza-menu-prices/), [Domino's menu prices](/dominos-menu-prices/), [Pizza Hut menu prices](/pizza-hut-menu-prices/) and [Little Caesars menu prices](/little-caesars-menu-prices/).
+
+Papa Johns or Pizza Hut? See [Pizza Hut vs Papa Johns prices](/pizza-hut-vs-papa-johns-prices/). West Coast option: [Round Table Pizza menu prices](/round-table-pizza-menu-prices/).

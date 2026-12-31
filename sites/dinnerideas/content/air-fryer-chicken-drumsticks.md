@@ -3,9 +3,9 @@ image: /images/air-fryer-chicken-drumsticks.webp
 imageAlt: Air fryer chicken drumsticks with crispy golden skin on a platter with lemon wedges and parsley
 imageW: 1200
 imageH: 675
-title: 'Air Fryer Chicken Drumsticks: Crispy in 25 Minutes'
+title: 'Air Fryer Chicken Drumsticks: 400°F for 22 to 26 Minutes'
 listTitle: Air fryer chicken drumsticks
-description: Crispy air fryer chicken drumsticks in about 25 minutes at 400°F (200°C), with a garlic paprika rub, times by size and an optional honey garlic glaze.
+description: 'Air fryer chicken drumsticks at 400°F (200°C) for 22 to 26 minutes, turned once: crispy skin, a garlic paprika rub, times by size, frozen drumsticks and a honey glaze.'
 category: Air fryer
 type: recipe
 date: '2026-12-21'
@@ -44,6 +44,12 @@ faq:
   a: Yes, at 380°F (190°C) for about 30 to 35 minutes, separating them once they thaw enough and seasoning after 10 minutes. Check that the thickest part reaches 165°F (74°C).
 - q: How do I store and reheat leftover drumsticks?
   a: Refrigerate within 2 hours and eat within 3 to 4 days. Reheat in the air fryer at 375°F (190°C) for 5 to 8 minutes until steaming hot, which keeps the skin crisp.
+- q: Do I need to preheat the air fryer for drumsticks?
+  a: It helps but isn't essential. Preheating for 3 to 5 minutes starts the skin crisping straight away; if you skip it, add 2 to 3 minutes to the cook time and check the temperature.
+- q: Can I cook potatoes with drumsticks in the air fryer?
+  a: Yes. Give halved baby potatoes a 10 minute head start at 400°F (200°C), then lay the drumsticks on top for 22 to 26 minutes, the same method as our chicken thighs and potatoes recipe.
+- q: Why aren't my air fryer drumsticks crispy?
+  a: Usually the skin was wet or the basket was crowded. Pat them very dry, leave space between pieces, and try a teaspoon of cornstarch in the rub.
 sources:
 - title: 'FoodSafety.gov: Safe minimum internal temperatures chart (checked Dec 2026)'
   url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
@@ -51,6 +57,7 @@ sources:
   url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
 - title: 'USDA FSIS: Leftovers and food safety (checked Dec 2026)'
   url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+updated: '2027-01-01'
 ---
 
 Drumsticks are one of the cheapest cuts of chicken and one of the easiest to get right in an air fryer. The dark meat stays juicy and the skin turns crisp with no oil bath.
@@ -104,3 +111,5 @@ Rice, coleslaw, corn on the cob or roasted potatoes all work. For a 30-minute me
 More air fryer chicken: [air fryer chicken wings](/air-fryer-chicken-wings/), [air fryer chicken tenders](/air-fryer-chicken-tenders/), [air fryer chicken thighs](/air-fryer-chicken-thighs/) and [air fryer chicken breast](/air-fryer-chicken-breast/). Love the glaze? Try our [honey garlic chicken](/honey-garlic-chicken/).
 
 Cooking whole legs? See [air fryer chicken legs](/air-fryer-chicken-legs/) for leg quarter times.
+
+Make it a one-basket dinner with [air fryer chicken thighs and potatoes](/air-fryer-chicken-thighs-and-potatoes/), or try the sticky [air fryer honey garlic chicken bites](/air-fryer-honey-garlic-chicken-bites/).

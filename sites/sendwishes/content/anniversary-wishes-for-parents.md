@@ -88,3 +88,5 @@ Your parents' anniversary is a chance to celebrate the marriage that built your 
 - **Get the family involved.** Ask siblings and grandchildren to add a line to one card or a shared video.
 
 More anniversary and family messages: [anniversary wishes for husband](/anniversary-wishes-for-husband/), [anniversary wishes for wife](/anniversary-wishes-for-wife/), [birthday wishes for mom](/birthday-wishes-for-mom/) and [birthday wishes for dad](/birthday-wishes-for-dad/).
+
+For a grandparent's big day: [birthday wishes for grandma](/birthday-wishes-for-grandma/).

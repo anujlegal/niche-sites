@@ -77,3 +77,5 @@ KFC announced a weekday bucket lineup in May 2026: nuggets on Monday, a chicken 
 4. Order on kfc.com or in the app: many offers are online only.
 
 Full regular prices: [KFC menu prices](/kfc-menu-prices/). Comparing chicken chains? See [KFC vs Popeyes prices](/kfc-vs-popeyes-prices/), [Popeyes deals](/popeyes-deals/) and [fast food deals this week](/fast-food-deals-this-week/).
+
+KFC or Bojangles? Compare in [KFC vs Bojangles prices](/kfc-vs-bojangles-prices/).

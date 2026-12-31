@@ -103,3 +103,5 @@ Air fryers vary, so use these as a guide and finish with a thermometer: 165°F (
 Rice, a quick salad or roasted vegetables. For a full air fryer dinner, cook a tray of green beans for 7 to 8 minutes at 400°F while the chicken rests.
 
 More air fryer chicken: [air fryer chicken thighs with crispy skin](/air-fryer-chicken-thighs/), [air fryer chicken breast](/air-fryer-chicken-breast/), [air fryer chicken legs](/air-fryer-chicken-legs/) and [air fryer chicken tenders](/air-fryer-chicken-tenders/).
+
+Add potatoes for a full meal: [air fryer chicken thighs and potatoes](/air-fryer-chicken-thighs-and-potatoes/). Or glaze them: [air fryer honey garlic chicken bites](/air-fryer-honey-garlic-chicken-bites/).
