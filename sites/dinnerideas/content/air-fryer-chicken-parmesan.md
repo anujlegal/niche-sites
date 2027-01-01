@@ -3,9 +3,9 @@ image: /images/air-fryer-chicken-parmesan.webp
 imageAlt: 'Air fryer chicken parmesan: golden breaded chicken cutlets topped with marinara, melted mozzarella and basil on a plate of spaghetti'
 imageW: 1200
 imageH: 675
-title: 'Air Fryer Chicken Parmesan: Crispy in 30 Minutes'
+title: 'Air Fryer Chicken Parmesan: Crispy at 400°F in 30 Minutes'
 listTitle: Air fryer chicken parmesan
-description: 'Air fryer chicken parmesan in 30 minutes: crispy panko cutlets at 400°F, topped with marinara and melted mozzarella. Exact times, temps and what to serve.'
+description: 'Air fryer chicken parmesan: thin panko cutlets air fried at 400°F for 10 to 12 minutes, topped with marinara and mozzarella for 2 to 3 more. Crispy, not soggy.'
 category: Air fryer
 type: recipe
 date: '2026-12-24'
@@ -47,6 +47,10 @@ faq:
   a: Yes. Air fry frozen breaded cutlets at 400°F (200°C) for the time on the pack, usually 12 to 15 minutes, then add sauce and cheese for the last 2 to 3 minutes. Check they reach 165°F (74°C).
 - q: How do I store and reheat chicken parmesan?
   a: Refrigerate within 2 hours and eat within 3 to 4 days. Reheat in the air fryer at 350°F (175°C) for 4 to 5 minutes, which keeps the coating crisper than the microwave.
+- q: Do you need to flip chicken parmesan in the air fryer?
+  a: Yes, flip the cutlets once halfway through the first 10 to 12 minutes so both sides crisp, and spray any dry crumbs with oil. Don't flip after the sauce and cheese go on.
+- q: How thick should the chicken be for air fryer chicken parmesan?
+  a: About 1/2 inch (1.25 cm). Slice each breast in half horizontally or pound it evenly; thick breasts brown outside before the center reaches 165°F (74°C).
 sources:
 - title: 'FoodSafety.gov: Safe minimum internal temperatures chart (checked Dec 2026)'
   url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
@@ -54,6 +58,7 @@ sources:
   url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
 - title: 'USDA FSIS: Leftovers and food safety (checked Dec 2026)'
   url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+updated: '2027-01-02'
 ---
 
 Chicken parmesan usually means shallow frying. In the air fryer you get the same crunchy crust with a light spray of oil and far less mess.
@@ -106,3 +111,5 @@ Whole breasts brown before the middle is cooked, which is why we slice them into
 Spaghetti with extra marinara, a green salad or garlic bread. For more Italian-style dinners try [baked ziti](/baked-ziti/) or [chicken alfredo](/chicken-alfredo/).
 
 More air fryer chicken: [air fryer chicken breast](/air-fryer-chicken-breast/), [air fryer chicken tenders](/air-fryer-chicken-tenders/) and [garlic butter chicken bites](/garlic-butter-chicken-bites/).
+
+Want a crust without the sauce? Try [garlic parmesan chicken](/garlic-parmesan-chicken/). Cooking for kids? The same crumb makes great [air fryer chicken nuggets](/air-fryer-chicken-nuggets/).

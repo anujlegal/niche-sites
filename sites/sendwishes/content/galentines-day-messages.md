@@ -3,9 +3,9 @@ image: /images/galentines-day-messages.webp
 imageAlt: 'Galentine''s Day messages: two pink envelopes with pink tulips, heart-shaped cookies and coffee cups'
 imageW: 1200
 imageH: 675
-title: 'Galentine''s Day Messages for Friends: 48 to Copy'
+title: 'Galentine''s Day Messages 2027: 56 Texts and Card Notes for Friends'
 listTitle: Galentine's Day messages
-description: '48 Galentine''s Day messages for friends: short texts, funny lines, heartfelt notes for a best friend, group chat messages and party invites for February 13.'
+description: '56 Galentine''s Day messages for Saturday, Feb 13, 2027: short texts, funny lines, best friend notes, group chat messages and brunch or party invites.'
 category: Holiday wishes
 answer: 'A good Galentine''s Day message tells a friend what she means to you in a line or two. For example: Happy Galentine''s Day! Thank you for being the friend I call first, whatever the news is. Galentine''s Day is February 13, the day before Valentine''s Day. In 2027 that is a Saturday, so it''s an easy one to spend together.'
 faq:
@@ -17,10 +17,15 @@ faq:
   a: The sitcom Parks and Recreation. An episode called Galentine's Day first aired on NBC in February 2010, and people began celebrating it in real life.
 - q: Can you send a Galentine's message to anyone?
   a: Yes. It started as a day for women and their female friends, but many people use it for any close friend, a sister, a mum or a favourite coworker.
+- q: What should I write in a Galentine's card?
+  a: Start with Happy Galentine's Day, then name one reason you're grateful for her, such as always answering the phone or making you laugh on bad days. End with a plan to meet up.
+- q: What can I send the girls' group chat on Galentine's Day?
+  a: Something short and inclusive, like Happy Galentine's Day to the best group chat on earth, brunch Saturday? Since February 13, 2027 is a Saturday, it's easy to turn the message into a plan.
 sources:
 - title: 'History.com: What is Galentine''s Day? (updated 13 Feb 2026)'
   url: https://www.history.com/articles/what-is-galentines-day
 date: '2026-12-18'
+updated: '2027-01-02'
 ---
 
 Flowers and dinner plans are for tomorrow. Today is for the friends who answer at midnight. Pick a message, add her name or an old joke, and send it.
@@ -37,6 +42,10 @@ Flowers and dinner plans are for tomorrow. Today is for the friends who answer a
 <div class="copy"><p>So lucky you&#x27;re mine. Happy Galentine&#x27;s Day, bestie.</p><button type="button">Copy</button></div>
 <div class="copy"><p>You, me and a very long brunch. Happy Galentine&#x27;s Day!</p><button type="button">Copy</button></div>
 <div class="copy"><p>Sending you a hug, a heart and half my dessert.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy Galentine&#x27;s Day! Thanks for being my person.</p><button type="button">Copy</button></div>
+<div class="copy"><p>You make ordinary days feel like a party. Happy Galentine&#x27;s Day!</p><button type="button">Copy</button></div>
+<div class="copy"><p>Cheers to us: still best friends, still terrible at replying on time.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy Galentine&#x27;s Day to the friend who knows all my stories and loves me anyway.</p><button type="button">Copy</button></div>
 
 ## Galentine's Day messages for your best friend
 
@@ -93,6 +102,10 @@ Flowers and dinner plans are for tomorrow. Today is for the friends who answer a
 <div class="copy"><p>To my girls: thank you for the laughter, the links and the 63 unread messages.</p><button type="button">Copy</button></div>
 <div class="copy"><p>One chat, zero secrets, endless love. Happy Galentine&#x27;s Day, everyone!</p><button type="button">Copy</button></div>
 <div class="copy"><p>We should be studied by scientists. Happy Galentine&#x27;s Day to the best women I know.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Saturday is Galentine&#x27;s Day. Who&#x27;s in for pancakes and gossip?</p><button type="button">Copy</button></div>
+<div class="copy"><p>Happy Galentine&#x27;s Day, ladies! Thank you for every voice note, meme and pep talk this year.</p><button type="button">Copy</button></div>
+<div class="copy"><p>Reminder: February 13 is for us. Snacks, a film and zero phone calls from anyone else.</p><button type="button">Copy</button></div>
+<div class="copy"><p>To the group chat that keeps me sane: happy Galentine&#x27;s Day. Love you all.</p><button type="button">Copy</button></div>
 
 ## Galentine's party invitation messages
 
@@ -112,3 +125,5 @@ Be gentle with friends who find this week difficult. A quiet "thinking of you" i
 More messages to send: [Valentine's Day messages](/valentines-day-messages/), [Valentine's Day messages for husband](/valentines-day-messages-for-husband/), [funny birthday wishes for friends](/funny-birthday-wishes-for-friends/) and [birthday wishes for sister](/birthday-wishes-for-sister/).
 
 Writing to friends of any gender on February 14? See [Valentine's Day messages for friends](/valentines-day-messages-for-friends/).
+
+Planning the day? See [Valentine's Day dinner ideas](https://dinnerideas.click/valentines-day-dinner-ideas/) for an easy menu, [birthday wishes for best friend](/birthday-wishes-for-best-friend/) for her next big day, and [Valentine's Day messages for teachers](/valentines-day-messages-for-teachers/) if the kids need cards too.

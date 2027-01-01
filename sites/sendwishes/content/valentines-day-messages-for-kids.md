@@ -94,3 +94,5 @@ Valentine's Day is a lovely chance to remind your children how much they mean to
 More Valentine's ideas: [Valentine's Day messages](/valentines-day-messages/), [Valentine's Day messages for mom](/valentines-day-messages-for-mom/), [birthday wishes for son](/birthday-wishes-for-son/) and [birthday wishes for daughter](/birthday-wishes-for-daughter/). Planning a family meal? See [Valentine's Day dinner ideas](https://dinnerideas.click/valentines-day-dinner-ideas/) on our sister site.
 
 Cards from the kids to their father: [Valentine's Day messages for dad](/valentines-day-messages-for-dad/).
+
+Cards for the classroom: [Valentine's Day messages for teachers](/valentines-day-messages-for-teachers/).

@@ -1,36 +1,36 @@
 ---
-image: "/images/kfc-menu-prices.webp"
-imageAlt: "Bucket of fried chicken with mashed potatoes and biscuits, KFC style bucket"
+image: /images/kfc-menu-prices.webp
+imageAlt: Bucket of fried chicken with mashed potatoes and biscuits, KFC style bucket
 imageW: 1200
 imageH: 675
-title: "KFC Bucket Prices 2026: 8, 12, 16 Piece and December Deals"
-listTitle: "KFC"
-description: "KFC bucket prices for 8, 12 and 16 pieces from its own menu in 60 cities, plus December 2026 deals: $20 Weekday Bucket, $3.49 Go Buckets and $7 Box Feasts."
-category: "Chicken chains"
+title: 'KFC Bucket Prices 2026: 8, 12, 16 Piece and December Deals'
+listTitle: KFC
+description: 'KFC bucket prices for 8, 12 and 16 pieces from its own menu in 60 cities, plus December 2026 deals: $20 Weekday Bucket, $3.49 Go Buckets and $7 Box Feasts.'
+category: Chicken chains
 featured: false
-answer: "An 8-piece KFC bucket costs $17.99 to $27.49 and $20.99 at a typical store, a 12-piece typically $28.99 and a 16-piece typically $36.49, based on KFC's online menu in 60 US cities (October 2026). The 8-piece Drumstick & Thigh Bucket is $11 everywhere it is sold."
+answer: An 8-piece KFC bucket costs $17.99 to $27.49 and $20.99 at a typical store, a 12-piece typically $28.99 and a 16-piece typically $36.49, based on KFC's online menu in 60 US cities (October 2026). The 8-piece Drumstick & Thigh Bucket is $11 everywhere it is sold.
 faq:
-  - q: "How much is an 8-piece bucket at KFC?"
-    a: "Typically $20.99, with a range of $17.99 in Wichita, Kansas to $27.49 in San Francisco."
-  - q: "How much is a 16-piece bucket?"
-    a: "Typically $36.49 for chicken only, and $30.99 to $42.99 across stores. A 16-piece meal is typically $49.49."
-  - q: "What is the cheapest KFC bucket?"
-    a: "The 8-piece Drumstick & Thigh Bucket at $11, or the 10-piece Wings Only and Popcorn Chicken Bucket from $10."
-  - q: "What KFC deals are on in December 2026?"
-    a: "kfc.com listed $3.49 Go Buckets, $7, $9 and $11 Box Feasts, and $20 Weekday Bucket meals with 8 tenders, 2 large sides and 4 biscuits. The weekday bucket meals are not offered on DoorDash or Uber Eats."
-  - q: "What is in a KFC $7 Box Feast?"
-    a: "One KFC Snacker, 5 nuggets and a sauce, with fries and a medium drink. The $9 box has two Snackers and the $11 box a Chicken Sandwich with 2 tenders, according to kfc.com in November 2026."
-  - q: "Is the 16-piece bucket better value?"
-    a: "Per piece, yes: about $2.28 a piece versus $2.62 for an 8-piece at a typical store. It only saves money if you will eat all 16."
+- q: How much is an 8-piece bucket at KFC?
+  a: Typically $20.99, with a range of $17.99 in Wichita, Kansas to $27.49 in San Francisco.
+- q: How much is a 16-piece bucket?
+  a: Typically $36.49 for chicken only, and $30.99 to $42.99 across stores. A 16-piece meal is typically $49.49.
+- q: What is the cheapest KFC bucket?
+  a: The 8-piece Drumstick & Thigh Bucket at $11, or the 10-piece Wings Only and Popcorn Chicken Bucket from $10.
+- q: What KFC deals are on in December 2026?
+  a: kfc.com listed $3.49 Go Buckets, $7, $9 and $11 Box Feasts, and $20 Weekday Bucket meals with 8 tenders, 2 large sides and 4 biscuits. The weekday bucket meals are not offered on DoorDash or Uber Eats.
+- q: What is in a KFC $7 Box Feast?
+  a: One KFC Snacker, 5 nuggets and a sauce, with fries and a medium drink. The $9 box has two Snackers and the $11 box a Chicken Sandwich with 2 tenders, according to kfc.com in November 2026.
+- q: Is the 16-piece bucket better value?
+  a: 'Per piece, yes: about $2.28 a piece versus $2.62 for an 8-piece at a typical store. It only saves money if you will eat all 16.'
 sources:
-  - title: "MenuXP: KFC bucket prices by size (Dec 2026)"
-    url: "https://www.menuxp.com/blog/kfc-bucket-prices"
-  - title: "MenuXP: KFC $10 Bucket of the Day"
-    url: "https://www.menuxp.com/blog/kfc-bucket-of-the-day"
-  - title: "MenuXP: KFC deals, re-checked on kfc.com (updated Dec 19, 2026)"
-    url: "https://www.menuxp.com/blog/kfc-deals"
-  - title: "Chowhound: What a KFC bucket cost in the 1960s vs 2026"
-    url: "https://www.chowhound.com/2182175/how-much-kfc-chicken-cost-1960s-vs-2026/"
+- title: 'MenuXP: KFC bucket prices by size (Dec 2026)'
+  url: https://www.menuxp.com/blog/kfc-bucket-prices
+- title: 'MenuXP: KFC $10 Bucket of the Day'
+  url: https://www.menuxp.com/blog/kfc-bucket-of-the-day
+- title: 'MenuXP: KFC deals, re-checked on kfc.com (updated Dec 19, 2026)'
+  url: https://www.menuxp.com/blog/kfc-deals
+- title: 'Chowhound: What a KFC bucket cost in the 1960s vs 2026'
+  url: https://www.chowhound.com/2182175/how-much-kfc-chicken-cost-1960s-vs-2026/
 date: 2026-12-02
 updated: 2026-12-22
 ---
@@ -102,3 +102,5 @@ Want the cheapest bucket? See the weekday [KFC $10 Bucket of the Day schedule](/
 Every current offer in one place, from $3.49 Go Buckets to the 20% off Rewards deal: [KFC deals](/kfc-deals/).
 
 Comparing Southern chicken chains? See [KFC vs Bojangles prices](/kfc-vs-bojangles-prices/).
+
+How does KFC compare with Chick-fil-A? See [Chick-fil-A vs KFC prices](/chick-fil-a-vs-kfc-prices/).

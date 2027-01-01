@@ -108,3 +108,5 @@ Same garlic butter, different meat: [air fryer steak bites](/air-fryer-steak-bit
 More quick chicken: [Tuscan chicken](/tuscan-chicken/) and [air fryer stuffed chicken breast](/air-fryer-stuffed-chicken-breast/).
 
 Sweet and sticky version: [air fryer honey garlic chicken bites](/air-fryer-honey-garlic-chicken-bites/).
+
+More quick chicken: [garlic parmesan chicken](/garlic-parmesan-chicken/).

@@ -109,3 +109,5 @@ It was due to run through the end of December while supplies last. In December 2
 ## How does Firehouse Subs compare with other sub shops?
 
 See our pages for [Jersey Mike's menu prices](/jersey-mikes-menu-prices/), [Jimmy John's menu prices](/jimmy-johns-menu-prices/) and [Subway menu prices](/subway-menu-prices/).
+
+More sub shops: [Primo Hoagies menu prices](/primo-hoagies-menu-prices/).

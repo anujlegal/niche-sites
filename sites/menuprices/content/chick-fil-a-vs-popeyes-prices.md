@@ -1,33 +1,33 @@
 ---
-image: "/images/chick-fil-a-vs-popeyes-prices.webp"
-imageAlt: "Chick-fil-A vs Popeyes prices: two fried chicken sandwiches with pickles side by side with waffle fries"
+image: /images/chick-fil-a-vs-popeyes-prices.webp
+imageAlt: 'Chick-fil-A vs Popeyes prices: two fried chicken sandwiches with pickles side by side with waffle fries'
 imageW: 1200
 imageH: 675
-title: "Chick-fil-A vs Popeyes Prices 2026: Which Is Cheaper?"
-listTitle: "Chick-fil-A vs Popeyes"
-description: "Chick-fil-A vs Popeyes prices in 2026: chicken sandwiches, nuggets vs tenders, combos, fries and family deals side by side, plus which chain is cheaper."
-category: "Deals and comparisons"
-answer: "Popeyes is usually cheaper. A Popeyes Classic Chicken Sandwich costs about $4.99 to $6.23 against $5.79 to $8.79 for a Chick-fil-A Chicken Sandwich, and Popeyes adds national deals such as $5 Faves and a $20 family meal. Chick-fil-A's waffle fries ($1.85 to $2.69) are cheap, but it is closed on Sundays."
+title: 'Chick-fil-A vs Popeyes Prices 2026: Which Is Cheaper?'
+listTitle: Chick-fil-A vs Popeyes
+description: 'Chick-fil-A vs Popeyes prices in 2026: chicken sandwiches, nuggets vs tenders, combos, fries and family deals side by side, plus which chain is cheaper.'
+category: Deals and comparisons
+answer: Popeyes is usually cheaper. A Popeyes Classic Chicken Sandwich costs about $4.99 to $6.23 against $5.79 to $8.79 for a Chick-fil-A Chicken Sandwich, and Popeyes adds national deals such as $5 Faves and a $20 family meal. Chick-fil-A's waffle fries ($1.85 to $2.69) are cheap, but it is closed on Sundays.
 faq:
-  - q: "Is Chick-fil-A more expensive than Popeyes?"
-    a: "Mostly yes. Across the menus we compared, Chick-fil-A's sandwiches cost about 80 cents to $2.50 more than Popeyes' at the low and high ends, and Popeyes runs more national price deals."
-  - q: "Which is cheaper, Chick-fil-A nuggets or Popeyes tenders?"
-    a: "An 8-count Chick-fil-A nuggets costs about $5.95 to $8.85, and Popeyes 3-piece tenders $4.99 to $7.49, or $5 on the $5 Faves menu. They are different sizes, so check which fills you up."
-  - q: "Does Chick-fil-A have a value menu like Popeyes?"
-    a: "We found no national value menu or price deal from Chick-fil-A in December 2026. Its restaurants set their own prices, while Popeyes advertises $5 Faves and a $20 family meal nationwide."
-  - q: "Is Popeyes open on Sunday?"
-    a: "Yes, most Popeyes restaurants open on Sundays. Chick-fil-A restaurants are closed every Sunday."
+- q: Is Chick-fil-A more expensive than Popeyes?
+  a: Mostly yes. Across the menus we compared, Chick-fil-A's sandwiches cost about 80 cents to $2.50 more than Popeyes' at the low and high ends, and Popeyes runs more national price deals.
+- q: Which is cheaper, Chick-fil-A nuggets or Popeyes tenders?
+  a: An 8-count Chick-fil-A nuggets costs about $5.95 to $8.85, and Popeyes 3-piece tenders $4.99 to $7.49, or $5 on the $5 Faves menu. They are different sizes, so check which fills you up.
+- q: Does Chick-fil-A have a value menu like Popeyes?
+  a: We found no national value menu or price deal from Chick-fil-A in December 2026. Its restaurants set their own prices, while Popeyes advertises $5 Faves and a $20 family meal nationwide.
+- q: Is Popeyes open on Sunday?
+  a: Yes, most Popeyes restaurants open on Sundays. Chick-fil-A restaurants are closed every Sunday.
 sources:
-  - title: "Fast Foods Menu: Chick-fil-A menu prices USA (researched Oct 2026)"
-    url: "https://fastfoodsmenu.com/chick-fil-a-menu-prices-usa/"
-  - title: "Fast Foods Menu: Popeyes menu prices USA (researched Oct 2026)"
-    url: "https://fastfoodsmenu.com/popeyes-menu-prices-usa/"
-  - title: "Chick-fil-A: catering entrees and calories"
-    url: "https://www.chick-fil-a.com/catering/entrees"
-  - title: "Popeyes official menu"
-    url: "https://www.popeyes.com/menu"
-  - title: "Nation's Restaurant News: Popeyes adds a $20 family meal deal (Nov 17, 2026)"
-    url: "https://www.nrn.com/quick-service/popeyes-adds-a-20-family-meal-deal"
+- title: 'Fast Foods Menu: Chick-fil-A menu prices USA (researched Oct 2026)'
+  url: https://fastfoodsmenu.com/chick-fil-a-menu-prices-usa/
+- title: 'Fast Foods Menu: Popeyes menu prices USA (researched Oct 2026)'
+  url: https://fastfoodsmenu.com/popeyes-menu-prices-usa/
+- title: 'Chick-fil-A: catering entrees and calories'
+  url: https://www.chick-fil-a.com/catering/entrees
+- title: Popeyes official menu
+  url: https://www.popeyes.com/menu
+- title: 'Nation''s Restaurant News: Popeyes adds a $20 family meal deal (Nov 17, 2026)'
+  url: https://www.nrn.com/quick-service/popeyes-adds-a-20-family-meal-deal
 date: 2026-12-21
 ---
 
@@ -85,3 +85,5 @@ Popeyes is cheaper for almost every comparable order, and its national deals mak
 Full menus: [Chick-fil-A menu prices](/chick-fil-a-menu-prices/) and [Popeyes menu prices](/popeyes-menu-prices/). Also compare [KFC prices](/kfc-menu-prices/) and this week's [fast food deals](/fast-food-deals-this-week/).
 
 See the latest [Popeyes deals](/popeyes-deals/), including 12 tenders for $12 online.
+
+More Chick-fil-A comparisons: [Chick-fil-A vs KFC prices](/chick-fil-a-vs-kfc-prices/) and [McDonald's vs Chick-fil-A prices](/mcdonalds-vs-chick-fil-a-prices/).

@@ -84,3 +84,5 @@ Being unwell is lonely, and a few kind words help more than you might think. Cho
 Make the offer specific and easy to accept: "I'm making lasagne on Thursday, can I drop some off?" works better than "let me know if you need anything". Then leave it with them.
 
 You might also like our [good morning messages](/good-morning-messages/) and [thank you messages for Christmas gifts](/thank-you-messages-for-christmas-gifts/).
+
+Writing to someone from work? See [get well soon messages for a coworker](/get-well-soon-messages-for-coworker/).

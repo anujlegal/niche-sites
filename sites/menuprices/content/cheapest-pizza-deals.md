@@ -85,3 +85,5 @@ Full menus: [Domino's deals](/dominos-deals/), [Pizza Hut deals](/pizza-hut-deal
 More pizza prices: [Domino's vs Papa Johns prices](/dominos-vs-papa-johns-prices/) and [MOD Pizza menu prices](/mod-pizza-menu-prices/).
 
 On the West Coast? Round Table's $29.99 large 1-topping bundle is in [Round Table Pizza menu prices](/round-table-pizza-menu-prices/).
+
+New on the site: [Cicis Pizza menu prices](/cicis-menu-prices/), including value packs from $17.99.

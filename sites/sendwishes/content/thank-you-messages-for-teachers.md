@@ -84,3 +84,5 @@ A few honest lines from a parent or student can stay pinned above a teacher's de
 A heartfelt note is often the part that gets kept. If your class is collecting for a group gift, a gift card or a book for the classroom library is usually welcome. Check your school's policy on gifts first.
 
 For holiday cards, see our [Christmas messages for teachers](/christmas-messages-for-teachers/). You might also like our [congratulations messages](/congratulations-messages/) and [retirement wishes](/retirement-wishes/).
+
+For February 14, see [Valentine's Day messages for teachers](/valentines-day-messages-for-teachers/).

@@ -46,7 +46,7 @@ faq:
 - q: Can I make these without eggs?
   a: Yes. Brush the floured tenders with a thin layer of mayonnaise or plain yogurt instead of egg, then coat in the panko mix. The crust is a little softer but still crisp.
 - q: What temperature do you air fry chicken tenders?
-  a: '400°F (200°C) gives the crispiest crust. If your air fryer runs hot and the crumbs brown before the chicken reaches 165°F (74°C), drop to 380°F (195°C) and add 2 minutes.'
+  a: 400°F (200°C) gives the crispiest crust. If your air fryer runs hot and the crumbs brown before the chicken reaches 165°F (74°C), drop to 380°F (195°C) and add 2 minutes.
 - q: Can I make chicken tenders from chicken breast?
   a: Yes. Cut boneless breasts into strips about 3/4 inch (2 cm) thick so they cook in the same 10 to 12 minutes as store-bought tenderloins.
 - q: Do I need to flip chicken tenders in the air fryer?
@@ -113,3 +113,5 @@ Same crispy coating, Italian style: [air fryer chicken parmesan](/air-fryer-chic
 Cooking from the freezer? See [air fryer frozen chicken breast](/air-fryer-frozen-chicken-breast/).
 
 More easy chicken dinners: [air fryer stuffed chicken breast](/air-fryer-stuffed-chicken-breast/), [honey mustard chicken](/honey-mustard-chicken/) (great as a dip, too) and [garlic butter chicken bites](/garlic-butter-chicken-bites/).
+
+Prefer bite-size? Make [air fryer chicken nuggets](/air-fryer-chicken-nuggets/).

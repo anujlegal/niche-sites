@@ -1,31 +1,31 @@
 ---
-image: "/images/jersey-mikes-menu-prices.webp"
-imageAlt: "Jersey Mike's menu prices: an Italian sub sandwich with deli meats, provolone, lettuce, tomato and onion cut in half"
+image: /images/jersey-mikes-menu-prices.webp
+imageAlt: 'Jersey Mike''s menu prices: an Italian sub sandwich with deli meats, provolone, lettuce, tomato and onion cut in half'
 imageW: 1200
 imageH: 675
-title: "Jersey Mike's Menu Prices 2026: Mini, Regular and Giant Subs"
-listTitle: "Jersey Mike's"
-description: "Jersey Mike's menu prices for 2026: the $7.99 Mini Bundle, $10.99 Boardwalk Bundle, regular and giant sub prices, sub sizes and tips to pay less."
-category: "Sandwich chains"
-answer: "In late 2026 Jersey Mike's sells a Mini Bundle, any cold mini sub with chips, for $7.99 for a limited time. A mini Super Sub was $7.95 in Los Angeles in October 2026. The Boardwalk Bundle, a regular #2 with chips and a drink, was $10.99 earlier in 2026, and a giant veggie sub was reported at $16.40. Prices vary by store."
+title: 'Jersey Mike''s Menu Prices 2026: Mini, Regular and Giant Subs'
+listTitle: Jersey Mike's
+description: 'Jersey Mike''s menu prices for 2026: the $7.99 Mini Bundle, $10.99 Boardwalk Bundle, regular and giant sub prices, sub sizes and tips to pay less.'
+category: Sandwich chains
+answer: 'In late 2026 Jersey Mike''s sells a Mini Bundle, any cold mini sub with chips, for $7.99 for a limited time. A mini Super Sub was $7.95 in Los Angeles in October 2026. The Boardwalk Bundle, a regular #2 with chips and a drink, was $10.99 earlier in 2026, and a giant veggie sub was reported at $16.40. Prices vary by store.'
 faq:
-  - q: "How much is a Jersey Mike's sub?"
-    a: "Prices depend on size and store. In 2026 a mini Super Sub was reported at $7.95 in Los Angeles, limited-time regular subs were $8.95, and a giant veggie sub was reported at $16.40."
-  - q: "What is the Jersey Mike's Mini Bundle?"
-    a: "Launched on October 12, 2026, it is any cold sub in mini size plus a bag of chips for $7.99, for a limited time. Nation's Restaurant News noted the price can vary by location."
-  - q: "What sizes are Jersey Mike's subs?"
-    a: "Jersey Mike's sells subs in Mini, Regular and Giant sizes. FinanceBuzz describes a giant as a little longer than a foot."
-  - q: "What is in the Jersey Mike's Boardwalk Bundle?"
-    a: "The Boardwalk Bundle is a regular #2 Jersey Shore's Favorite sub, a bag of chips and a fountain drink for $10.99, as reported by Food Republic in 2026."
+- q: How much is a Jersey Mike's sub?
+  a: Prices depend on size and store. In 2026 a mini Super Sub was reported at $7.95 in Los Angeles, limited-time regular subs were $8.95, and a giant veggie sub was reported at $16.40.
+- q: What is the Jersey Mike's Mini Bundle?
+  a: Launched on October 12, 2026, it is any cold sub in mini size plus a bag of chips for $7.99, for a limited time. Nation's Restaurant News noted the price can vary by location.
+- q: What sizes are Jersey Mike's subs?
+  a: Jersey Mike's sells subs in Mini, Regular and Giant sizes. FinanceBuzz describes a giant as a little longer than a foot.
+- q: What is in the Jersey Mike's Boardwalk Bundle?
+  a: 'The Boardwalk Bundle is a regular #2 Jersey Shore''s Favorite sub, a bag of chips and a fountain drink for $10.99, as reported by Food Republic in 2026.'
 sources:
-  - title: "Nation's Restaurant News: Jersey Mike's rolls out Mini Bundles for $7.99 (Oct 2026)"
-    url: "https://www.nrn.com/fast-casual/jersey-mike-s-rolls-out-mini-bundles-for-7-99"
-  - title: "Mashed: This wallet-friendly sandwich bundle is one of Jersey Mike's best new deals of 2026 (Nov 2026)"
-    url: "https://www.mashed.com/2305467/jersey-mikes-best-new-sandwich-deal-2026-mini-bundle/"
-  - title: "Food Republic via AOL: 7 changes coming to Jersey Mike's in 2026 (2026)"
-    url: "https://www.aol.com/lifestyle/7-changes-coming-jersey-mikes-170200400.html"
-  - title: "FinanceBuzz: Sandwich chains where you're paying way too much (Aug 2026, updated Sep 2026)"
-    url: "https://financebuzz.com/news/most-overpriced-sandwich-chains"
+- title: 'Nation''s Restaurant News: Jersey Mike''s rolls out Mini Bundles for $7.99 (Oct 2026)'
+  url: https://www.nrn.com/fast-casual/jersey-mike-s-rolls-out-mini-bundles-for-7-99
+- title: 'Mashed: This wallet-friendly sandwich bundle is one of Jersey Mike''s best new deals of 2026 (Nov 2026)'
+  url: https://www.mashed.com/2305467/jersey-mikes-best-new-sandwich-deal-2026-mini-bundle/
+- title: 'Food Republic via AOL: 7 changes coming to Jersey Mike''s in 2026 (2026)'
+  url: https://www.aol.com/lifestyle/7-changes-coming-jersey-mikes-170200400.html
+- title: 'FinanceBuzz: Sandwich chains where you''re paying way too much (Aug 2026, updated Sep 2026)'
+  url: https://financebuzz.com/news/most-overpriced-sandwich-chains
 date: 2026-12-07
 ---
 
@@ -75,3 +75,5 @@ Size and extras add up fast, so a giant with extra meat can cost far more than t
 ## How does Jersey Mike's compare?
 
 Comparing sub shops? See [Subway menu prices](/subway-menu-prices/) and [Jimmy John's menu prices](/jimmy-johns-menu-prices/). For a burger instead, try [Five Guys menu prices](/five-guys-menu-prices/).
+
+Comparing sub shops? See [Primo Hoagies prices](/primo-hoagies-menu-prices/), where an Italian hoagie is $13.59 for the regular Primo size on the chain's own menu.

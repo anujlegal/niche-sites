@@ -1,0 +1,8 @@
+menuprices primo-hoagies-menu-prices 35e819ff-3c33-416c-95f2-9a5f32ca054a
+menuprices cicis-menu-prices 63f96933-a6f0-4437-a264-e408b8e6e51b
+menuprices mcdonalds-vs-chick-fil-a-prices 3ed2a4d8-4541-48d5-acbb-0099c2816c2f
+menuprices chick-fil-a-vs-kfc-prices 437b96b3-159b-4b24-8a16-cb1364461ce7
+sendwishes valentines-day-messages-for-teachers 7a4dabf4-39ff-4730-b97c-0084e30f1fcb
+sendwishes get-well-soon-messages-for-coworker 93d9e0d2-a16e-4e65-a85e-729bb20ade46
+dinnerideas garlic-parmesan-chicken 9059bf37-8ca1-4aa9-96dc-96f644a27159
+dinnerideas air-fryer-chicken-nuggets 1299aa80-cb38-48aa-9011-a18c5a5492b0
